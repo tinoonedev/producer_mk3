@@ -1,0 +1,101 @@
+from conftest import BASS_NOTES, TPB, write_midi
+
+from producer.validate import validate_library, validate_song_dir
+
+
+def test_valid_song_has_no_errors(make_song):
+    assert validate_song_dir(make_song()) == []
+
+
+def test_missing_listed_file_is_reported(make_song):
+    song = make_song()
+    (song / "verse" / "drums.mid").unlink()
+    errors = validate_song_dir(song)
+    assert any("verse/drums" in e and "missing" in e for e in errors)
+
+
+def test_unlisted_midi_is_reported(make_song):
+    song = make_song()
+    write_midi(song / "verse" / "keys.mid", bars=2, notes=[(0, 1, 60)])
+    errors = validate_song_dir(song)
+    assert any("verse/keys" in e and "unlisted" in e for e in errors)
+
+
+def test_tempo_mismatch_reported(make_song):
+    song = make_song(bpm=100)
+    write_midi(song / "verse" / "bass.mid", bpm=120, bars=2, notes=BASS_NOTES)
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "tempo" in e for e in errors)
+
+
+def test_time_signature_mismatch_reported(make_song):
+    song = make_song()
+    write_midi(
+        song / "verse" / "bass.mid", time_sig=(3, 4), bars=2, notes=BASS_NOTES,
+        length_ticks=2 * 4 * TPB,
+    )
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "time signature" in e for e in errors)
+
+
+def test_wrong_length_reported(make_song):
+    song = make_song(bars=2)
+    write_midi(
+        song / "verse" / "bass.mid", bars=2, notes=BASS_NOTES, length_ticks=7 * TPB
+    )
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "length" in e for e in errors)
+
+
+def test_note_past_section_end_reported(make_song):
+    song = make_song(bars=2)  # 8 beats long
+    write_midi(song / "verse" / "bass.mid", bars=2, notes=[(0, 1, 40), (7.5, 2, 40)])
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "past end" in e for e in errors)
+
+
+def test_hanging_note_on_counts_as_past_end(make_song):
+    song = make_song(bars=2)
+    write_midi(
+        song / "verse" / "bass.mid", bars=2, notes=[(0, 1, 40), (6, 1, 40)],
+        hang_last_note=True,
+    )
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "past end" in e for e in errors)
+
+
+def test_empty_pattern_reported(make_song):
+    song = make_song()
+    write_midi(song / "verse" / "bass.mid", bars=2, notes=[])
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "no notes" in e for e in errors)
+
+
+def test_out_of_range_bass_note_reported(make_song):
+    song = make_song(notes={"bass": [(0, 1, 20)]})
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "range" in e for e in errors)
+
+
+def test_drum_note_not_in_map_reported(make_song):
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 40)]})
+    errors = validate_song_dir(song)
+    assert any("verse/drums" in e and "range" in e for e in errors)
+
+
+def test_wrong_ticks_per_beat_reported(make_song):
+    song = make_song()
+    write_midi(song / "verse" / "bass.mid", bars=2, notes=BASS_NOTES, tpb=96)
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "ticks" in e for e in errors)
+
+
+def test_validate_library_collects_per_folder(make_song, tmp_path):
+    make_song("good")
+    broken = make_song("broken")
+    (broken / "verse" / "bass.mid").unlink()
+    (tmp_path / "library" / "not-a-song").mkdir()
+    result = validate_library(tmp_path / "library")
+    assert result["good"] == []
+    assert any("missing" in e for e in result["broken"])
+    assert any("song.json" in e for e in result["not-a-song"])
