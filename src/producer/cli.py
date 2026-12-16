@@ -10,6 +10,7 @@ from producer.catalog import describe, load_catalog, propose
 from producer.export import export_song
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
+from producer.sheet import new_song
 from producer.validate import validate_library
 
 
@@ -97,6 +98,26 @@ def _cmd_propose(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_new(args: argparse.Namespace) -> int:
+    library = Path(args.library)
+    if not library.is_dir():
+        print(f"error: no such library folder: {library}", file=sys.stderr)
+        return 1
+    try:
+        proposal = propose(
+            load_catalog(library), args.style, bpm=args.bpm, key=args.key, mode=args.mode
+        )
+        folder = new_song(
+            proposal, Path(args.songs_dir), args.slug, title=args.title, seed=args.seed
+        )
+    except (ValueError, FileExistsError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print(f"created {folder}")
+    print(describe(proposal))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -108,6 +129,18 @@ def main(argv: list[str] | None = None) -> int:
     p_propose.add_argument("--mode", choices=["major", "minor"])
     p_propose.add_argument("--library", default="library")
     p_propose.set_defaults(func=_cmd_propose)
+
+    p_new = sub.add_parser("new", help="start a new song folder from a proposal")
+    p_new.add_argument("slug")
+    p_new.add_argument("--style", nargs="+", default=[], help="style words, e.g. ballad 90s")
+    p_new.add_argument("--bpm", type=int)
+    p_new.add_argument("--key")
+    p_new.add_argument("--mode", choices=["major", "minor"])
+    p_new.add_argument("--seed", type=int, default=0)
+    p_new.add_argument("--title")
+    p_new.add_argument("--songs-dir", default="songs")
+    p_new.add_argument("--library", default="library")
+    p_new.set_defaults(func=_cmd_new)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")
