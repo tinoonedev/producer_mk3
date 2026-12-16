@@ -8,7 +8,8 @@ from pathlib import Path
 
 from producer.catalog import describe, load_catalog, propose
 from producer.export import export_song
-from producer.feel import build_profile, save_profile
+from producer.feel import build_profile, load_profile, save_profile
+from producer.finalize import FinalizeError, finalize_song
 from producer.generate import ORDER, OrderError, write_instrument
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
@@ -162,6 +163,17 @@ def _cmd_write(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_finalize(args: argparse.Namespace) -> int:
+    out = Path(args.out)
+    try:
+        files = finalize_song(Path(args.song_dir), out, load_profile(), looseness=args.looseness)
+    except (FinalizeError, ValueError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print(f"wrote {len(files)} MIDI files, the song sheet and the setup sheet to {out}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -197,6 +209,12 @@ def main(argv: list[str] | None = None) -> int:
     p_write.add_argument("--library", default="library")
     p_write.add_argument("--redo", action="store_true", help="write a new take of this instrument")
     p_write.set_defaults(func=_cmd_write)
+
+    p_final = sub.add_parser("finalize", help="humanize a song and write named files plus a setup sheet")
+    p_final.add_argument("song_dir")
+    p_final.add_argument("--out", required=True)
+    p_final.add_argument("--looseness", type=float, default=0.6)
+    p_final.set_defaults(func=_cmd_finalize)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")
