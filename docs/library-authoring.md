@@ -41,7 +41,7 @@ The slug is lowercase letters, digits and hyphens, and must equal both the folde
 
 ## Conventions
 
-- **MIDI on the grid.** Patterns are quantised, with velocities authored for dynamics (accents, ghost notes, build-ups). The `feel` offsets are metadata: the producer engine applies them at export time, so do not bake them into the MIDI.
+- **MIDI on the grid.** Patterns are quantised, with velocities authored for dynamics (accents, ghost notes, build-ups). The `feel` offsets are metadata: the producer engine applies them at finalize time (see the Producer workflow in the [README](../README.md)), so do not bake them into the MIDI.
 - **480 ticks per beat**, tempo and time-signature meta messages equal to `song.json`, and a length of exactly `bars x beats per bar`. Notes must not run past the end of the section, and the same pitch must not be struck again while it is still sounding (the earlier note-off would cut the new note short). End a note before the same pitch comes round again.
 - **Drum notes** use the Abbey Road 70s Drummer default keys: kick 36, snare 38, closed hat 42, crash 49, ride 51. Nothing else is allowed yet. This map comes from the kit's manual and is **not yet verified inside Maschine**: the kit loading in Maschine standalone, a drum file importing onto its Sound and the hats by ear are still open.
 - **Note ranges:** bass 28 to 67, keys 36 to 96, guitar 40 to 88.
