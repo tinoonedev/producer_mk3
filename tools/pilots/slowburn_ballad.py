@@ -10,7 +10,7 @@ Run from the repo root: python tools/pilots/slowburn_ballad.py
 
 from __future__ import annotations
 
-from _common import Note, bass_pitch, stack, triad_pcs, write_song
+from _common import Note, bass_pitch, hit, snare_roll, stack, triad_pcs, write_song
 
 from producer.authoring import CRASH, HAT, KICK, RIDE, SNARE
 from producer.theory import chord_bass_pc
@@ -22,15 +22,6 @@ BRIDGE_CHORDS = ["Bm", "A", "G", "D", "Bm", "A", "G", "A"]
 INTRO_CHORDS = ["D", "D", "Bm", "A"]
 OUTRO_CHORDS = ["D", "D/F#", "G", "D", "D", "G", "D", "D"]
 VERSE_CHORDS = VERSE_LOOP * 4
-
-
-def hit(start: float, pitch: int, vel: int, length: float = 0.25) -> Note:
-    return Note(start, length, pitch, vel)
-
-
-def snare_roll(origin: float, velocities=(60, 70, 80, 92)) -> list[Note]:
-    """Four sixteenth snares on the last beat of a bar."""
-    return [hit(origin + 3 + i * 0.25, SNARE, v) for i, v in enumerate(velocities)]
 
 
 # ---------------------------------------------------------------- drums

@@ -5,10 +5,20 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from producer.authoring import Note, write_pattern
+from producer.authoring import SNARE, Note, write_pattern
 from producer.theory import chord_root_pc
 
 LIBRARY = Path(__file__).resolve().parents[2] / "library"
+
+
+def hit(start: float, pitch: int, vel: int, length: float = 0.25) -> Note:
+    """A short note, for drum hits."""
+    return Note(start, length, pitch, vel)
+
+
+def snare_roll(origin: float, velocities=(60, 70, 80, 92)) -> list[Note]:
+    """Four sixteenth snares on the last beat of the bar starting at `origin`."""
+    return [hit(origin + 3 + i * 0.25, SNARE, v) for i, v in enumerate(velocities)]
 
 
 def triad_pcs(chord: str) -> list[int]:
@@ -66,4 +76,6 @@ def write_song(slug: str, meta: dict, sections: dict[str, dict]) -> Path:
     return song_dir
 
 
-__all__ = ["LIBRARY", "Note", "bass_pitch", "stack", "triad_pcs", "write_song"]
+__all__ = [
+    "LIBRARY", "Note", "bass_pitch", "hit", "snare_roll", "stack", "triad_pcs", "write_song",
+]
