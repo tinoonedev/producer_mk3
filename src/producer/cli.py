@@ -9,6 +9,7 @@ from pathlib import Path
 from producer.catalog import describe, load_catalog, propose
 from producer.export import export_song
 from producer.feel import build_profile, save_profile
+from producer.generate import ORDER, OrderError, write_instrument
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
 from producer.sheet import new_song
@@ -145,6 +146,22 @@ def _cmd_feel_build(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_write(args: argparse.Namespace) -> int:
+    song_dir = Path(args.song_dir)
+    try:
+        files, warnings = write_instrument(
+            song_dir, args.instrument, Path(args.library), redo=args.redo
+        )
+    except (OrderError, ValueError, FileExistsError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    for path in files:
+        print(path)
+    for warning in warnings:
+        print(f"warning: {warning}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -173,6 +190,13 @@ def main(argv: list[str] | None = None) -> int:
     p_feel.add_argument("grooves_dir")
     p_feel.add_argument("--out", required=True)
     p_feel.set_defaults(func=_cmd_feel_build)
+
+    p_write = sub.add_parser("write", help="write one instrument for every section of a song")
+    p_write.add_argument("instrument", choices=ORDER)
+    p_write.add_argument("song_dir")
+    p_write.add_argument("--library", default="library")
+    p_write.add_argument("--redo", action="store_true", help="write a new take of this instrument")
+    p_write.set_defaults(func=_cmd_write)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")
