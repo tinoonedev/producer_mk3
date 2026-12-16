@@ -1,0 +1,118 @@
+{
+  "id": "dark-hypnotic",
+  "title": "Dark Hypnotic",
+  "reference_lane": "lane of She's Lost Control by Joy Division",
+  "style_tags": [
+    "post-punk",
+    "dark",
+    "hypnotic",
+    "bass-forward"
+  ],
+  "bpm": 118,
+  "time_sig": [
+    4,
+    4
+  ],
+  "key": "A",
+  "mode": "minor",
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": -3,
+      "bass": 2,
+      "keys": 6,
+      "guitar": 8
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "chords": [
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am"
+      ],
+      "instruments": [
+        "bass"
+      ]
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "chords": [
+        "Am",
+        "Am",
+        "F",
+        "G",
+        "Am",
+        "Am",
+        "F",
+        "G",
+        "Am",
+        "Am",
+        "F",
+        "G",
+        "Am",
+        "Am",
+        "F",
+        "G"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar",
+        "keys"
+      ]
+    },
+    "break": {
+      "bars": 8,
+      "energy": 2,
+      "chords": [
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "F",
+        "F",
+        "G",
+        "G"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ]
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "chords": [
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am",
+        "Am"
+      ],
+      "instruments": [
+        "bass",
+        "keys"
+      ]
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "break",
+    "verse",
+    "outro"
+  ]
+}
