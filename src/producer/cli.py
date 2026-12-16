@@ -1,0 +1,92 @@
+"""Command line: producer validate | list | export."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+from producer.export import export_song
+from producer.schema import SongError, load_song
+from producer.validate import validate_library
+
+
+def _library_dirs(library: Path) -> list[Path]:
+    return sorted(p for p in library.iterdir() if p.is_dir() and not p.name.startswith("."))
+
+
+def _cmd_validate(args: argparse.Namespace) -> int:
+    library = Path(args.library)
+    if not library.is_dir():
+        print(f"error: no such library folder: {library}", file=sys.stderr)
+        return 1
+    results = validate_library(library)
+    failed = False
+    for name, errors in results.items():
+        if errors:
+            failed = True
+            print(f"FAIL {name}")
+            for error in errors:
+                print(f"     {error}")
+        else:
+            print(f"ok   {name}")
+    return 1 if failed else 0
+
+
+def _cmd_list(args: argparse.Namespace) -> int:
+    library = Path(args.library)
+    if not library.is_dir():
+        print(f"error: no such library folder: {library}", file=sys.stderr)
+        return 1
+    for song_dir in _library_dirs(library):
+        try:
+            song = load_song(song_dir / "song.json")
+        except SongError as exc:
+            print(f"{song_dir.name}\tunreadable: {exc}")
+            continue
+        print(
+            f"{song.id}\t{song.bpm} bpm\t{song.key} {song.mode}\t"
+            f"{song.total_bars} bars\t{song.reference_lane}"
+        )
+    return 0
+
+
+def _cmd_export(args: argparse.Namespace) -> int:
+    song_dir = Path(args.library) / args.slug
+    if not song_dir.is_dir():
+        print(f"error: no such song: {song_dir}", file=sys.stderr)
+        return 1
+    try:
+        written = export_song(song_dir, Path(args.out))
+    except (FileExistsError, FileNotFoundError, SongError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    for path in written:
+        print(path)
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="producer")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_validate = sub.add_parser("validate", help="check every song in the library")
+    p_validate.add_argument("library", nargs="?", default="library")
+    p_validate.set_defaults(func=_cmd_validate)
+
+    p_list = sub.add_parser("list", help="list the songs in the library")
+    p_list.add_argument("library", nargs="?", default="library")
+    p_list.set_defaults(func=_cmd_list)
+
+    p_export = sub.add_parser("export", help="export one song as named MIDI files")
+    p_export.add_argument("slug")
+    p_export.add_argument("--out", required=True)
+    p_export.add_argument("--library", default="library")
+    p_export.set_defaults(func=_cmd_export)
+
+    args = parser.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
