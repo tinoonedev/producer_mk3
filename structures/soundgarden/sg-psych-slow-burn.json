@@ -1,0 +1,120 @@
+{
+  "id": "sg-psych-slow-burn",
+  "title": "Psychedelic Slow-Burn",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "psychedelic",
+    "alt-rock"
+  ],
+  "bpm": {
+    "min": 62,
+    "max": 85
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 4.1,
+    "max": 5.7
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 6,
+      "keys": 4,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Swirling guitar, drums half-time, bass pedal tone."
+    },
+    "verse": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Spacious; the guitar makes eerie shapes around a steady bass."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Soaring: wide sustained chords, keys add a pad."
+    },
+    "verse2": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More drums, more movement in the bass."
+    },
+    "bridge": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Long psychedelic passage led by guitar and keys over a slow groove."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Chorus extended by eight bars; everything at full weight."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fades into keys and feedback."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The mood is dark, dreamy and surreal; tempo is slow.",
+  "avoid": "Hard-edged aggressive rhythms; keeping the same sound for the whole song.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

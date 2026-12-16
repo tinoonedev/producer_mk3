@@ -1,0 +1,118 @@
+{
+  "id": "pr-ballad-12-8",
+  "title": "Ballad in 12/8 Feel",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "ballad",
+    "blues-rock"
+  ],
+  "bpm": {
+    "min": 56,
+    "max": 72
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 60,
+  "approx_minutes": {
+    "min": 3.3,
+    "max": 4.3
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 3,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and clean guitar state the rolling triplet pulse."
+    },
+    "verse": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Soft drums with a rim click on each beat; bass plays long notes on beats 1 and 3 with a triplet pickup."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full kit; guitar strums wide; keys hold sustained chords."
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More bass movement."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Slow, bluesy lead guitar."
+    },
+    "chorus-final": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Final chorus repeated and extended."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fade to keys and guitar."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is a romantic or melancholy slow dance with a rolling triplet feel.",
+  "avoid": "A straight-eighth backbeat; hurrying the tempo. Write it in 4/4 on a triplet grid: one 12/8 bar is one 4/4 bar here, and the tempo is the quarter note, as Maschine shows it.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

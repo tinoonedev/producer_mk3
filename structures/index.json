@@ -1,0 +1,543 @@
+{
+  "structures": [
+    {
+      "id": "pj-slowburn-solo-climb",
+      "title": "Slow-Burn Anthem with Climbing Solo",
+      "lane": "pearl-jam",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "ballad"
+      ],
+      "bpm": [
+        70,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 68,
+      "path": "pearl-jam/pj-slowburn-solo-climb.json"
+    },
+    {
+      "id": "pj-midtempo-driver",
+      "title": "Mid-Tempo Driver",
+      "lane": "pearl-jam",
+      "genres": [
+        "alt-rock",
+        "grunge",
+        "hard-rock"
+      ],
+      "bpm": [
+        110,
+        135
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "pearl-jam/pj-midtempo-driver.json"
+    },
+    {
+      "id": "pj-fast-punch",
+      "title": "Fast Punch",
+      "lane": "pearl-jam",
+      "genres": [
+        "grunge",
+        "punk",
+        "hard-rock"
+      ],
+      "bpm": [
+        150,
+        180
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "pearl-jam/pj-fast-punch.json"
+    },
+    {
+      "id": "nv-quiet-loud",
+      "title": "Quiet-Loud Verse/Chorus",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "punk"
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 72,
+      "path": "nirvana/nv-quiet-loud.json"
+    },
+    {
+      "id": "nv-punk-burst",
+      "title": "Punk Burst",
+      "lane": "nirvana",
+      "genres": [
+        "punk",
+        "grunge",
+        "alt-rock"
+      ],
+      "bpm": [
+        160,
+        190
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "nirvana/nv-punk-burst.json"
+    },
+    {
+      "id": "nv-quiet-confessional",
+      "title": "Quiet Confessional",
+      "lane": "nirvana",
+      "genres": [
+        "alt-rock",
+        "ballad",
+        "acoustic"
+      ],
+      "bpm": [
+        70,
+        95
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 76,
+      "path": "nirvana/nv-quiet-confessional.json"
+    },
+    {
+      "id": "sg-heavy-riff-engine",
+      "title": "Heavy Riff Engine",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "heavy-rock",
+        "hard-rock"
+      ],
+      "bpm": [
+        90,
+        120
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "soundgarden/sg-heavy-riff-engine.json"
+    },
+    {
+      "id": "sg-odd-meter-twist",
+      "title": "Odd-Meter Twist (7/4 verses, 4/4 choruses)",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "heavy-rock",
+        "prog"
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 64,
+      "path": "soundgarden/sg-odd-meter-twist.json"
+    },
+    {
+      "id": "sg-psych-slow-burn",
+      "title": "Psychedelic Slow-Burn",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "psychedelic",
+        "alt-rock"
+      ],
+      "bpm": [
+        62,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "soundgarden/sg-psych-slow-burn.json"
+    },
+    {
+      "id": "as-groove-riff-anthem",
+      "title": "Groove-Riff Anthem",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock",
+        "heavy-rock"
+      ],
+      "bpm": [
+        100,
+        120
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "audioslave/as-groove-riff-anthem.json"
+    },
+    {
+      "id": "as-power-ballad-build",
+      "title": "Power-Ballad Build",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock",
+        "ballad"
+      ],
+      "bpm": [
+        68,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 92,
+      "path": "audioslave/as-power-ballad-build.json"
+    },
+    {
+      "id": "as-syncopated-funk-heavy",
+      "title": "Syncopated Funk-Heavy",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "funk-rock",
+        "alt-rock"
+      ],
+      "bpm": [
+        95,
+        112
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "audioslave/as-syncopated-funk-heavy.json"
+    },
+    {
+      "id": "rh-quiet-eruption",
+      "title": "Quiet Verse, Noise Eruption",
+      "lane": "radiohead",
+      "genres": [
+        "alt-rock",
+        "art-rock"
+      ],
+      "bpm": [
+        80,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 84,
+      "path": "radiohead/rh-quiet-eruption.json"
+    },
+    {
+      "id": "rh-three-act-suite",
+      "title": "Three-Act Suite",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "prog",
+        "alt-rock"
+      ],
+      "bpm": [
+        80,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 108,
+      "path": "radiohead/rh-three-act-suite.json"
+    },
+    {
+      "id": "rh-loop-grow",
+      "title": "Loop That Grows",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "electronic-rock",
+        "alt-rock"
+      ],
+      "bpm": [
+        85,
+        120
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "radiohead/rh-loop-grow.json"
+    },
+    {
+      "id": "pf-slow-epic-solo",
+      "title": "Slow Epic with Climactic Solo",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "ballad"
+      ],
+      "bpm": [
+        60,
+        80
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "pink-floyd/pf-slow-epic-solo.json"
+    },
+    {
+      "id": "pf-odd-meter-to-straight",
+      "title": "Odd Meter into Straight Time",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "blues-rock"
+      ],
+      "bpm": [
+        110,
+        130
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 64,
+      "path": "pink-floyd/pf-odd-meter-to-straight.json"
+    },
+    {
+      "id": "pf-atmospheric-suite",
+      "title": "Atmospheric Suite",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "ambient-rock"
+      ],
+      "bpm": [
+        55,
+        80
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 136,
+      "path": "pink-floyd/pf-atmospheric-suite.json"
+    },
+    {
+      "id": "pr-rock-stomp-vamp",
+      "title": "Rock Stomp with Vamp-Out",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "blues-rock",
+        "hard-rock"
+      ],
+      "bpm": [
+        105,
+        125
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 100,
+      "path": "patricio-rey/pr-rock-stomp-vamp.json"
+    },
+    {
+      "id": "pr-ska-offbeat-groove",
+      "title": "Offbeat Ska-Rock Groove",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "ska",
+        "alt-rock"
+      ],
+      "bpm": [
+        120,
+        150
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 92,
+      "path": "patricio-rey/pr-ska-offbeat-groove.json"
+    },
+    {
+      "id": "pr-ballad-12-8",
+      "title": "Ballad in 12/8 Feel",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "ballad",
+        "blues-rock"
+      ],
+      "bpm": [
+        56,
+        72
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 60,
+      "path": "patricio-rey/pr-ballad-12-8.json"
+    },
+    {
+      "id": "su-dub-bass-led",
+      "title": "Dub Bass-Led Groove",
+      "lane": "sumo",
+      "genres": [
+        "dub-reggae",
+        "post-punk",
+        "rock-nacional"
+      ],
+      "bpm": [
+        75,
+        95
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "sumo/su-dub-bass-led.json"
+    },
+    {
+      "id": "su-postpunk-motorik",
+      "title": "Post-Punk Motorik Drive",
+      "lane": "sumo",
+      "genres": [
+        "post-punk",
+        "new-wave",
+        "rock-nacional"
+      ],
+      "bpm": [
+        118,
+        140
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "sumo/su-postpunk-motorik.json"
+    },
+    {
+      "id": "su-ska-new-wave-quick",
+      "title": "Quick Ska New-Wave",
+      "lane": "sumo",
+      "genres": [
+        "ska",
+        "new-wave",
+        "rock-nacional"
+      ],
+      "bpm": [
+        140,
+        170
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "sumo/su-ska-new-wave-quick.json"
+    },
+    {
+      "id": "ss-bluesy-hard-jam",
+      "title": "Bluesy Hard-Rock Jam",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "blues-rock",
+        "hard-rock",
+        "rock-nacional"
+      ],
+      "bpm": [
+        80,
+        105
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "spinetta-y-los-socios-del-desierto/ss-bluesy-hard-jam.json"
+    },
+    {
+      "id": "ss-poetic-ballad-lift",
+      "title": "Poetic Ballad with Key Lift",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "ballad",
+        "rock-nacional",
+        "jazz-rock"
+      ],
+      "bpm": [
+        65,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "spinetta-y-los-socios-del-desierto/ss-poetic-ballad-lift.json"
+    },
+    {
+      "id": "ss-psych-jazz-groove",
+      "title": "Psychedelic Jazz-Rock Groove",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "psychedelic",
+        "jazz-rock",
+        "rock-nacional"
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "spinetta-y-los-socios-del-desierto/ss-psych-jazz-groove.json"
+    }
+  ]
+}

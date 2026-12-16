@@ -1,0 +1,144 @@
+{
+  "id": "sg-odd-meter-twist",
+  "title": "Odd-Meter Twist (7/4 verses, 4/4 choruses)",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "heavy-rock",
+    "prog"
+  ],
+  "bpm": {
+    "min": 100,
+    "max": 125
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 64,
+  "approx_minutes": {
+    "min": 2.6,
+    "max": 3.3
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 3,
+      "bass": 2,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff in 7/4; establish the odd count before anything else.",
+      "time_sig": [
+        7,
+        4
+      ]
+    },
+    "verse": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "7/4 verse; drums stress the same accent pattern every bar so the count feels natural.",
+      "time_sig": [
+        7,
+        4
+      ]
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Land in straight 4/4; the relief of the meter change is the hook."
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "7/4 again with one change in the guitar part.",
+      "time_sig": [
+        7,
+        4
+      ]
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Straight 4/4, sparse."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Solo over a 4/4 section so it can stretch out."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Final chorus, 4/4."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Back to the 7/4 riff to close.",
+      "time_sig": [
+        7,
+        4
+      ]
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The singer wants something unusual but still catchy; the groove has a lopsided count the ear can lock onto.",
+  "avoid": "More than two meters; changing meter in the middle of a phrase.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

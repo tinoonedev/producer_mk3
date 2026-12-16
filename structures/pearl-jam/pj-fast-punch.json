@@ -1,0 +1,117 @@
+{
+  "id": "pj-fast-punch",
+  "title": "Fast Punch",
+  "lane": "pearl-jam",
+  "reference_lane": "lane of Pearl Jam",
+  "genres": [
+    "grunge",
+    "punk",
+    "hard-rock"
+  ],
+  "bpm": {
+    "min": 150,
+    "max": 180
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 1.8,
+    "max": 2.1
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": -2,
+      "bass": -4,
+      "guitar": -3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Straight into the riff, drums fill into bar 1."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Driving eighths on the bass; guitar chugs, drums keep a steady backbeat."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open chords, crash on the downbeat, backbeat stays hard."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same as verse with a tighter hi-hat; add a guitar answer line."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Half-time or breakdown for the contrast; build back with a floor-tom roll."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Double chorus, no letting go."
+    },
+    "tag": {
+      "bars": 4,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Repeat the last phrase and end on a unison hit."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "tag"
+  ],
+  "use_when": "The song is short, urgent and shouted; the singer wants aggression.",
+  "avoid": "Slowing down for a bridge ballad; long solos.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -1,0 +1,110 @@
+{
+  "id": "pf-slow-epic-solo",
+  "title": "Slow Epic with Climactic Solo",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "prog",
+    "ballad"
+  ],
+  "bpm": {
+    "min": 60,
+    "max": 80
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 4.8,
+    "max": 6.4
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 10,
+      "bass": 8,
+      "keys": 5,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and clean guitar alone."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Soft drums, bass long notes, keys hold the harmony."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar fills the space; drums open up."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Same chords, more texture."
+    },
+    "solo": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar solo over a steady vamp; long sustained bends."
+    },
+    "outro-vamp": {
+      "bars": 24,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Vamp that repeats and fades; the guitar continues to play over it."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "outro-vamp"
+  ],
+  "use_when": "The song has a sad or yearning mood; a lead guitar moment is the emotional peak.",
+  "avoid": "Fast tempos; short solos; staccato playing.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

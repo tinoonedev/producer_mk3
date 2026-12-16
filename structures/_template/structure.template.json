@@ -1,0 +1,71 @@
+{
+  "id": "xx-short-slug",
+  "title": "Human-readable title",
+  "lane": "lane-folder-name",
+  "reference_lane": "lane of <band>",
+  "genres": [
+    "genre-one",
+    "genre-two"
+  ],
+  "bpm": {
+    "min": 90,
+    "max": 110
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 0,
+  "approx_minutes": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 0,
+      "bass": 0,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "What this section does."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "..."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "..."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus"
+  ],
+  "use_when": "One sentence on when a producer should pick this structure.",
+  "avoid": "One sentence on what breaks it.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

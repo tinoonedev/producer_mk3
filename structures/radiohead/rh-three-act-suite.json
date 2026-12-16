@@ -1,0 +1,139 @@
+{
+  "id": "rh-three-act-suite",
+  "title": "Three-Act Suite",
+  "lane": "radiohead",
+  "reference_lane": "lane of Radiohead",
+  "genres": [
+    "art-rock",
+    "prog",
+    "alt-rock"
+  ],
+  "bpm": {
+    "min": 80,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 108,
+  "approx_minutes": {
+    "min": 4.1,
+    "max": 5.1
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 3,
+      "bass": 2,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic guitar sets the first act."
+    },
+    "act1-verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Mid-tempo groove with a slightly off-kilter feel."
+    },
+    "act1-refrain": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Contrast: guitar drops out, keys add a haunting pad."
+    },
+    "act2-slow": {
+      "bars": 24,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Slow dreamlike second act in a flowing 3/4; drums stay out.",
+      "time_sig": [
+        3,
+        4
+      ]
+    },
+    "build": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Drums return, tension rising into the third act."
+    },
+    "act3-riff": {
+      "bars": 24,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Heavy riff section; the most energetic and aggressive part."
+    },
+    "act3-solo": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar chaos over the riff."
+    },
+    "act1-return": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The first-act melody returns, transformed."
+    },
+    "coda": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys and silence."
+    }
+  },
+  "structure": [
+    "intro",
+    "act1-verse",
+    "act1-refrain",
+    "act2-slow",
+    "build",
+    "act3-riff",
+    "act3-solo",
+    "act1-return",
+    "coda"
+  ],
+  "use_when": "The singer has several moods to cover in one song and does not mind a long track.",
+  "avoid": "Fitting it into three minutes; unmotivated meter changes.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

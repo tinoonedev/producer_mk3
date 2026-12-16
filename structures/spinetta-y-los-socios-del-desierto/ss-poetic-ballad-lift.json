@@ -1,0 +1,120 @@
+{
+  "id": "ss-poetic-ballad-lift",
+  "title": "Poetic Ballad with Key Lift",
+  "lane": "spinetta-y-los-socios-del-desierto",
+  "reference_lane": "lane of Spinetta y los Socios del Desierto",
+  "genres": [
+    "ballad",
+    "rock-nacional",
+    "jazz-rock"
+  ],
+  "bpm": {
+    "min": 65,
+    "max": 85
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 4.1,
+    "max": 5.4
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys state the harmony with extended chords."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Very soft; the chords are the interest, the drums only mark time."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A fuller sound with richer harmony."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Add a countermelody in the guitar."
+    },
+    "interlude": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and guitar modulate up a whole step."
+    },
+    "chorus-lift": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The chorus in the new key, one step higher; the emotional peak.",
+      "key_shift": 2
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Back to the keys and guitar."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "interlude",
+    "chorus-lift",
+    "outro"
+  ],
+  "use_when": "The lyric is poetic and tender; the chord colour matters as much as the melody.",
+  "avoid": "Plain triads throughout; a key change that is not prepared by the interlude.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

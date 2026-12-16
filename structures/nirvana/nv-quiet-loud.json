@@ -1,0 +1,128 @@
+{
+  "id": "nv-quiet-loud",
+  "title": "Quiet-Loud Verse/Chorus",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "grunge",
+    "alt-rock",
+    "punk"
+  ],
+  "bpm": {
+    "min": 100,
+    "max": 125
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 72,
+  "approx_minutes": {
+    "min": 2.3,
+    "max": 2.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 2,
+      "bass": 0,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "guitar"
+      ],
+      "role": "Guitar riff with simple drums."
+    },
+    "verse": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Quiet: bass leads, drums only kick and rim or closed hat, guitar clean or muted."
+    },
+    "prechorus": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Snare builds, guitar starts to distort; tension before the drop."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Loud: full kit with crash, distorted power chords, bass on eighth notes."
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Quiet again, slightly louder than verse 1."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The solo states the vocal melody first, then bends away from it; no flashy runs."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chorus played twice, no break between."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff repeats and falls apart or stops."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "verse2",
+    "prechorus",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song has a simple loop of three or four chords and the singer can go from a murmur to a shout.",
+  "avoid": "A solo that does not follow the melody; more than four chords in a loop.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

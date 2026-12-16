@@ -1,0 +1,130 @@
+{
+  "id": "pr-ska-offbeat-groove",
+  "title": "Offbeat Ska-Rock Groove",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "ska",
+    "alt-rock"
+  ],
+  "bpm": {
+    "min": 120,
+    "max": 150
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 92,
+  "approx_minutes": {
+    "min": 2.5,
+    "max": 3.1
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 2,
+      "bass": 0,
+      "keys": 4,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Bass and drums set the pulse; guitar enters with the offbeat chop."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar plays offbeat chops; bass walks around the chord roots."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys double the offbeats; drums open the hi-hat."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More bass movement."
+    },
+    "dub-break": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums only, with echoes if the mix allows."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Short guitar or keys solo."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Groove continues, thins out."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "dub-break",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is dancy, playful or ironic and the singer wants a skanking feel.",
+  "avoid": "Heavy distorted guitars; heavy kick patterns that fight the offbeats.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

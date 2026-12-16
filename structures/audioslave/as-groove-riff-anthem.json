@@ -1,0 +1,128 @@
+{
+  "id": "as-groove-riff-anthem",
+  "title": "Groove-Riff Anthem",
+  "lane": "audioslave",
+  "reference_lane": "lane of Audioslave",
+  "genres": [
+    "hard-rock",
+    "alt-rock",
+    "heavy-rock"
+  ],
+  "bpm": {
+    "min": 100,
+    "max": 120
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 2.9,
+    "max": 3.5
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 2,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Main riff, drums joined by the kick on bar 1."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Bass and drums form a tight pocket; the guitar plays sparse stabs."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Big open chords; the vocal range is the highest of the song."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More guitar texture; drums add open-hat accents."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Effects-driven solo: rhythmic noise and pitch tricks rather than scale runs."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Breakdown to bass, drums and one guitar texture."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff returns and stops on a hit."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song has a heavy groove and a strong, powerful singer with a big hook.",
+  "avoid": "Busy bass lines that fight the riff; long intros.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

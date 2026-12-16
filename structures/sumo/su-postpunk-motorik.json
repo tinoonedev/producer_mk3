@@ -1,0 +1,117 @@
+{
+  "id": "su-postpunk-motorik",
+  "title": "Post-Punk Motorik Drive",
+  "lane": "sumo",
+  "reference_lane": "lane of Sumo",
+  "genres": [
+    "post-punk",
+    "new-wave",
+    "rock-nacional"
+  ],
+  "bpm": {
+    "min": 118,
+    "max": 140
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 2.5,
+    "max": 3.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 0,
+      "bass": -2,
+      "keys": 0,
+      "guitar": -2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Locked kick and bass pulse; no melody yet."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Repetitive two-chord vamp, guitar chops."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Same vamp, keys add a drone or ostinato."
+    },
+    "pullback": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "Drums and guitar drop out."
+    },
+    "build": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Drums add open hi-hat, guitar adds texture."
+    },
+    "peak": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Fullest section; the vamp turns urgent."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Back to kick and bass."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "verse2",
+    "pullback",
+    "build",
+    "peak",
+    "outro"
+  ],
+  "use_when": "The song is hypnotic and repetitive; the singer delivers lyrics in a flat or half-spoken style.",
+  "avoid": "A chorus change in harmony; a big guitar solo.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "nv-quiet-confessional",
+  "title": "Quiet Confessional",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "alt-rock",
+    "ballad",
+    "acoustic"
+  ],
+  "bpm": {
+    "min": 70,
+    "max": 95
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 76,
+  "approx_minutes": {
+    "min": 3.2,
+    "max": 4.3
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Solo guitar states the pattern."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Brushed or very soft drums, bass long notes, guitar picks or strums softly."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Slightly more drums; guitar strums open; the lift is small on purpose."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Add a bass movement fill between lines."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar plays the vocal melody, simply."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The loudest point, still held back."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Guitar alone ends the song."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is raw, personal and quiet; it should feel unplugged.",
+  "avoid": "A heavy final chorus. The restraint carries the song.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

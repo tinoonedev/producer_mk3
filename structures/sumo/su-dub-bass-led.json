@@ -1,0 +1,106 @@
+{
+  "id": "su-dub-bass-led",
+  "title": "Dub Bass-Led Groove",
+  "lane": "sumo",
+  "reference_lane": "lane of Sumo",
+  "genres": [
+    "dub-reggae",
+    "post-punk",
+    "rock-nacional"
+  ],
+  "bpm": {
+    "min": 75,
+    "max": 95
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 3.7,
+    "max": 4.7
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 2,
+      "keys": 6,
+      "guitar": 6
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums alone; the groove is the hook."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar plays offbeat chops; bass carries the melody."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys enter with sustained chords; guitar opens."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Add a second guitar texture."
+    },
+    "dub-break": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Parts drop in and out as fader moves; bass stays central."
+    },
+    "outro": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Groove repeats and fades; the bass is the last thing left."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "dub-break",
+    "chorus",
+    "outro"
+  ],
+  "use_when": "The song is sparse, hypnotic and bass-centred; the singer talks or chants rather than belts.",
+  "avoid": "Busy guitars; fills in every bar. Space is the style.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

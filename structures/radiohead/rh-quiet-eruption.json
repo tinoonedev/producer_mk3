@@ -1,0 +1,129 @@
+{
+  "id": "rh-quiet-eruption",
+  "title": "Quiet Verse, Noise Eruption",
+  "lane": "radiohead",
+  "reference_lane": "lane of Radiohead",
+  "genres": [
+    "alt-rock",
+    "art-rock"
+  ],
+  "bpm": {
+    "min": 80,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 84,
+  "approx_minutes": {
+    "min": 3.4,
+    "max": 4.2
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Clean, close guitar alone."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Minimal: soft drums, bass long notes, guitar arpeggios."
+    },
+    "lift": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar adds a stabbing rhythm that announces the eruption."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Distorted guitar with noise bursts, drums crash."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same pattern with added texture."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Different harmony; slower build."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Everything at maximum; guitar noise is the peak."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fades into keys and guitar echoes."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "lift",
+    "chorus",
+    "verse2",
+    "lift",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is anxious or self-doubting; the singer can whisper and also cry out.",
+  "avoid": "A comfortable middle level. Contrast is the structure.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

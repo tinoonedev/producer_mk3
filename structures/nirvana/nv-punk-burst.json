@@ -1,0 +1,117 @@
+{
+  "id": "nv-punk-burst",
+  "title": "Punk Burst",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "punk",
+    "grunge",
+    "alt-rock"
+  ],
+  "bpm": {
+    "min": 160,
+    "max": 190
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 1.7,
+    "max": 2.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": -3,
+      "bass": -3,
+      "guitar": -3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff starts on the downbeat."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Steady downstroke eighths, snare on 2 and 4, no ornament."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open chords and crash; vocal doubles go on top."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same pattern with a variation in the drum fill at bar 8."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Half-time for contrast, then a fast roll back into the chorus."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "tag": {
+      "bars": 4,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Ends fast and hard."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "tag"
+  ],
+  "use_when": "The song should be under three minutes and the singer wants raw energy.",
+  "avoid": "Keys; polish. Slight roughness in the feel is the style.",
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}
