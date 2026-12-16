@@ -38,3 +38,14 @@ def test_write_pattern_clips_overlong_note(tmp_path):
             end_tick = tick
     assert end_tick == 4 * TPB
     assert off_tick == 4 * TPB
+
+
+def test_write_pattern_zero_length_note_is_not_left_hanging(tmp_path):
+    path = tmp_path / "p.mid"
+    write_pattern(
+        path, bpm=90, time_sig=(4, 4), bars=1, notes=[Note(1, 0, 40, 90), Note(2, 0.0001, 43, 90)]
+    )
+    sequence = [
+        (m.type, m.note) for m in mido.MidiFile(path).tracks[0] if m.type in ("note_on", "note_off")
+    ]
+    assert sequence == [("note_on", 40), ("note_off", 40), ("note_on", 43), ("note_off", 43)]

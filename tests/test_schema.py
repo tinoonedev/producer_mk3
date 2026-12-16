@@ -120,3 +120,27 @@ def test_scale_pcs_d_major():
     assert len(pcs) == 7
     assert 1 in pcs  # C#
     assert 0 not in pcs  # C natural
+
+
+@pytest.mark.parametrize("name", ["../escape", "Verse One", "a/b", ""])
+def test_section_name_must_be_a_slug(tmp_path, name):
+    def mutate(d):
+        d["sections"][name] = copy.deepcopy(d["sections"]["verse"])
+
+    with pytest.raises(SongError, match="section"):
+        load_song(write_song(tmp_path, mutate))
+
+
+@pytest.mark.parametrize("time_sig", [[6, 8], [12, 8], [3, 2]])
+def test_time_signature_unit_other_than_4_is_rejected(tmp_path, time_sig):
+    with pytest.raises(SongError, match="time_sig"):
+        load_song(write_song(tmp_path, lambda d: d.update(time_sig=time_sig)))
+
+
+@pytest.mark.parametrize(
+    "field, value",
+    [("sections", []), ("time_sig", 5), ("feel", "straight"), ("structure", 5), ("style_tags", 5)],
+)
+def test_wrongly_typed_fields_raise_songerror(tmp_path, field, value):
+    with pytest.raises(SongError):
+        load_song(write_song(tmp_path, lambda d: d.update({field: value})))

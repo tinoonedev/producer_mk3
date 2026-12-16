@@ -42,7 +42,8 @@ def write_pattern(
         on = round(note.start * TICKS_PER_BEAT)
         if on >= end:
             continue
-        off = min(round((note.start + note.length) * TICKS_PER_BEAT), end)
+        # at least one tick long, so the note-off never sorts before its note-on
+        off = max(min(round((note.start + note.length) * TICKS_PER_BEAT), end), on + 1)
         events.append((on, 1, mido.Message("note_on", note=note.pitch, velocity=note.velocity)))
         events.append((off, 0, mido.Message("note_off", note=note.pitch, velocity=0)))
 

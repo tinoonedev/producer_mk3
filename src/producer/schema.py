@@ -64,7 +64,9 @@ def _int_in(value, field: str, low: int, high: int) -> int:
 
 def _parse_section(name: str, raw: dict) -> Section:
     where = f"section {name}"
-    bars = _int_in(_require(raw, "bars"), f"{where}: bars", 1, 128)
+    if not _SLUG.match(name):
+        raise SongError(f"section name must match [a-z0-9-]+, got {name!r}")
+    bars =_int_in(_require(raw, "bars"), f"{where}: bars", 1, 128)
     energy = _int_in(_require(raw, "energy"), f"{where}: energy", 1, 5)
     chords = tuple(_require(raw, "chords"))
     if len(chords) != bars:
@@ -84,7 +86,13 @@ def load_song(path: Path) -> Song:
         raise SongError(f"cannot read {path}: {exc}") from exc
     if not isinstance(data, dict):
         raise SongError("song.json must contain an object")
+    try:
+        return _build_song(data)
+    except (AttributeError, TypeError, KeyError) as exc:
+        raise SongError(f"malformed song.json: {exc}") from exc
 
+
+def _build_song(data: dict) -> Song:
     song_id = _require(data, "id")
     if not isinstance(song_id, str) or not _SLUG.match(song_id):
         raise SongError(f"id must match [a-z0-9-]+, got {song_id!r}")
@@ -93,6 +101,8 @@ def load_song(path: Path) -> Song:
     time_sig = _require(data, "time_sig")
     if len(time_sig) != 2 or not all(isinstance(n, int) and n > 0 for n in time_sig):
         raise SongError(f"time_sig must be [beats, unit], got {time_sig!r}")
+    if time_sig[1] != 4:
+        raise SongError(f"time_sig unit must be 4 (only x/4 meters are supported), got {time_sig!r}")
     mode = _require(data, "mode")
     key = _require(data, "key")
     try:

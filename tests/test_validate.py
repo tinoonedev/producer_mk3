@@ -99,3 +99,14 @@ def test_validate_library_collects_per_folder(make_song, tmp_path):
     assert result["good"] == []
     assert any("missing" in e for e in result["broken"])
     assert any("song.json" in e for e in result["not-a-song"])
+
+
+def test_overlapping_same_pitch_notes_reported(make_song):
+    song = make_song(notes={"bass": [(0, 2, 40), (1, 2, 40)]})  # second hit retriggers a ringing note
+    errors = validate_song_dir(song)
+    assert any("verse/bass" in e and "overlap" in e for e in errors)
+
+
+def test_touching_same_pitch_notes_are_fine(make_song):
+    song = make_song(notes={"bass": [(0, 1, 40), (1, 1, 40)]})  # off and next on share a tick
+    assert validate_song_dir(song) == []

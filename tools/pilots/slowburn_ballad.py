@@ -115,7 +115,7 @@ def guitar_verse(chords: list[str]) -> list[Note]:
         pitches = stack(pcs + [pcs[0]], 50)
         for step, idx in enumerate((0, 1, 2, 3, 2, 1, 2, 1)):
             vel = 70 if step == 0 else 60 if step % 2 == 0 else 54
-            notes.append(Note(bar * 4 + step * 0.5, 1.2, pitches[idx], vel))
+            notes.append(Note(bar * 4 + step * 0.5, 0.95, pitches[idx], vel))
     return notes
 
 

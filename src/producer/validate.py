@@ -75,6 +75,7 @@ def _check_midi(path: Path, label: str, song: Song, bars: int, inst: str) -> lis
     tempos: list[int] = []
     time_sigs: list[tuple[int, int]] = []
     notes: list[tuple[int, int, int | None]] = []  # pitch, on tick, off tick
+    overlaps = 0  # same pitch struck again while still sounding
     end_tick = 0
     for track in mid.tracks:
         tick = 0
@@ -87,6 +88,7 @@ def _check_midi(path: Path, label: str, song: Song, bars: int, inst: str) -> lis
                 time_sigs.append((msg.numerator, msg.denominator))
             elif msg.type == "note_on" and msg.velocity > 0:
                 if msg.note in pending:
+                    overlaps += 1
                     notes.append((msg.note, pending[msg.note], tick))
                 pending[msg.note] = tick
             elif msg.type in ("note_off", "note_on") and msg.note in pending:
@@ -116,6 +118,12 @@ def _check_midi(path: Path, label: str, song: Song, bars: int, inst: str) -> lis
     if not notes:
         errors.append(f"{label}: no notes")
         return errors
+
+    if overlaps:
+        errors.append(
+            f"{label}: {overlaps} overlapping same-pitch note(s): the earlier note-off "
+            "would cut the retriggered note short"
+        )
 
     past_end = [n for n in notes if n[2] is None or n[2] > expected]
     if past_end:

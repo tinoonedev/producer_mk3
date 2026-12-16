@@ -32,17 +32,17 @@ The slug is lowercase letters, digits and hyphens, and must equal both the folde
 | `reference_lane` | the lane the song is an analogue of |
 | `style_tags` | search tags (`alt-rock`, `90s`, ...) |
 | `bpm` | integer, 40 to 220 |
-| `time_sig` | `[beats, unit]`, e.g. `[4, 4]` |
+| `time_sig` | `[beats, 4]`, e.g. `[4, 4]` or `[3, 4]`. Only quarter-note meters for now: 6/8 and similar are rejected, because a bar's length would be mismeasured |
 | `key`, `mode` | tonic (`D`, `F#`, `Bb`) and `major` or `minor` (natural) |
 | `feel.swing` | 0.0 is straight |
 | `feel.push_pull_ms` | per instrument, **positive = behind the beat, negative = ahead** |
-| `sections.<name>` | `bars`, `energy` (1 to 5), `chords` (one per bar), `instruments` |
+| `sections.<name>` | `bars`, `energy` (1 to 5), `chords` (one per bar), `instruments`. Section names are lowercase letters, digits and hyphens, because they become folder and file names |
 | `structure` | the section names in song order; a section can repeat |
 
 ## Conventions
 
 - **MIDI on the grid.** Patterns are quantised, with velocities authored for dynamics (accents, ghost notes, build-ups). The `feel` offsets are metadata: the producer engine applies them at export time, so do not bake them into the MIDI.
-- **480 ticks per beat**, tempo and time-signature meta messages equal to `song.json`, and a length of exactly `bars x beats per bar`. Notes must not run past the end of the section.
+- **480 ticks per beat**, tempo and time-signature meta messages equal to `song.json`, and a length of exactly `bars x beats per bar`. Notes must not run past the end of the section, and the same pitch must not be struck again while it is still sounding (the earlier note-off would cut the new note short). End a note before the same pitch comes round again.
 - **Drum notes** use the Abbey Road 70s Drummer default keys: kick 36, snare 38, closed hat 42, crash 49, ride 51. Nothing else is allowed yet. This map comes from the kit's manual and is **not yet verified inside Maschine**: the kit loading in Maschine standalone, a drum file importing onto its Sound and the hats by ear are still open.
 - **Note ranges:** bass 28 to 67, keys 36 to 96, guitar 40 to 88.
 - **Pattern-engine guitars** (Strummed Acoustic, Electric Storm and Mint) ignore velocity and are conducted with keyswitches and pitch-wheel data. The library stores plain notes for guitar; conversion to those instruments' controls belongs to the producer engine.
