@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from producer.authoring import SNARE, Note, write_pattern
-from producer.theory import chord_root_pc
+from producer.theory import triad_pcs
 
 LIBRARY = Path(__file__).resolve().parents[2] / "library"
 
@@ -19,15 +19,6 @@ def hit(start: float, pitch: int, vel: int, length: float = 0.25) -> Note:
 def snare_roll(origin: float, velocities=(60, 70, 80, 92)) -> list[Note]:
     """Four sixteenth snares on the last beat of the bar starting at `origin`."""
     return [hit(origin + 3 + i * 0.25, SNARE, v) for i, v in enumerate(velocities)]
-
-
-def triad_pcs(chord: str) -> list[int]:
-    """Root, third and fifth pitch classes of a chord (slash bass is ignored)."""
-    head = chord.split("/")[0]
-    root = chord_root_pc(head)
-    quality = head[1:].lstrip("#b")
-    third = 3 if quality.startswith("m") and not quality.startswith("maj") else 4
-    return [root, (root + third) % 12, (root + 7) % 12]
 
 
 def bass_pitch(pc: int, low: int = 31) -> int:

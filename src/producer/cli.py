@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from producer.export import export_song
+from producer.sanity import check_song
 from producer.schema import SongError, load_song
 from producer.validate import validate_library
 
@@ -66,9 +67,26 @@ def _cmd_export(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_check(args: argparse.Namespace) -> int:
+    song_dir = Path(args.song_dir)
+    if not (song_dir / "song.json").is_file():
+        print(f"error: no song.json in {song_dir}", file=sys.stderr)
+        return 1
+    failures = check_song(song_dir)
+    for failure in failures:
+        print(f"FAIL {failure}")
+    if not failures:
+        print("ok")
+    return 1 if failures else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
+
+    p_check = sub.add_parser("check", help="validate and musically check one song folder")
+    p_check.add_argument("song_dir")
+    p_check.set_defaults(func=_cmd_check)
 
     p_validate = sub.add_parser("validate", help="check every song in the library")
     p_validate.add_argument("library", nargs="?", default="library")
