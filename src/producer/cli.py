@@ -6,6 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
+from producer.catalog import describe, load_catalog, propose
 from producer.export import export_song
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
@@ -80,9 +81,33 @@ def _cmd_check(args: argparse.Namespace) -> int:
     return 1 if failures else 0
 
 
+def _cmd_propose(args: argparse.Namespace) -> int:
+    library = Path(args.library)
+    if not library.is_dir():
+        print(f"error: no such library folder: {library}", file=sys.stderr)
+        return 1
+    try:
+        proposal = propose(
+            load_catalog(library), args.style, bpm=args.bpm, key=args.key, mode=args.mode
+        )
+    except ValueError as exc:  # NoMatchError and bad key names
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print(describe(proposal))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
+
+    p_propose = sub.add_parser("propose", help="propose a structure, BPM and key for a style")
+    p_propose.add_argument("style", nargs="*", help="style words, e.g. ballad 90s")
+    p_propose.add_argument("--bpm", type=int)
+    p_propose.add_argument("--key")
+    p_propose.add_argument("--mode", choices=["major", "minor"])
+    p_propose.add_argument("--library", default="library")
+    p_propose.set_defaults(func=_cmd_propose)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")
