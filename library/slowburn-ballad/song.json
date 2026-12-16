@@ -1,0 +1,144 @@
+{
+  "id": "slowburn-ballad",
+  "title": "Slow-Burn Ballad",
+  "reference_lane": "lane of Black by Pearl Jam",
+  "style_tags": [
+    "alt-rock",
+    "90s",
+    "ballad",
+    "slow-burn"
+  ],
+  "bpm": 80,
+  "time_sig": [
+    4,
+    4
+  ],
+  "key": "D",
+  "mode": "major",
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 10,
+      "bass": 6,
+      "keys": 4,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "chords": [
+        "D",
+        "D",
+        "Bm",
+        "A"
+      ],
+      "instruments": [
+        "keys",
+        "guitar"
+      ]
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "chords": [
+        "D",
+        "Bm",
+        "G",
+        "A",
+        "D",
+        "Bm",
+        "G",
+        "A",
+        "D",
+        "Bm",
+        "G",
+        "A",
+        "D",
+        "Bm",
+        "G",
+        "A"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "chorus": {
+      "bars": 16,
+      "energy": 4,
+      "chords": [
+        "G",
+        "D/F#",
+        "Em",
+        "A",
+        "G",
+        "D/F#",
+        "Em",
+        "A",
+        "G",
+        "D/F#",
+        "Em",
+        "A",
+        "G",
+        "A",
+        "Bm",
+        "A"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar",
+        "keys"
+      ]
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "chords": [
+        "Bm",
+        "A",
+        "G",
+        "D",
+        "Bm",
+        "A",
+        "G",
+        "A"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ]
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "chords": [
+        "D",
+        "D/F#",
+        "G",
+        "D",
+        "D",
+        "G",
+        "D",
+        "D"
+      ],
+      "instruments": [
+        "keys"
+      ]
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse",
+    "chorus",
+    "bridge",
+    "chorus",
+    "outro"
+  ]
+}
