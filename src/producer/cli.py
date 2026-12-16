@@ -8,6 +8,7 @@ from pathlib import Path
 
 from producer.catalog import describe, load_catalog, propose
 from producer.export import export_song
+from producer.feel import build_profile, save_profile
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
 from producer.sheet import new_song
@@ -118,6 +119,32 @@ def _cmd_new(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_feel_build(args: argparse.Namespace) -> int:
+    grooves = Path(args.grooves_dir)
+    out = Path(args.out)
+    if not grooves.is_dir():
+        print(f"error: no such folder: {grooves}", file=sys.stderr)
+        return 1
+    if out.exists():
+        print(f"error: {out} already exists; choose another --out", file=sys.stderr)
+        return 1
+    profile = build_profile(grooves)
+    if not profile["files"]:
+        print(f"error: no MIDI files found under {grooves}", file=sys.stderr)
+        return 1
+    save_profile(profile, out)
+    print(f"read {profile['files']} files, wrote {out}")
+    for voice, classes in profile["voices"].items():
+        for cls, cell in classes.items():
+            off, vel = cell["offset_beats"], cell["velocity"]
+            print(
+                f"  {voice:6} {cls:9} n={cell['n']:6} "
+                f"offset {off['mean']:+.4f} sd {off['sd']:.4f} beat; "
+                f"velocity {vel['mean']:.0f} sd {vel['sd']:.0f}"
+            )
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -141,6 +168,11 @@ def main(argv: list[str] | None = None) -> int:
     p_new.add_argument("--songs-dir", default="songs")
     p_new.add_argument("--library", default="library")
     p_new.set_defaults(func=_cmd_new)
+
+    p_feel = sub.add_parser("feel-build", help="measure human drum feel from a folder of grooves")
+    p_feel.add_argument("grooves_dir")
+    p_feel.add_argument("--out", required=True)
+    p_feel.set_defaults(func=_cmd_feel_build)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")

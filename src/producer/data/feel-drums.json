@@ -1,0 +1,216 @@
+{
+  "files": 2000,
+  "source": "MIDI Files",
+  "voices": {
+    "crash": {
+      "eighth": {
+        "n": 316,
+        "offset_beats": {
+          "mean": -0.000989,
+          "sd": 0.028474
+        },
+        "velocity": {
+          "mean": 99.702532,
+          "sd": 17.188644
+        }
+      },
+      "quarter": {
+        "n": 652,
+        "offset_beats": {
+          "mean": 0.003131,
+          "sd": 0.017032
+        },
+        "velocity": {
+          "mean": 111.315951,
+          "sd": 10.299869
+        }
+      },
+      "sixteenth": {
+        "n": 28,
+        "offset_beats": {
+          "mean": -0.039807,
+          "sd": 0.057194
+        },
+        "velocity": {
+          "mean": 100.142857,
+          "sd": 14.406631
+        }
+      }
+    },
+    "hat": {
+      "eighth": {
+        "n": 3706,
+        "offset_beats": {
+          "mean": -0.004998,
+          "sd": 0.016449
+        },
+        "velocity": {
+          "mean": 95.641932,
+          "sd": 23.302904
+        }
+      },
+      "quarter": {
+        "n": 4810,
+        "offset_beats": {
+          "mean": -0.002991,
+          "sd": 0.016262
+        },
+        "velocity": {
+          "mean": 97.634511,
+          "sd": 20.949486
+        }
+      },
+      "sixteenth": {
+        "n": 2218,
+        "offset_beats": {
+          "mean": -0.006293,
+          "sd": 0.015812
+        },
+        "velocity": {
+          "mean": 73.264202,
+          "sd": 15.216401
+        }
+      }
+    },
+    "kick": {
+      "eighth": {
+        "n": 2377,
+        "offset_beats": {
+          "mean": -0.002783,
+          "sd": 0.019667
+        },
+        "velocity": {
+          "mean": 111.111485,
+          "sd": 12.455786
+        }
+      },
+      "quarter": {
+        "n": 6146,
+        "offset_beats": {
+          "mean": -0.005264,
+          "sd": 0.012667
+        },
+        "velocity": {
+          "mean": 112.48015,
+          "sd": 10.369218
+        }
+      },
+      "sixteenth": {
+        "n": 2168,
+        "offset_beats": {
+          "mean": -0.007447,
+          "sd": 0.030871
+        },
+        "velocity": {
+          "mean": 106.897601,
+          "sd": 14.812532
+        }
+      }
+    },
+    "ride": {
+      "eighth": {
+        "n": 2000,
+        "offset_beats": {
+          "mean": -0.002708,
+          "sd": 0.015025
+        },
+        "velocity": {
+          "mean": 95.868,
+          "sd": 18.674945
+        }
+      },
+      "quarter": {
+        "n": 2417,
+        "offset_beats": {
+          "mean": 0.001439,
+          "sd": 0.014618
+        },
+        "velocity": {
+          "mean": 105.470832,
+          "sd": 17.87177
+        }
+      },
+      "sixteenth": {
+        "n": 851,
+        "offset_beats": {
+          "mean": -0.005753,
+          "sd": 0.030426
+        },
+        "velocity": {
+          "mean": 88.412456,
+          "sd": 19.915752
+        }
+      }
+    },
+    "snare": {
+      "eighth": {
+        "n": 1665,
+        "offset_beats": {
+          "mean": -0.003109,
+          "sd": 0.030647
+        },
+        "velocity": {
+          "mean": 96.75015,
+          "sd": 30.799556
+        }
+      },
+      "quarter": {
+        "n": 6286,
+        "offset_beats": {
+          "mean": -0.002593,
+          "sd": 0.02008
+        },
+        "velocity": {
+          "mean": 117.471842,
+          "sd": 14.640699
+        }
+      },
+      "sixteenth": {
+        "n": 5015,
+        "offset_beats": {
+          "mean": 0.006379,
+          "sd": 0.037951
+        },
+        "velocity": {
+          "mean": 77.13679,
+          "sd": 28.969831
+        }
+      }
+    },
+    "tom": {
+      "eighth": {
+        "n": 1015,
+        "offset_beats": {
+          "mean": -0.002135,
+          "sd": 0.02746
+        },
+        "velocity": {
+          "mean": 103.402956,
+          "sd": 18.288282
+        }
+      },
+      "quarter": {
+        "n": 842,
+        "offset_beats": {
+          "mean": 0.001188,
+          "sd": 0.027595
+        },
+        "velocity": {
+          "mean": 110.586698,
+          "sd": 14.226041
+        }
+      },
+      "sixteenth": {
+        "n": 1015,
+        "offset_beats": {
+          "mean": -0.008313,
+          "sd": 0.046183
+        },
+        "velocity": {
+          "mean": 106.478818,
+          "sd": 16.158004
+        }
+      }
+    }
+  }
+}
