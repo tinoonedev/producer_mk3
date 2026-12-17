@@ -38,7 +38,21 @@ The song path, with its gates, is in `docs/workflow.md`: brief, structure, song 
 - `structures/_shared/arrangement-rules.md`: lock-together, energy, entrances, feel, originality.
 - `docs/library-authoring.md`: song and library format. `README.md`: commands and status.
 - `docs/maschine/spike.md`: what is and is not verified inside Maschine, with tool-specific quirks.
+- `docs/instruments/`: Alvaro's guides to the standing sounds. See "Instrument guides".
 - `docs/superpowers/specs/`: design documents.
+
+## Instrument guides
+Alvaro wrote two guides. The producer follows them unless he says otherwise.
+- `docs/instruments/abbey-road-70s-drums.md`: read before `write drums`, and when reviewing or fixing drums.
+- `docs/instruments/prime-bass.md`: read before `write bass`, and when reviewing or fixing bass.
+
+Read only the sections the task needs (the files are long). Precedence, highest first:
+1. What Alvaro says in this session.
+2. What was observed in Maschine (`docs/maschine/spike.md`).
+3. The guide.
+4. The engine's defaults.
+
+Both guides mark their mappings as unverified candidates. Treat that as binding: rule 4 still limits which drum notes you suggest (kick 36, snare 38, closed hat 42, ride 51). Use any other articulation or keyswitch only when he asks for it, and say it is unverified. Never send a bass note that collides with a Prime Bass keyswitch. When a part departs from a guide, say where and why in the hand-over. Never say a part follows the guide and therefore sounds right (rule 5).
 
 ## Commands
 ```sh

@@ -5,7 +5,7 @@ description: Rock arranging craft for drums, bass, keys and guitar: what each in
 
 # Rock arranger
 
-Rules live in `structures/_shared/arrangement-rules.md` and the chosen lane README. This skill is the craft on top. Read both before judging a part. The reference lanes give feel and form only: never copy notes.
+Rules live in `structures/_shared/arrangement-rules.md` and the chosen lane README. This skill is the craft on top. Read both before judging a part. The reference lanes give feel and form only: never copy notes. For drums and bass also read the matching guide in `docs/instruments/`: Alvaro's guides win over this skill's defaults, and his words win over the guides (see `AGENTS.md`, "Instrument guides").
 
 ## One lead per section
 Pick what the ear follows (voice, riff, bass line, solo). Everything else serves it. Say which in the section notes.
