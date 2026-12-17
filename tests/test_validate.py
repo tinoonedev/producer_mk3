@@ -1,3 +1,5 @@
+import json
+
 from conftest import BASS_NOTES, TPB, write_midi
 
 from producer.validate import validate_library, validate_song_dir
@@ -78,9 +80,50 @@ def test_out_of_range_bass_note_reported(make_song):
 
 
 def test_drum_note_not_in_map_reported(make_song):
-    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 40)]})
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 60)]})
     errors = validate_song_dir(song)
     assert any("verse/drums" in e and "range" in e for e in errors)
+
+
+def _record_extended(song, *sections):
+    path = song / "song.json"
+    data = json.loads(path.read_text())
+    data.setdefault("sheet", {})["drum_patterns"] = {
+        name: {"groove": "x", "fill": None, "variant": 0, "extended": True} for name in sections
+    }
+    path.write_text(json.dumps(data))
+
+
+def test_drums_accept_the_whole_pad_range(make_song):
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 37), (2, 0.5, 43), (3, 0.5, 51)]})
+    assert validate_song_dir(song) == []
+
+
+def test_drum_note_outside_the_pad_range_is_rejected_without_a_record(make_song):
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 60)]})
+    errors = validate_song_dir(song)
+    assert any("verse/drums" in e and "out of range" in e for e in errors)
+
+
+def test_extended_record_allows_notes_outside_the_pad_range(make_song):
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 60)]})
+    _record_extended(song, "verse")
+    assert validate_song_dir(song) == []
+
+
+def test_extended_record_only_covers_its_own_section(make_song):
+    song = make_song(notes={"drums": [(0, 0.5, 36), (1, 0.5, 60)]})
+    path = song / "song.json"
+    data = json.loads(path.read_text())
+    data["sections"]["chorus"] = dict(data["sections"]["verse"])
+    data["structure"] = ["verse", "chorus"]
+    path.write_text(json.dumps(data))
+    write_midi(song / "chorus" / "drums.mid", bars=2, notes=[(0, 0.5, 36), (1, 0.5, 60)])
+    write_midi(song / "chorus" / "bass.mid", bars=2, notes=BASS_NOTES)
+    _record_extended(song, "verse")
+    errors = validate_song_dir(song)
+    assert any("chorus/drums" in e and "out of range" in e for e in errors)
+    assert not any("verse/drums" in e for e in errors)
 
 
 def test_wrong_ticks_per_beat_reported(make_song):

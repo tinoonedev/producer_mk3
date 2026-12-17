@@ -15,6 +15,7 @@ from dataclasses import replace
 from pathlib import Path
 
 from producer.authoring import Note, read_pattern, tidy, write_pattern
+from producer.drumpicks import DrumChoices, DrumPicker
 from producer.patterns import DEFAULT_DIR as DEFAULT_PATTERNS
 from producer.patterns import guitar_notes
 from producer.schema import load_song
@@ -175,15 +176,18 @@ def write_instrument(
     redo: bool = False,
     guitar_patterns: dict[str, str] | None = None,
     patterns_dir: Path | None = None,
+    drums: DrumChoices | None = None,
 ) -> tuple[list[Path], list[str]]:
     """Write one instrument for every section of the song; returns (files, warnings).
 
     For guitar, `guitar_patterns` maps a section key (or "*" for every section) to a
-    pattern id from the phrase library in `patterns_dir`. Sections without a choice
-    still come from the reference song.
+    pattern id from the phrase library in `patterns_dir`. For drums, `drums` picks kit
+    grooves the same way. Sections without a choice still come from the reference song.
     """
     if guitar_patterns and instrument != "guitar":
         raise ValueError("pattern choices are only for guitar")
+    if drums is not None and instrument != "drums":
+        raise ValueError("drum picks are only for drums")
     song_dir = Path(song_dir)
     data = json.loads((song_dir / "song.json").read_text())
     sheet = data.get("sheet")
@@ -210,11 +214,33 @@ def write_instrument(
         if key != "*" and key not in song.sections:
             raise ValueError(f"no section {key!r} in the song (has {', '.join(song.sections)})")
     take = sheet["takes"].get(instrument, 0) + (1 if again else 0)
+    recorded = sheet.get("drum_patterns") if instrument == "drums" else None
+    if recorded and again:
+        # a redo keeps the grooves and variants Alvaro chose earlier; new picks replace
+        # the sections they name, and a "*" pick starts over for every section
+        base = drums or DrumChoices(grooves={})
+        keep = {} if "*" in base.grooves else {k: v for k, v in recorded.items() if k not in base.grooves}
+        drums = replace(
+            base,
+            grooves={**{k: v["groove"] for k, v in keep.items()}, **base.grooves},
+            variants={**{k: v["variant"] for k, v in keep.items()}, **base.variants},
+            extended=base.extended or any(v["extended"] for v in keep.values()),
+        )
+    picker = DrumPicker(drums, list(song.sections)) if drums and drums.grooves else None
+    drum_record: dict[str, dict] = {}
     plan: list[tuple[str, Path, list[Note]]] = []
     chosen: dict[str, str] = {}
     for key, section in song.sections.items():
         ref_section = reference.sections[sheet["sections"][key]]
         pattern_id = choices.get(key, choices.get("*"))
+        if picker and picker.picks(key) and (instrument in ref_section.instruments or picker.named(key)):
+            notes, drum_record[key] = picker.section(
+                key, bars=section.bars, energy=section.energy,
+                beats_per_bar=song.beats_per_bar, bpm=song.bpm,
+                seed=str(pattern_seed(sheet["seed"], song.id, key, instrument, take)),
+            )
+            plan.append((key, song_dir / key / f"{instrument}.mid", notes))
+            continue
         if instrument not in ref_section.instruments and key not in choices:
             continue  # a section named on its own is written even where the reference is silent
         if pattern_id:
@@ -257,7 +283,16 @@ def write_instrument(
         else:
             sheet.pop("guitar_patterns", None)
 
-    warnings = []
+    if instrument == "drums":
+        if drum_record:
+            sheet["drum_patterns"] = drum_record
+        else:
+            sheet.pop("drum_patterns", None)
+
+    warnings = [
+        f"{key}: these drums use notes outside pads 36 to 51; where they land in Maschine is unverified"
+        for key, rec in drum_record.items() if rec["extended"]
+    ]
     if again:
         sheet["takes"][instrument] = take
         later = [i for i in ORDER[ORDER.index(instrument) + 1:] if i in written]

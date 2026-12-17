@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import mido
@@ -17,8 +18,9 @@ NOTE_RANGES: dict[str, tuple[int, int]] = {
     "keys": (36, 96),
     "guitar": (40, 88),
 }
-# Abbey Road 70s Drummer default keys: kick, snare, closed hat, crash, ride.
-DRUM_NOTES = frozenset({36, 38, 42, 49, 51})
+# The 16 pads of a Maschine drum Group, 36 to 51. Abbey Road 70s Drummer default
+# keys sit inside it: kick 36, snare 38, closed hat 42, crash 49, ride 51.
+DRUM_NOTES = frozenset(range(36, 52))
 
 
 def validate_song_dir(song_dir: Path) -> list[str]:
@@ -32,6 +34,7 @@ def validate_song_dir(song_dir: Path) -> list[str]:
     errors: list[str] = []
     if song.id != song_dir.name:
         errors.append(f"song.json: id {song.id!r} does not match folder name {song_dir.name!r}")
+    extended_sections = _extended_drum_sections(song_dir / "song.json")
 
     for child in sorted(song_dir.iterdir()):
         if child.is_dir() and not child.name.startswith(".") and child.name not in song.sections:
@@ -45,7 +48,8 @@ def validate_song_dir(song_dir: Path) -> list[str]:
             if not path.is_file():
                 errors.append(f"{label}: missing file {path.name}")
             else:
-                errors.extend(_check_midi(path, label, song, section.bars, inst))
+                extended = inst == "drums" and name in extended_sections
+                errors.extend(_check_midi(path, label, song, section.bars, inst, extended))
         if section_dir.is_dir():
             for path in sorted(section_dir.glob("*.mid")):
                 if path.stem not in section.instruments:
@@ -63,7 +67,18 @@ def validate_library(library_dir: Path) -> dict[str, list[str]]:
     }
 
 
-def _check_midi(path: Path, label: str, song: Song, bars: int, inst: str) -> list[str]:
+def _extended_drum_sections(song_json: Path) -> set[str]:
+    """Sections whose drums were picked with extended notes (sheet.drum_patterns)."""
+    try:
+        records = json.loads(song_json.read_text()).get("sheet", {}).get("drum_patterns", {})
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return set()
+    return {name for name, rec in records.items() if isinstance(rec, dict) and rec.get("extended")}
+
+
+def _check_midi(
+    path: Path, label: str, song: Song, bars: int, inst: str, extended: bool = False
+) -> list[str]:
     try:
         mid = mido.MidiFile(path)
     except Exception as exc:  # mido raises several types for bad files
@@ -130,13 +145,10 @@ def _check_midi(path: Path, label: str, song: Song, bars: int, inst: str) -> lis
         errors.append(f"{label}: {len(past_end)} note(s) run past end of section")
 
     low, high = NOTE_RANGES[inst]
-    bad = sorted(
-        {
-            pitch
-            for pitch, _, _ in notes
-            if not low <= pitch <= high or (inst == "drums" and pitch not in DRUM_NOTES)
-        }
-    )
+    if inst == "drums":
+        bad = sorted({p for p, _, _ in notes if not extended and p not in DRUM_NOTES})
+    else:
+        bad = sorted({p for p, _, _ in notes if not low <= p <= high})
     if bad:
         errors.append(f"{label}: note(s) out of range {low}-{high}: {bad}")
     return errors

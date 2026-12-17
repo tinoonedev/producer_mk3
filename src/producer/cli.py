@@ -7,6 +7,16 @@ import sys
 from pathlib import Path
 
 from producer.catalog import describe, load_catalog, propose
+from producer.drumkit import (
+    DEFAULT_INDEX,
+    DEFAULT_KIT_DIR,
+    KitError,
+    build_index,
+    list_entries,
+    load_index,
+    save_index,
+)
+from producer.drumpicks import DrumChoices
 from producer.export import export_song
 from producer.feel import build_profile, load_profile, save_profile
 from producer.finalize import FinalizeError, finalize_song
@@ -148,21 +158,61 @@ def _cmd_feel_build(args: argparse.Namespace) -> int:
     return 0
 
 
+def _key_value(items: list[str] | None, flag: str) -> dict[str, str]:
+    """Parse repeated KEY=ID options."""
+    found: dict[str, str] = {}
+    for item in items or []:
+        key, sep, value = item.partition("=")
+        if not sep or not key or not value:
+            raise ValueError(f"{flag} needs KEY=ID, got {item!r}")
+        found[key] = value
+    return found
+
+
+def _variants(items: list[str] | None) -> dict[str, int]:
+    """Parse repeated --variant [KEY=]N options; a bare N means every section."""
+    found: dict[str, int] = {}
+    for item in items or []:
+        key, sep, number = item.rpartition("=")
+        key = key if sep else "*"
+        if not key or not number.isdigit():
+            raise ValueError(f"--variant needs N or KEY=N with N a whole number, got {item!r}")
+        found[key] = int(number)
+    return found
+
+
+def _drum_choices(args: argparse.Namespace, grooves: dict[str, str]) -> DrumChoices | None:
+    """The drum picks from the command line, or None when no drum option was given."""
+    only_drums = (args.fill, args.variant, args.no_fill, args.extended, args.kit_dir, args.drum_index)
+    if not grooves and not any(only_drums):
+        return None
+    return DrumChoices(
+        grooves=grooves,
+        fills=_key_value(args.fill, "--fill"),
+        variants=_variants(args.variant),
+        no_fill=args.no_fill,
+        extended=args.extended,
+        kit_dir=Path(args.kit_dir) if args.kit_dir else None,
+        index_path=Path(args.drum_index) if args.drum_index else None,
+    )
+
+
 def _cmd_write(args: argparse.Namespace) -> int:
     song_dir = Path(args.song_dir)
-    choices: dict[str, str] = {}
-    if args.pattern:
-        choices["*"] = args.pattern
-    for item in args.section or []:
-        key, sep, pattern_id = item.partition("=")
-        if not sep or not key or not pattern_id:
-            print(f"error: --section needs KEY=ID, got {item!r}", file=sys.stderr)
-            return 1
-        choices[key] = pattern_id
     try:
+        choices: dict[str, str] = {}
+        if args.pattern:
+            choices["*"] = args.pattern
+        choices.update(_key_value(args.section, "--section"))
+        drums = None
+        if args.instrument == "drums":
+            drums = _drum_choices(args, choices)
+        elif any((args.fill, args.variant, args.no_fill, args.extended, args.kit_dir, args.drum_index)):
+            raise ValueError("--fill, --variant, --no-fill, --extended, --kit-dir and --drum-index are only for drums")
         files, warnings = write_instrument(
             song_dir, args.instrument, Path(args.library), redo=args.redo,
-            guitar_patterns=choices or None, patterns_dir=Path(args.patterns_dir),
+            guitar_patterns=(choices or None) if args.instrument != "drums" else None,
+            patterns_dir=Path(args.patterns_dir), drums=drums,
         )
     except (OrderError, ValueError, FileExistsError, FileNotFoundError) as exc:
         print(f"error: {exc}", file=sys.stderr)
@@ -171,6 +221,43 @@ def _cmd_write(args: argparse.Namespace) -> int:
         print(path)
     for warning in warnings:
         print(f"warning: {warning}")
+    return 0
+
+
+def _cmd_drum_index(args: argparse.Namespace) -> int:
+    try:
+        index = build_index(Path(args.kit_dir))
+        save_index(index, Path(args.out))
+    except (KitError, FileExistsError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    entries = index["entries"]
+    grooves = sum(1 for e in entries if e["kind"] == "groove")
+    safe = sum(1 for e in entries if e["pad_safe"])
+    print(
+        f"indexed {len(entries)} files ({grooves} grooves, {len(entries) - grooves} fills, "
+        f"{safe} use only pads 36 to 51); skipped {len(index['skipped'])}; wrote {args.out}"
+    )
+    return 0
+
+
+def _cmd_drums_list(args: argparse.Namespace) -> int:
+    try:
+        index = load_index(Path(args.index))
+    except KitError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    found = list_entries(
+        index, style=args.style, bpm=args.bpm, energy=args.energy, kind=args.kind,
+        meter=args.meter, extended=args.extended, any_tempo=args.any_tempo,
+    )[: args.limit]
+    for e in found:
+        tag = "" if e["pad_safe"] else "  extended"
+        print(f"{e['id']:26} {e['kind']:6} {e['style']:16} {e['bpm']:>3} bpm {e['bars']} bar  {e['label']}{tag}")
+    if not found:
+        print("no patterns match; try --any-tempo or --extended", file=sys.stderr)
+    elif any(not e["pad_safe"] for e in found):
+        print("warning: 'extended' files use notes outside pads 36 to 51; where they land in Maschine is unverified", file=sys.stderr)
     return 0
 
 
@@ -232,13 +319,38 @@ def main(argv: list[str] | None = None) -> int:
     p_write.add_argument("song_dir")
     p_write.add_argument("--library", default="library")
     p_write.add_argument("--redo", action="store_true", help="write a new take of this instrument")
-    p_write.add_argument("--pattern", help="guitar only: a pattern id for every section")
+    p_write.add_argument("--pattern", help="guitar or drums: a pattern id for every section the reference plays")
     p_write.add_argument(
         "--section", action="append", metavar="KEY=ID",
-        help="guitar only: a pattern id for one section (repeatable; beats --pattern)",
+        help="guitar or drums: a pattern id for one section (repeatable; beats --pattern)",
     )
     p_write.add_argument("--patterns-dir", default="patterns/guitar")
+    p_write.add_argument("--fill", action="append", metavar="KEY=ID", help="drums only: a kit fill for one section")
+    p_write.add_argument("--variant", action="append", metavar="[KEY=]N", help="drums only: variant number, for one section or all")
+    p_write.add_argument("--no-fill", action="store_true", help="drums only: no fills")
+    p_write.add_argument("--extended", action="store_true", help="drums only: allow kit files that use notes outside pads 36 to 51")
+    p_write.add_argument("--kit-dir", help=f"drums only: the kit's MIDI Files folder (default {DEFAULT_KIT_DIR})")
+    p_write.add_argument("--drum-index", help=f"drums only: the drum index (default {DEFAULT_INDEX})")
     p_write.set_defaults(func=_cmd_write)
+
+    p_dindex = sub.add_parser("drum-index", help="index the Abbey Road kit's MIDI in place (copies nothing)")
+    p_dindex.add_argument("--kit-dir", default=str(DEFAULT_KIT_DIR))
+    p_dindex.add_argument("--out", default=str(DEFAULT_INDEX))
+    p_dindex.set_defaults(func=_cmd_drum_index)
+
+    p_drums = sub.add_parser("drums", help="browse the indexed kit patterns")
+    drums_sub = p_drums.add_subparsers(dest="drums_command", required=True)
+    p_dlist = drums_sub.add_parser("list", help="list grooves and fills, best match first")
+    p_dlist.add_argument("--index", default=str(DEFAULT_INDEX))
+    p_dlist.add_argument("--style")
+    p_dlist.add_argument("--bpm", type=int, help="song tempo: keeps patterns within 15 percent")
+    p_dlist.add_argument("--energy", type=int, help="section energy 1 to 5: ranks by density")
+    p_dlist.add_argument("--kind", choices=["groove", "fill"])
+    p_dlist.add_argument("--meter", type=int, help="beats per bar")
+    p_dlist.add_argument("--extended", action="store_true", help="include files that use notes outside pads 36 to 51")
+    p_dlist.add_argument("--any-tempo", action="store_true")
+    p_dlist.add_argument("--limit", type=int, default=40)
+    p_dlist.set_defaults(func=_cmd_drums_list)
 
     p_final = sub.add_parser("finalize", help="humanize a song and write named files plus a setup sheet")
     p_final.add_argument("song_dir")

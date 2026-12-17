@@ -17,6 +17,8 @@ from producer.generate import ORDER
 from producer.schema import Song, load_song
 from producer.validate import validate_song_dir
 
+KICK = 36
+
 SOUNDS = (
     ("Drums", "Abbey Road 70s Drummer (Open Kit first)"),
     ("Bass", "Prime Bass"),
@@ -88,6 +90,21 @@ def setup_sheet(song: Song, written: dict[str, list[str]], reference_lane: str) 
     return "\n".join(lines)
 
 
+def library_kick_offsets(notes: list[Note], push_ms: float, bpm: int) -> dict[float, float]:
+    """How far each kit kick sits from its sixteenth, plus the song's push, for the bass to copy.
+
+    Keyed by the grid position (a grid-perfect bass note sits there); the value is the
+    shift that puts the bass note on the kick as it was actually played.
+    """
+    push = push_ms * bpm / 60000
+    offsets: dict[float, float] = {}
+    for note in notes:
+        if note.pitch == KICK:
+            grid = round(note.start * 4) / 4
+            offsets[grid] = (note.start - grid) + push
+    return offsets
+
+
 def finalize_song(
     song_dir: Path,
     out_dir: Path,
@@ -119,6 +136,7 @@ def finalize_song(
             "these files already exist, nothing written: " + ", ".join(p.name for p in clashes)
         )
 
+    library_drums = set(raw.get("sheet", {}).get("drum_patterns", {}))
     plan: list[tuple[Path, str, list[Note]]] = []
     for key in keys:
         section = song.sections[key]
@@ -126,20 +144,24 @@ def finalize_song(
         for instrument in ORDER:
             if instrument not in section.instruments:
                 continue
+            written = read_pattern(song_dir / key / f"{instrument}.mid")
+            from_kit = instrument == "drums" and key in library_drums
+            push_ms = song.push_pull_ms.get(instrument, 0)
             notes, applied = humanize_notes(
-                read_pattern(song_dir / key / f"{instrument}.mid"),
+                written,
                 instrument=instrument,
-                push_ms=song.push_pull_ms.get(instrument, 0),
+                push_ms=push_ms,
                 bpm=song.bpm,
                 profile=profile,
                 seed=f"{song.id}/{key}/{instrument}/{takes.get(instrument, 0)}",
                 bars=section.bars,
                 beats_per_bar=song.beats_per_bar,
-                looseness=looseness,
+                # kit drums were played by a human: keep their timing and add only the push
+                looseness=0.0 if from_kit else looseness,
                 kick_offsets=kick_offsets,
             )
             if instrument == "drums":
-                kick_offsets = applied
+                kick_offsets = library_kick_offsets(written, push_ms, song.bpm) if from_kit else applied
             plan.append((targets[(key, instrument)], key, notes))
 
     out_dir.mkdir(parents=True, exist_ok=True)

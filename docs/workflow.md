@@ -70,6 +70,8 @@ For each instrument, run this loop:
 5. **Gate.** He listens and approves, or gives notes. Notes change only the bars named, and keep what he liked (`rock-arranger` has the translation table).
 6. **Redo, if asked.** `producer write <instrument> songs/<name> --redo` makes a new take (use `--seed` for a different one). It warns which later instruments were written against the old take: tell him, and redo those in order.
 
+**Drums from the kit (optional).** To work from the Abbey Road grooves and fills, once per machine run `producer drum-index`. Then per song: `producer drums list --bpm <bpm> --energy <n>` for each kind of section, pick one groove per section, and write with `--section KEY=ID` (repeat for each section). Repeat sections of one groove get the next variant on their own; `--variant KEY=N` overrides, `--no-fill` drops fills. Files that use notes outside pads 36 to 51 appear only with `--extended`, and where they land in Maschine is unverified: say so when you suggest one. Sections you do not name still come from the reference song. Check as usual: picking one groove everywhere fails the density check.
+
 What each instrument must satisfy:
 
 | Instrument | Must satisfy | Checked by |
