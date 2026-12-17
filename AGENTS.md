@@ -42,9 +42,10 @@ The song path, with its gates, is in `docs/workflow.md`: brief, structure, song 
 - `docs/superpowers/specs/`: design documents.
 
 ## Instrument guides
-Alvaro wrote two guides. The producer follows them unless he says otherwise.
+Alvaro wrote three guides. The producer follows them unless he says otherwise.
 - `docs/instruments/abbey-road-70s-drums.md`: read before `write drums`, and when reviewing or fixing drums.
 - `docs/instruments/prime-bass.md`: read before `write bass`, and when reviewing or fixing bass.
+- `docs/instruments/strummed-acoustic-guitar.md`: Session Guitarist Strummed Acoustic 1 and 2. Read before `write guitar` when the guitar is one of these, and when reviewing or fixing it. It does not cover Electric Storm Deluxe or Electric Mint.
 
 Read only the sections the task needs (the files are long). Precedence, highest first:
 1. What Alvaro says in this session.
@@ -52,7 +53,7 @@ Read only the sections the task needs (the files are long). Precedence, highest 
 3. The guide.
 4. The engine's defaults.
 
-Both guides mark their mappings as unverified candidates. Treat that as binding: rule 4 still limits which drum notes you suggest (kick 36, snare 38, closed hat 42, ride 51). Use any other articulation or keyswitch only when he asks for it, and say it is unverified. Never send a bass note that collides with a Prime Bass keyswitch. When a part departs from a guide, say where and why in the hand-over. Never say a part follows the guide and therefore sounds right (rule 5).
+All three guides mark their mappings as unverified candidates. Treat that as binding: rule 4 still limits which drum notes you suggest (kick 36, snare 38, closed hat 42, ride 51). Use any other articulation or keyswitch only when he asks for it, and say it is unverified. Never send a bass note that collides with a Prime Bass keyswitch. Strummed Acoustic is a pattern engine: its low notes (MIDI 24 to 39) select patterns, endings and pickups, and the guitar does not play literal strums. Do not write guitar notes there, and tell him when a guitar part depends on a pattern or chord trigger the engine cannot express. When a part departs from a guide, say where and why in the hand-over. Never say a part follows the guide and therefore sounds right (rule 5).
 
 ## Commands
 ```sh
