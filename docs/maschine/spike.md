@@ -26,9 +26,9 @@ Use the Demo-Ballad output (`~/Music/Producer/Demo-Ballad`, or a fresh `producer
 | Check | Status | Evidence | Verdict |
 | --- | --- | --- | --- |
 | 1. Screen control | **passed, with caveats** | Screenshots and pointer readouts from 2026-12-17, listed under "Check 1 evidence" below. | Screen capture and clicking work on this Mac (computer use, Maschine 3 granted at tier full). Pointer position was confirmed by the cursor readout and by the click's effect, not by a visible cursor or hover state in a screenshot. Caveats below. |
-| 2. Drum file on Abbey Road | not run | | |
-| 3. Bass file on Prime Bass | not run | | |
-| 4. Pattern and Scene names survive Save | not run | | |
+| 2. Drum file on Abbey Road | **partly observed** | 2026-12-17, Pulse-Forward song (not the Demo-Ballad files): kit loaded, 10 drum files imported, pattern lengths seen. See "Pulse-Forward run" below. | Kit loads and files import as patterns of the right length. Pad mapping and the ear check were **not** done. Not a pass. |
+| 3. Bass file on Prime Bass | **partly observed** | Same run: 10 bass files imported on a Prime Bass-labelled preset. | Files import and set pattern length. Keyboard view, pitch range and the ear check were **not** done. Not a pass. |
+| 4. Pattern and Scene names survive Save | **partly observed** | Same run: scene names and pattern names set, project saved twice. | Scene names set (10 of 10) and pattern names set (30 of 30), both by background control. Names were read back in the open project only. Close and reopen was **not** done, so survival across reopen is unproven. Not a pass. |
 
 An earlier attempt the same day, in a session with no computer-use tools, failed at check 1; it is in the git history (`35712c1`).
 
@@ -42,6 +42,20 @@ Screenshots are in the Claude session's tool-results folder, `/Users/tino/.claud
 - `mcp-computer-use-blob-1797503764947-lp1jz4.jpg`: after a plain `left_click` on Close; dialog still open.
 - `mcp-computer-use-blob-1797503788597-78cnf7.jpg`: after `mouse_move`, then `left_mouse_down` and `left_mouse_up` on Close; dialog closed.
 - `mcp-computer-use-blob-1797503796111-8inehy.jpg`: pointer over the metronome for 2 s; no tooltip appeared.
+
+### Pulse-Forward run (2026-12-17)
+
+Observed while driving Maschine 3 with the background `app_*` tools (the screenshot frame was 1512x809). Source: `~/Music/Producer/Pulse-Forward` (30 files from `producer finalize`). Nothing here was judged by ear.
+
+- **Plain clicks worked** with the background `app_*` tools. The `mouse_move`, `left_mouse_down`, `left_mouse_up` pattern was not needed there.
+- **Import:** double-clicking a `.mid` in the Files browser imports it as a new pattern on the selected Sound or Group, in the next free slot. No drag was needed. Clicking a lower empty slot still fills the first free slot, so pattern numbers in a Group follow import order. File names do not carry over: patterns stay "Pattern N".
+- **Wrong target:** one double-click on a folder opened it and the second click imported a bass file onto the drum kit. Edit > Undo removed it.
+- **Layout:** Abbey Road "AR70s Open Kit Full" loaded on Group A1. Group B1 got the Prime Bass "Alternative Bass (Melody)" preset and Group C1 the Electric Storm "Dark Empire (Melody)" preset. Both plugin labels are truncated ("Session..me Bass", "Session..Deluxe"), so which plugin they are is not confirmed. Group C1 holds the 10 guitar patterns.
+- **Scenes:** selecting a scene and then importing sets which pattern each Group plays in that scene. Spot checks of scenes 3, 4 and 9 showed the expected patterns in all three Groups.
+- **Pattern length:** outro bass and outro guitar imported as 7 bars (the files are 8 bars; their last note starts a few ms before bar 8). Typing 8 in the Length field fixed both. The drums were 8 bars.
+- **Names:** a scene tab renames after a select click and two double-clicks (the first double-click did not open the field). Typing into a tab that is not in edit mode sends shortcuts: it started playback once and changed the editor grid label. Check the field is open before typing. Double-clicking a pattern slot did not open a name field, and a right-click is refused by the background tool. A pattern renames by selecting its slot, then double-clicking the pattern name in the Pattern Editor header (about x 470, y 421 in the 1512x809 frame); it opened on the first try each time. All 30 were set this way as `pulse-forward-<section>-<instrument>`. Slot labels in the grid are truncated, so check names in the header. Bass slot 7 holds the chorus (import order), and slot 7 read back correctly.
+- **Saving:** File > Save As opens a sheet that blocks background clicks, because the target folder cannot be read. It needed full-screen control, and a held press (`left_mouse_down`) is refused while the sheet is open. A single `left_click` on the folder row worked on the second try. The sheet first opened in another folder, so check the folder pop-up before Save. Saved as `Pulse-Forward.mxprj` (8.6 MB) next to the MIDI files.
+- **Not checked:** pad mapping, Keyboard view and bass pitches, keyswitch collisions, guitar sound, anything by ear, and reopening the saved project.
 
 ### Caveats for checks 2 to 4
 

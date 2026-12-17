@@ -64,6 +64,7 @@ producer finalize songs/my-song --out ~/Music/Producer/My-Song
 | `slowburn-ballad` | Black by Pearl Jam | 80 BPM, D major, behind the beat |
 | `driving-rock` | Even Flow by Pearl Jam | 112 BPM, E minor, straight eighths |
 | `dark-hypnotic` | She's Lost Control by Joy Division | 118 BPM, A minor, bass-led |
+| `sg-extended-riff-jam` | Soundgarden (extended riff jam) | 115 BPM, E minor, driving eighths, no keys |
 
 They are analogues, not transcriptions: tempo, feel, structure and density follow the lane, and every note is original. See [docs/library-authoring.md](docs/library-authoring.md) for the format, the rules and how to add a song.
 

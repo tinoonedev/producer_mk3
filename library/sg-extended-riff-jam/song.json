@@ -1,0 +1,248 @@
+{
+  "id": "sg-extended-riff-jam",
+  "title": "Extended Riff Jam",
+  "reference_lane": "lane of Soundgarden",
+  "style_tags": [
+    "alt-rock",
+    "heavy-rock",
+    "dark",
+    "driving",
+    "jam",
+    "riff"
+  ],
+  "bpm": 115,
+  "time_sig": [
+    4,
+    4
+  ],
+  "key": "E",
+  "mode": "minor",
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 0,
+      "bass": -3,
+      "guitar": -2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 3,
+      "chords": [
+        "Em",
+        "Em",
+        "Em",
+        "Em",
+        "C",
+        "C",
+        "Bm",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "Am",
+        "Bm",
+        "Em",
+        "Em",
+        "C",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "chords": [
+        "C",
+        "D",
+        "Em",
+        "Em",
+        "C",
+        "D",
+        "Bm",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "jam-1": {
+      "bars": 8,
+      "energy": 3,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "C",
+        "D"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "jam-2": {
+      "bars": 8,
+      "energy": 4,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "C",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "jam-3": {
+      "bars": 8,
+      "energy": 4,
+      "chords": [
+        "Em",
+        "C",
+        "Em",
+        "Bm",
+        "Em",
+        "C",
+        "Am",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "jam-4": {
+      "bars": 8,
+      "energy": 5,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "C",
+        "D",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 3,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "Am",
+        "Bm"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "chords": [
+        "C",
+        "D",
+        "Em",
+        "Em",
+        "C",
+        "D",
+        "Bm",
+        "Bm",
+        "Am",
+        "C",
+        "D",
+        "Em",
+        "C",
+        "D",
+        "Em",
+        "Em"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 3,
+      "chords": [
+        "Em",
+        "Em",
+        "C",
+        "Bm",
+        "Em",
+        "Em",
+        "Em",
+        "Em"
+      ],
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ]
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "jam-1",
+    "jam-2",
+    "jam-3",
+    "jam-4",
+    "verse2",
+    "chorus-final",
+    "outro"
+  ]
+}
