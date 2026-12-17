@@ -1,0 +1,121 @@
+{
+  "id": "pj-acoustic-build",
+  "title": "Acoustic Build to Full Band",
+  "lane": "pearl-jam",
+  "reference_lane": "lane of Pearl Jam",
+  "genres": [
+    "alt-rock",
+    "ballad",
+    "acoustic"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 88,
+    "max": 108
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 3.0,
+    "max": 3.6
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 3,
+      "keys": 2,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Strummed acoustic alone states the pattern."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Acoustic strum, drums only kick and soft hat, bass sparse."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys added; a second acoustic layer doubles the strum."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Drums fuller, bass starts to move between chords."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Electric guitar enters: the first distortion of the song."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full band, electric and acoustic together."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Back to the acoustic alone."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song starts as a campfire tune and the singer wants it to grow into a full-band anthem.",
+  "avoid": "Bringing the electric guitar in before the bridge; it is the one big surprise.",
+  "tips": [
+    "Guitar: write the acoustic strum first; the electric part in the bridge must not repeat any acoustic rhythm.",
+    "Drums: use a kick-and-hat pattern in the verse and the full kit only from the bridge."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

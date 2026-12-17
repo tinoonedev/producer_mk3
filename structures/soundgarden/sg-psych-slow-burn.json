@@ -8,6 +8,7 @@
     "psychedelic",
     "alt-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 62,
     "max": 85
@@ -116,5 +117,9 @@
   ],
   "use_when": "The mood is dark, dreamy and surreal; tempo is slow.",
   "avoid": "Hard-edged aggressive rhythms; keeping the same sound for the whole song.",
+  "tips": [
+    "Drums: half-time with open toms; the chorus adds ride bell or crash, not speed.",
+    "Keys: pad notes should sit above the guitar's range to avoid mud."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

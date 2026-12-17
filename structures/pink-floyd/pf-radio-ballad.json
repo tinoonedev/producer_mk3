@@ -1,0 +1,124 @@
+{
+  "id": "pf-radio-ballad",
+  "title": "Radio-Length Ballad",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "ballad",
+    "alt-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 68,
+    "max": 88
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 68,
+  "approx_minutes": {
+    "min": 3.1,
+    "max": 4.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 6,
+      "keys": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys alone."
+    },
+    "verse": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Soft drums and bass."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar joins; richer harmony."
+    },
+    "verse2": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Same, with a guitar line."
+    },
+    "solo": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Short, sustained guitar solo."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Final chorus."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and guitar fade."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song has the slow, spacey mood but must stay near four minutes.",
+  "avoid": "Intros longer than eight bars.",
+  "tips": [
+    "Intro is four bars so the voice arrives quickly; keep the solo to twelve.",
+    "The final chorus drops a notch (energy 4) so the ending feels like a landing."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

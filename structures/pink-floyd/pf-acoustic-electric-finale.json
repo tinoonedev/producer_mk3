@@ -1,0 +1,133 @@
+{
+  "id": "pf-acoustic-electric-finale",
+  "title": "Acoustic Opening, Electric Finale",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "prog",
+    "ballad"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 70,
+    "max": 90
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 104,
+  "approx_minutes": {
+    "min": 4.6,
+    "max": 5.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 6,
+      "keys": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic guitar alone."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "bass",
+        "guitar"
+      ],
+      "role": "Acoustic guitar and bass."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Drums enter softly."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Fuller."
+    },
+    "chorus2": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chorus again."
+    },
+    "electric-break": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Electric guitar enters; keys add a pad."
+    },
+    "solo": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar solo."
+    },
+    "outro": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Vamp that fades."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus2",
+    "electric-break",
+    "solo",
+    "outro"
+  ],
+  "use_when": "The song has two halves: intimate first, grand second.",
+  "avoid": "Electric sounds in the first half.",
+  "tips": [
+    "Acoustic sections use Strummed Acoustic; the electric entrance should be a single clear gesture.",
+    "Outro vamp can fade by removing keys first, then guitar."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

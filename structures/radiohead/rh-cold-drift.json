@@ -1,0 +1,118 @@
+{
+  "id": "rh-cold-drift",
+  "title": "Cold Drift",
+  "lane": "radiohead",
+  "reference_lane": "lane of Radiohead",
+  "genres": [
+    "art-rock",
+    "electronic-rock",
+    "ambient-rock"
+  ],
+  "family": "loop-build",
+  "bpm": {
+    "min": 70,
+    "max": 90
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 104,
+  "approx_minutes": {
+    "min": 4.6,
+    "max": 5.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 3,
+      "bass": 2,
+      "keys": 3,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "drift": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys alone, slow and cold."
+    },
+    "pulse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "A bass pulse enters."
+    },
+    "beat": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "A sparse electronic-feeling drum pattern."
+    },
+    "haze": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar adds shimmering texture."
+    },
+    "clear": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Everything falls away but the keys."
+    },
+    "comeback": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The full band returns, not louder but wider."
+    },
+    "vanish": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fade."
+    }
+  },
+  "structure": [
+    "drift",
+    "pulse",
+    "beat",
+    "haze",
+    "clear",
+    "comeback",
+    "vanish"
+  ],
+  "use_when": "The song is a mood piece with sparse words.",
+  "avoid": "A conventional chorus.",
+  "tips": [
+    "Write the keys figure first; each later layer should make it sound different.",
+    "Comeback: widen the guitar and keys voicings instead of raising volume."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

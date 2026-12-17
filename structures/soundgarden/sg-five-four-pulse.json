@@ -1,0 +1,133 @@
+{
+  "id": "sg-five-four-pulse",
+  "title": "Full Five-Four Pulse",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "prog",
+    "heavy-rock"
+  ],
+  "family": "odd-meter",
+  "bpm": {
+    "min": 100,
+    "max": 125
+  },
+  "time_sig": [
+    5,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 3.5,
+    "max": 4.4
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 3,
+      "bass": 2,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "5/4 riff; choose a 3+2 or 2+3 accent and keep it."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same accent every bar so the count feels natural."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The same meter, but the chord rhythm simplifies to long sustained chords."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "One variation in the guitar."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Sparse; guitar plays a single line."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Solo over the verse riff."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff returns."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is built on a 5/4 feel from beginning to end.",
+  "avoid": "Switching the accent grouping from bar to bar.",
+  "tips": [
+    "Count it as 3+2 or 2+3, whichever the riff suggests, and mark the accents in every instrument.",
+    "Chorus: sustained chords make 5/4 easier to hear, so keep the drums' accents clear."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

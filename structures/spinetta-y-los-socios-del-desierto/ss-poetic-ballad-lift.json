@@ -8,6 +8,7 @@
     "rock-nacional",
     "jazz-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 65,
     "max": 85
@@ -116,5 +117,9 @@
   ],
   "use_when": "The lyric is poetic and tender; the chord colour matters as much as the melody.",
   "avoid": "Plain triads throughout; a key change that is not prepared by the interlude.",
+  "tips": [
+    "Interlude: modulate through a pivot chord shared by both keys. Write it into the song sheet.",
+    "The lifted chorus adds a countermelody in the guitar rather than more volume."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

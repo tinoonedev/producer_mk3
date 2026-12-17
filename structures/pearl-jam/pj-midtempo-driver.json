@@ -8,6 +8,7 @@
     "grunge",
     "hard-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 110,
     "max": 135
@@ -136,5 +137,10 @@
   ],
   "use_when": "The song is a classic rock-radio style driver: riff, big chorus, one solo.",
   "avoid": "Keys in the verses; a bridge that stays at the same energy as the verse.",
+  "tips": [
+    "Drums: ghost notes on the snare in verse 2 only; they are the verse 2 'one change'.",
+    "Bass: lock the first beat of each bar to the kick; add eighths in the pre-chorus only.",
+    "Guitar: the bridge uses one guitar line, not chords; return to chords on the snare roll."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

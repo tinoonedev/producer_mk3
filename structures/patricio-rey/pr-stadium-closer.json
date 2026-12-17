@@ -1,0 +1,158 @@
+{
+  "id": "pr-stadium-closer",
+  "title": "Stadium Closer",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "hard-rock",
+    "ballad"
+  ],
+  "family": "jam-vamp",
+  "bpm": {
+    "min": 92,
+    "max": 108
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 136,
+  "approx_minutes": {
+    "min": 5.0,
+    "max": 5.9
+  },
+  "feel": {
+    "swing": 0.05,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "keys": 2,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and guitar set the mood."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Mid-tempo groove."
+    },
+    "refrain": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Sing-along refrain."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More guitar."
+    },
+    "refrain2": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Bigger."
+    },
+    "bridge": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Contrast: keys and drums lead."
+    },
+    "solo": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Long solo."
+    },
+    "refrain-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The crowd's moment."
+    },
+    "jam-out": {
+      "bars": 24,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Vamp on the refrain chords with guitar and keys trading lines."
+    },
+    "fade": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fade out."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "refrain",
+    "verse2",
+    "refrain2",
+    "bridge",
+    "solo",
+    "refrain-final",
+    "jam-out",
+    "fade"
+  ],
+  "use_when": "This is the last song of a set.",
+  "avoid": "Ending abruptly. Let the crowd have a long goodbye.",
+  "tips": [
+    "Two refrains build; the final refrain should be the biggest of the whole song, not the jam-out.",
+    "Fade: remove drums last; the last sound is the guitar or keys."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

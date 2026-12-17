@@ -8,6 +8,7 @@
     "alt-rock",
     "ballad"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 70,
     "max": 90
@@ -116,5 +117,10 @@
   ],
   "use_when": "The song is an emotional ballad that needs a big payoff and a guitar moment; the singer is strongest on a long sustained chorus.",
   "avoid": "Starting at full energy; a solo that stays at one level. The climb is the point.",
+  "tips": [
+    "Drums: keep verse and chorus kits distinct; the jump to crash/ride in the solo is the biggest drum event.",
+    "Bass: in the solo, hold a pedal on the root for the first four bars, then climb in octaves.",
+    "Guitar: plan the solo as three four-bar stages: restate the melody, reach higher, hold the peak note."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

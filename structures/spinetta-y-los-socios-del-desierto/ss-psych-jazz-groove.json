@@ -8,6 +8,7 @@
     "jazz-rock",
     "rock-nacional"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 100,
     "max": 125
@@ -103,5 +104,9 @@
   ],
   "use_when": "The song is groove-first with rich harmony; there is little or no chorus.",
   "avoid": "A hook chorus; four-chord loops.",
+  "tips": [
+    "Drums: ghost notes and open hi-hat; leave the downbeat unaccented in some bars.",
+    "Keys: voice chords with the third and seventh in the middle register; leave the root to the bass."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

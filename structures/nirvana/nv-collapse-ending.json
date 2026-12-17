@@ -1,0 +1,109 @@
+{
+  "id": "nv-collapse-ending",
+  "title": "Collapse Ending",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "grunge",
+    "alt-rock",
+    "punk"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 95,
+    "max": 115
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 76,
+  "approx_minutes": {
+    "min": 2.6,
+    "max": 3.2
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 2,
+      "bass": 0,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "One guitar."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Bass-led and quiet."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Full band."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Quiet again."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Louder than any before."
+    },
+    "collapse": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The band loosens, drums race, guitars feed back and the song falls apart; it ends abruptly."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "chorus-final",
+    "collapse"
+  ],
+  "use_when": "The lyric is about breaking down; the arrangement should do the same.",
+  "avoid": "A tidy ending. The collapse is deliberate, but the last bar still lands on a clear stop.",
+  "tips": [
+    "Collapse: write it as 4-bar blocks: drums rush, guitar detunes via pitch wheel or bend, bass drops out, one last hit.",
+    "Plan the final stop to land on a bar line so the editor can cut cleanly."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

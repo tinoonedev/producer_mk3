@@ -8,6 +8,7 @@
     "heavy-rock",
     "prog"
   ],
+  "family": "odd-meter",
   "bpm": {
     "min": 100,
     "max": 125
@@ -140,5 +141,9 @@
   ],
   "use_when": "The singer wants something unusual but still catchy; the groove has a lopsided count the ear can lock onto.",
   "avoid": "More than two meters; changing meter in the middle of a phrase.",
+  "tips": [
+    "Choose the accent grouping once (for example 4+3) and write the drums, bass and guitar to it before decorating.",
+    "The jump to 4/4 in the chorus should feel like a release; avoid a new fill at the change."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

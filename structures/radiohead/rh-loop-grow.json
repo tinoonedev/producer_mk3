@@ -8,6 +8,7 @@
     "electronic-rock",
     "alt-rock"
   ],
+  "family": "loop-build",
   "bpm": {
     "min": 85,
     "max": 120
@@ -122,5 +123,9 @@
   ],
   "use_when": "The idea is a repeating figure and a mood rather than a chord progression.",
   "avoid": "Chord changes; the beauty is that one pattern changes meaning as layers arrive.",
+  "tips": [
+    "Write the keys loop to be audible in every section; each added layer changes how it sounds.",
+    "Dissolve: remove parts in the reverse order they entered."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

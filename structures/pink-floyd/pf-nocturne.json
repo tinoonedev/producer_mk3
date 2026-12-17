@@ -1,0 +1,106 @@
+{
+  "id": "pf-nocturne",
+  "title": "Nocturne",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "ballad",
+    "ambient-rock"
+  ],
+  "family": "through-composed",
+  "bpm": {
+    "min": 55,
+    "max": 70
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 5.5,
+    "max": 7.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 10,
+      "bass": 8,
+      "keys": 6,
+      "guitar": 5
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Slow keys, wide spaces."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "Keys and bass, voice almost whispered."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Drums enter very softly."
+    },
+    "solo": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A slow, sustained guitar solo."
+    },
+    "verse3": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Quiet again, keys and guitar."
+    },
+    "outro": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys fade."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "verse2",
+    "solo",
+    "verse3",
+    "outro"
+  ],
+  "use_when": "The song is a late-night lullaby with one moment of intensity.",
+  "avoid": "Loud drums; a fast solo.",
+  "tips": [
+    "A whispered voice means the instruments stay under it; keep the keys above the bass register.",
+    "Solo: three phrases, each longer than the last, ending on a held note."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -3,9 +3,9 @@
 ## A new structure in an existing lane
 
 1. Copy `structure.template.json` to `<lane>/<id>.json`. The id starts with the lane's two-letter prefix.
-2. Fill in the sections. `total_bars` and `approx_minutes` must be consistent with the sections and the `structure` list (see the checks below).
+2. Fill in the sections, a `family` (see `_shared/forms-primer.md`) and two or three `tips`. `total_bars` and `approx_minutes` must be consistent with the sections and the `structure` list (see the checks below).
 3. Add a row and a section table to the lane's `README.md`, in the same format as the others.
-4. Add the file to `index.json` and to the genre sections of `_shared/genre-index.md`.
+4. Add the file to `index.json`, to the genre sections of `_shared/genre-index.md`, to `_shared/forms-primer.md` and to `_shared/by-tempo-and-length.md`.
 
 ## A new lane
 

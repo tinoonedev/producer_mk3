@@ -1,0 +1,130 @@
+{
+  "id": "as-sparse-slow-build",
+  "title": "Sparse Slow Build",
+  "lane": "audioslave",
+  "reference_lane": "lane of Audioslave",
+  "genres": [
+    "hard-rock",
+    "alt-rock",
+    "ballad"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 70,
+    "max": 85
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 84,
+  "approx_minutes": {
+    "min": 4.0,
+    "max": 4.8
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Single clean guitar."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "guitar"
+      ],
+      "role": "Bass and guitar alone."
+    },
+    "prechorus": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Drums enter softly."
+    },
+    "chorus": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full band, keys hold the chords."
+    },
+    "verse2": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Back to sparse, with drums kept."
+    },
+    "chorus2": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The largest chorus."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Short, slow solo."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Guitar alone."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "verse2",
+    "chorus2",
+    "solo",
+    "outro"
+  ],
+  "use_when": "The song begins nearly empty and the drums are a late arrival.",
+  "avoid": "Drums in the first verse.",
+  "tips": [
+    "Drums arrive in the pre-chorus; plan the first fill as the song's first big gesture.",
+    "Keys enter only in choruses."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

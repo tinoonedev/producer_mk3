@@ -1,0 +1,123 @@
+{
+  "id": "pr-twelve-bar-blues",
+  "title": "12-Bar Blues Rock",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "blues-rock"
+  ],
+  "family": "twelve-bar-blues",
+  "bpm": {
+    "min": 80,
+    "max": 110
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 68,
+  "approx_minutes": {
+    "min": 2.5,
+    "max": 3.4
+  },
+  "feel": {
+    "swing": 0.2,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 4,
+      "keys": 3,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Turnaround riff."
+    },
+    "head": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "First 12-bar verse."
+    },
+    "head2": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Second verse, a little louder."
+    },
+    "solo": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar solo over the 12 bars."
+    },
+    "solo2": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys or guitar takes a second chorus; the band pushes."
+    },
+    "head3": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Last verse."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Turnaround and ending hit."
+    }
+  },
+  "structure": [
+    "intro",
+    "head",
+    "head2",
+    "solo",
+    "solo2",
+    "head3",
+    "outro"
+  ],
+  "use_when": "The song is a straight blues with a rock edge.",
+  "avoid": "Changing the 12-bar shape. The form is the tradition.",
+  "tips": [
+    "Write the 12-bar shape first as chords, one per bar, in the song sheet; every section uses it.",
+    "Solo 2 is where the band pushes: add a second guitar line or keys fills."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

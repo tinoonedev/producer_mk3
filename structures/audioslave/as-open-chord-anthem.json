@@ -1,0 +1,123 @@
+{
+  "id": "as-open-chord-anthem",
+  "title": "Open-Chord Mid-Tempo Anthem",
+  "lane": "audioslave",
+  "reference_lane": "lane of Audioslave",
+  "genres": [
+    "hard-rock",
+    "alt-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 85,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 112,
+  "approx_minutes": {
+    "min": 4.5,
+    "max": 5.3
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "guitar"
+      ],
+      "role": "Guitar and drums state the pulse."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Steady groove, restrained."
+    },
+    "chorus": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Long ringing chords; the vocal soars."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More movement."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chords change, guitar plays a melodic line."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Chorus with extra layers."
+    },
+    "outro": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A vamp on the chorus chords that fades."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is steady, confident and built for a big room.",
+  "avoid": "Speeding up; a busy guitar part in the chorus.",
+  "tips": [
+    "Chorus: bass holds whole-note roots; drums do the pushing.",
+    "Outro vamp: remove one layer every four bars."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

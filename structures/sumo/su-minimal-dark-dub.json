@@ -1,0 +1,104 @@
+{
+  "id": "su-minimal-dark-dub",
+  "title": "Minimal Dark Dub",
+  "lane": "sumo",
+  "reference_lane": "lane of Sumo",
+  "genres": [
+    "dub-reggae",
+    "post-punk"
+  ],
+  "family": "dub-groove",
+  "bpm": {
+    "min": 68,
+    "max": 82
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 3.9,
+    "max": 4.7
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 2,
+      "keys": 6,
+      "guitar": 6
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "bass"
+      ],
+      "role": "Bass alone."
+    },
+    "dub1": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Drums join with a one-drop."
+    },
+    "dub2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar adds a sparse chop."
+    },
+    "drop": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Only a keys note rings."
+    },
+    "dub3": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Everything together, still sparse."
+    },
+    "outro": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "bass"
+      ],
+      "role": "Bass alone again."
+    }
+  },
+  "structure": [
+    "intro",
+    "dub1",
+    "dub2",
+    "drop",
+    "dub3",
+    "outro"
+  ],
+  "use_when": "The song is a deep, dark groove with almost no melody. It peaks at energy 3 on purpose.",
+  "avoid": "Adding parts; the quiet is the point.",
+  "tips": [
+    "Write the bass first; everything else is a decision about what to leave out.",
+    "The drop must be a real silence except one note."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

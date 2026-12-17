@@ -1,0 +1,124 @@
+{
+  "id": "ss-heavy-twelve-bar",
+  "title": "Heavy 12-Bar Blues Jam",
+  "lane": "spinetta-y-los-socios-del-desierto",
+  "reference_lane": "lane of Spinetta y los Socios del Desierto",
+  "genres": [
+    "blues-rock",
+    "hard-rock",
+    "rock-nacional"
+  ],
+  "family": "twelve-bar-blues",
+  "bpm": {
+    "min": 85,
+    "max": 110
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 3.5,
+    "max": 4.5
+  },
+  "feel": {
+    "swing": 0.18,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Heavy turnaround."
+    },
+    "head": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "First verse."
+    },
+    "head2": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Second verse."
+    },
+    "solo": {
+      "bars": 24,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Two 12-bar choruses of guitar solo."
+    },
+    "jam": {
+      "bars": 24,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Band plays freely over the 12 bars, pushing harder each chorus."
+    },
+    "head3": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Last verse."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Slow down into a final hit."
+    }
+  },
+  "structure": [
+    "intro",
+    "head",
+    "head2",
+    "solo",
+    "jam",
+    "head3",
+    "outro"
+  ],
+  "use_when": "The song is a heavy blues where the band wants to stretch out.",
+  "avoid": "Shortening the jam; the form is the vehicle for the playing.",
+  "tips": [
+    "Jam: each 12-bar chorus is louder than the last; add a layer, not just volume.",
+    "Final head shrinks back to energy 4 so the outro can wind down."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

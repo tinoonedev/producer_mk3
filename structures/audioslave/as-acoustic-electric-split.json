@@ -1,0 +1,143 @@
+{
+  "id": "as-acoustic-electric-split",
+  "title": "Acoustic Verses, Electric Choruses",
+  "lane": "audioslave",
+  "reference_lane": "lane of Audioslave",
+  "genres": [
+    "hard-rock",
+    "alt-rock",
+    "ballad"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 80,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 100,
+  "approx_minutes": {
+    "min": 4.0,
+    "max": 5.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "keys": 2,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic arpeggio."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Acoustic strum with light drums and bass."
+    },
+    "prechorus": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Snare builds, bass climbs."
+    },
+    "chorus": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Electric guitars at full distortion, keys hold chords."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Acoustic again, slightly fuller."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Strip to keys and guitar."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Electric solo."
+    },
+    "chorus-final": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Final chorus."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic alone."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "verse2",
+    "prechorus",
+    "chorus",
+    "bridge",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song needs an intimate verse and a huge chorus with a hard switch between them.",
+  "avoid": "Letting the electric guitar leak into the verses.",
+  "tips": [
+    "The switch on the chorus is one hit: write a clear drum fill and a guitar tone change on the same beat.",
+    "Acoustic guitar uses a Strummed Acoustic pattern; electric choruses use a separate electric part."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

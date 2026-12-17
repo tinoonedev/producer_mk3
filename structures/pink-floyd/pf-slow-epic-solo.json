@@ -8,6 +8,7 @@
     "prog",
     "ballad"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 60,
     "max": 80
@@ -106,5 +107,9 @@
   ],
   "use_when": "The song has a sad or yearning mood; a lead guitar moment is the emotional peak.",
   "avoid": "Fast tempos; short solos; staccato playing.",
+  "tips": [
+    "Solo: three phrases, each with a longer held note than the one before.",
+    "Outro vamp: 24 bars; keep drums constant and let guitar lines drift in and out."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

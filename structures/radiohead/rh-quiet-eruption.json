@@ -7,6 +7,7 @@
     "alt-rock",
     "art-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 80,
     "max": 100
@@ -125,5 +126,9 @@
   ],
   "use_when": "The song is anxious or self-doubting; the singer can whisper and also cry out.",
   "avoid": "A comfortable middle level. Contrast is the structure.",
+  "tips": [
+    "The lift before the chorus is the cue; write it as a four-bar crescendo in drums and guitar.",
+    "Noise bursts: short pitch-wheel or CC gestures on the electric guitar, placed on beat 1."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

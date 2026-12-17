@@ -1,0 +1,129 @@
+{
+  "id": "sg-eerie-sparse",
+  "title": "Eerie Sparse",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "psychedelic",
+    "alt-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 70,
+    "max": 88
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 4.4,
+    "max": 5.5
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 4,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "A single eerie guitar line."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Spacious: drums in half-time, bass sustained."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open heavy chords."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same with a slight guitar change."
+    },
+    "chorus2": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chorus again."
+    },
+    "interlude": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Drums and bass drop out; keys and guitar make an unsettled texture."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The loudest chorus, keys adding a cold pad."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys alone."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus2",
+    "interlude",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The mood is unsettling and the verses should feel empty.",
+  "avoid": "Filling the verses; keeping the interlude at the same density as the choruses.",
+  "tips": [
+    "Interlude: keys and guitar hold tones that clash gently with each other, within the key from the song sheet.",
+    "Verse drums in half-time; bass sustains whole notes."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

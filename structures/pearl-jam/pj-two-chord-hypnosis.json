@@ -1,0 +1,110 @@
+{
+  "id": "pj-two-chord-hypnosis",
+  "title": "Two-Chord Hypnosis",
+  "lane": "pearl-jam",
+  "reference_lane": "lane of Pearl Jam",
+  "genres": [
+    "alt-rock",
+    "grunge",
+    "psychedelic"
+  ],
+  "family": "loop-build",
+  "bpm": {
+    "min": 90,
+    "max": 110
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 2.9,
+    "max": 3.6
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums lock into the groove."
+    },
+    "groove": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar adds a two-note figure."
+    },
+    "groove2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Drums add open hat; the vocal enters here."
+    },
+    "lift": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and wider guitar; the same two chords sound bigger."
+    },
+    "groove3": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Pull back to the groove."
+    },
+    "fade": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "Bass and keys remain."
+    }
+  },
+  "structure": [
+    "intro",
+    "groove",
+    "groove2",
+    "lift",
+    "groove3",
+    "fade"
+  ],
+  "use_when": "The song is one or two chords and a mood, with the voice carrying the change.",
+  "avoid": "Adding chords. All the movement is arrangement.",
+  "tips": [
+    "List the layers per section on paper; each section adds exactly one.",
+    "Guitar plays a two-note figure that lasts the whole song; the lift widens it into chords."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

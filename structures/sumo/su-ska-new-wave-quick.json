@@ -8,6 +8,7 @@
     "new-wave",
     "rock-nacional"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 140,
     "max": 170
@@ -116,5 +117,9 @@
   ],
   "use_when": "The song is short, playful and upbeat.",
   "avoid": "Heavy distortion; slow tempos.",
+  "tips": [
+    "Keep the guitar chop clean and short; the drums carry the energy.",
+    "Bridge is half-time; return to full time with a snare roll."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

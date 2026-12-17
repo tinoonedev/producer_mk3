@@ -1,0 +1,90 @@
+{
+  "id": "rh-through-composed",
+  "title": "Through-Composed (A B C D)",
+  "lane": "radiohead",
+  "reference_lane": "lane of Radiohead",
+  "genres": [
+    "art-rock",
+    "prog",
+    "alt-rock"
+  ],
+  "family": "through-composed",
+  "bpm": {
+    "min": 80,
+    "max": 105
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 3.4,
+    "max": 4.4
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 3,
+      "bass": 2,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "part-a": {
+      "bars": 24,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "First idea: restrained."
+    },
+    "part-b": {
+      "bars": 24,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "New harmony and groove; more layers."
+    },
+    "part-c": {
+      "bars": 24,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A third, heavier idea; the peak."
+    },
+    "part-d": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "A final quiet idea, unrelated to the opening; the aftermath."
+    }
+  },
+  "structure": [
+    "part-a",
+    "part-b",
+    "part-c",
+    "part-d"
+  ],
+  "use_when": "The lyric moves through distinct moods and each deserves its own music.",
+  "avoid": "Repeating a section. Each part is heard once.",
+  "tips": [
+    "Write four contrasting grooves, one per part; avoid reusing any drum pattern.",
+    "Part D should be quiet and unrelated to part A to keep the 'aftermath' feeling."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

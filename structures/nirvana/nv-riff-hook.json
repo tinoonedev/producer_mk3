@@ -1,0 +1,121 @@
+{
+  "id": "nv-riff-hook",
+  "title": "Riff-First Hook Song",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "grunge",
+    "alt-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 110,
+    "max": 135
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 68,
+  "approx_minutes": {
+    "min": 2.0,
+    "max": 2.5
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 2,
+      "bass": 0,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The riff plays by itself for the whole intro; it is the hook."
+    },
+    "verse": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff stripped to bass and muted guitar under the voice."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The riff returns at full distortion with the vocal on top."
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same as verse with drums fuller."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Solo plays the riff's shape with variations."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chorus played twice."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff alone to the end."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song's best idea is an instrumental riff; the vocal serves it.",
+  "avoid": "A verse that adds new riffs. One riff, three moods.",
+  "tips": [
+    "Write the riff first as a bass-and-guitar unison; verses play it in pieces so the listener waits for the full version.",
+    "The final chorus is the full riff with drums at their most intense."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -25,6 +25,44 @@ Turn "I want a song in this style" into a full set of named, organic, mutually f
 - **Feel is applied only at finalize.** Library and song-folder MIDI stays on the grid; `feel.push_pull_ms` plus learned jitter are applied when writing the final files. Positive push means behind the beat.
 - **Naming (my call):** `<song>-<section>-<variant>-<instrument>.mid`, which is `<slug>-<section-key>-<instrument>.mid` since the variant is part of the section key. Setup-sheet scenes and pattern names use the same strings.
 
+## Structures library, mixed meter and key shift (added 2026-12-17)
+
+The `structures/` folder (form maps in 9 lanes, see `structures/README.md`) is a proposal source for step 1, alongside the fake-song library. A structure carries sections, bars, energy and instruments, but no key, chords or notes. Two of its ideas cannot be expressed in `song.json` today. The calls below are mine and are marked **(my call)**.
+
+### Proposing from structures
+
+- **Two sources, one proposal (my call).** `propose` searches fake songs (for groove DNA) and structures (for form). A structure supplies sections, bars, energy and a BPM range; the closest fake song supplies the patterns to retarget. When no fake song fits a structure's section, the engine says so instead of inventing one.
+- **Matching** uses the structure's `genres`, `family`, `bpm` range and `feel`. Scoring weights are left to the builder.
+- **Structure to song sheet:** pick `bpm` inside the range, `key` and `mode`, write one chord per bar per section, and copy `bars`, `energy`, `instruments`, `structure` and `feel`. The field mapping is in `structures/_shared/section-vocabulary.md`.
+
+### Per-section meter (`time_sig`)
+
+Three structures change meter between sections: `sg-odd-meter-twist` (7/4 and 4/4), `pf-odd-meter-to-straight` (7/4 and 4/4) and `rh-three-act-suite` (3/4 slow act). Three more use one odd meter for the whole song, which `song.json` already supports: `sg-five-four-pulse`, `rh-five-four-loop` and `ss-seven-four-groove`. The 12/8 ballad (`pr-ballad-12-8`) is written in 4/4 on a triplet grid and needs nothing new.
+
+- **Optional `time_sig` on a section (my call).** A section may carry `time_sig: [n, 4]`; absent means the song's meter. Only x/4 meters stay allowed.
+- **Why it is cheap:** the exporter writes one MIDI file per section and instrument, and Maschine imports patterns one file at a time. Each file can carry its own time-signature meta event, so no mixed-meter timeline is needed.
+- **What must change:** the loader parses and validates the field; `total_bars` stays a bar count, while duration and every bar-length calculation (validator, sanity checks, exporter) use the section's own beats per bar; the humanizer's grid positions follow the section meter.
+- **Unchanged:** tempo stays one value per song, as the quarter note.
+- **Fallback until built:** the producer tells the user and writes the whole song in one meter, as the lane READMEs already instruct.
+
+### Key shift (`key_shift`)
+
+`structures/ss-poetic-ballad-lift` marks `chorus-lift` with `key_shift: 2` (semitones up).
+
+- **Authoring hint only (my call).** `song.json` chords stay literal, so the loader ignores `key_shift`. When the proposer writes the song sheet it transposes that section's chords by the shift, and retargeting then follows the chords as usual. No transposition code goes in the exporter.
+- **Sanity checks:** the in-key checks need the section's own key. They derive it from the section's `key_shift` when present, kept under the `sheet` metadata key.
+- **Pivot rule:** the section before the lift ends on a chord shared by both keys, so the lift is prepared (the Spinetta lane README says so).
+
+### Order of work
+
+1. Loader field and validation, with tests (section meter accepted, non-x/4 section meter rejected, missing field means song meter).
+2. Bar-length and duration calculations use the section meter.
+3. Exporter writes the section's meter event.
+4. Sanity checks honour the section key.
+5. `propose` reads `structures/index.json`.
+
+Steps 1 to 4 are testable without Maschine. Whether Maschine keeps a per-pattern meter on import is **not verified**; it belongs to the sub-project 3 import spike.
+
 ## Goals
 
 - A proposal in one command, with reasons the user can argue with.
@@ -36,7 +74,7 @@ Turn "I want a song in this style" into a full set of named, organic, mutually f
 ## Non-goals
 
 - Composing new melodies or chord progressions from nothing; the user supplies custom chords or takes the reference's.
-- Changing mode (major to minor) or time signature.
+- Changing mode (major to minor), or turning a reference song into a different meter. Meters that come from a chosen structure are covered in the section above.
 - Automating Maschine (sub-project 3).
 - Learning feel for bass, keys or guitar from real recordings.
 

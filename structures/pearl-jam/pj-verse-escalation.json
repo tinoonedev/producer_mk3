@@ -1,0 +1,110 @@
+{
+  "id": "pj-verse-escalation",
+  "title": "Verse Escalation (no chorus)",
+  "lane": "pearl-jam",
+  "reference_lane": "lane of Pearl Jam",
+  "genres": [
+    "alt-rock",
+    "grunge",
+    "ballad"
+  ],
+  "family": "verse-escalation",
+  "bpm": {
+    "min": 80,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 76,
+  "approx_minutes": {
+    "min": 3.0,
+    "max": 3.8
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 4,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "One guitar states the figure that repeats all song."
+    },
+    "verse-a": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Restrained: sparse drums, root bass."
+    },
+    "verse-b": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same chords; drums add hat and snare, bass adds movement."
+    },
+    "verse-c": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys enter; guitar opens to full chords; the vocal rises."
+    },
+    "climax": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Same chords one last time at full weight; the lyric's last line lands here."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Everything drops except keys and one guitar."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse-a",
+    "verse-b",
+    "verse-c",
+    "climax",
+    "outro"
+  ],
+  "use_when": "The lyric is one long story with no repeated hook; the music should tell it by growing.",
+  "avoid": "A chorus-like change of chords. The progression never changes; only the arrangement does.",
+  "tips": [
+    "All four verse-type sections share one chord loop. Plan the energy staircase on paper first: 2, 3, 4, 5.",
+    "Each step adds exactly one thing: hat and snare (b), keys and open chords (c), full weight (climax)."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

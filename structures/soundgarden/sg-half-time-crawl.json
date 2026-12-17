@@ -1,0 +1,121 @@
+{
+  "id": "sg-half-time-crawl",
+  "title": "Half-Time Crawl",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "heavy-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 70,
+    "max": 90
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 4.3,
+    "max": 5.5
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 6,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Slow main riff, drums in half-time."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff in pieces."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open slow chords with big crashes."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "More drum variation."
+    },
+    "riff-break": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Instrumental riff passage; the guitar adds a second layer."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff ends on a hit."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "riff-break",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The riff is slow and huge and needs to be felt more than heard.",
+  "avoid": "Doubling the tempo in the chorus; adding fast fills.",
+  "tips": [
+    "Drums: one kick-snare cycle per two bars of the riff; let the room ring between hits.",
+    "Riff break: guitar adds a second layer a third above the first."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

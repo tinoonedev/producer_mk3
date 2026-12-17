@@ -1,0 +1,127 @@
+{
+  "id": "sg-dark-acoustic-heavy",
+  "title": "Dark Acoustic into Heavy",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "alt-rock",
+    "heavy-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 75,
+    "max": 95
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 92,
+  "approx_minutes": {
+    "min": 3.9,
+    "max": 4.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic guitar, unusual intervals."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "guitar"
+      ],
+      "role": "Acoustic guitar and bass alone."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Drums enter softly; acoustic strum widens."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Add brushed drums."
+    },
+    "chorus2": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Chorus again."
+    },
+    "bridge": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Heavy electric guitar takes over."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Full heavy chorus."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "guitar"
+      ],
+      "role": "Acoustic alone again."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus2",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is gloomy and intimate, then turns monstrous.",
+  "avoid": "Distortion before the bridge.",
+  "tips": [
+    "Guitar: write the acoustic parts with open voicings; the electric bridge uses lower voicings of the same chords.",
+    "Drums: enter at the first chorus with a rim-only pattern."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

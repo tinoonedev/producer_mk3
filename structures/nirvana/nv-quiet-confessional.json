@@ -8,6 +8,7 @@
     "ballad",
     "acoustic"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 70,
     "max": 95
@@ -109,5 +110,9 @@
   ],
   "use_when": "The song is raw, personal and quiet; it should feel unplugged.",
   "avoid": "A heavy final chorus. The restraint carries the song.",
+  "tips": [
+    "Drums: use a soft pattern and a different, still soft pattern in the chorus. The change should be small and audible.",
+    "Guitar: leave at least a beat of silence before the solo."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

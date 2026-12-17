@@ -25,7 +25,7 @@ Ask only what the brief has not already said.
 | sparse, hypnotic, dub, bass-led, post-punk | `sumo` |
 | jam, jazzy harmony, poetic ballad, psychedelic groove | `spinetta-y-los-socios-del-desierto` |
 
-For a search by genre, see [genre-index.md](genre-index.md). The machine-readable list is [../index.json](../index.json).
+For a search by genre, see [genre-index.md](genre-index.md). By form (12-bar blues, loop-build, through-composed and so on), see [forms-primer.md](forms-primer.md). By tempo or length, see [by-tempo-and-length.md](by-tempo-and-length.md). The machine-readable list is [../index.json](../index.json).
 
 ## 3. Propose two options, recommend one
 

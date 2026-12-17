@@ -9,6 +9,11 @@
         "alt-rock",
         "ballad"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.0,
+        3.9
+      ],
       "bpm": [
         70,
         90
@@ -28,6 +33,11 @@
         "alt-rock",
         "grunge",
         "hard-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.8,
+        3.5
       ],
       "bpm": [
         110,
@@ -49,6 +59,11 @@
         "punk",
         "hard-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        1.8,
+        2.1
+      ],
       "bpm": [
         150,
         180
@@ -61,6 +76,156 @@
       "path": "pearl-jam/pj-fast-punch.json"
     },
     {
+      "id": "pj-acoustic-build",
+      "title": "Acoustic Build to Full Band",
+      "lane": "pearl-jam",
+      "genres": [
+        "alt-rock",
+        "ballad",
+        "acoustic"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.0,
+        3.6
+      ],
+      "bpm": [
+        88,
+        108
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "pearl-jam/pj-acoustic-build.json"
+    },
+    {
+      "id": "pj-verse-escalation",
+      "title": "Verse Escalation (no chorus)",
+      "lane": "pearl-jam",
+      "genres": [
+        "alt-rock",
+        "grunge",
+        "ballad"
+      ],
+      "family": "verse-escalation",
+      "minutes": [
+        3.0,
+        3.8
+      ],
+      "bpm": [
+        80,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 76,
+      "path": "pearl-jam/pj-verse-escalation.json"
+    },
+    {
+      "id": "pj-interlude-ballad",
+      "title": "Interlude Ballad",
+      "lane": "pearl-jam",
+      "genres": [
+        "grunge",
+        "ballad",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.9,
+        5.9
+      ],
+      "bpm": [
+        70,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "pearl-jam/pj-interlude-ballad.json"
+    },
+    {
+      "id": "pj-epic-wall",
+      "title": "Epic Wall (five to six minutes)",
+      "lane": "pearl-jam",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "hard-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        5.1,
+        6.4
+      ],
+      "bpm": [
+        75,
+        95
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 120,
+      "path": "pearl-jam/pj-epic-wall.json"
+    },
+    {
+      "id": "pj-dark-slow-pulse",
+      "title": "Dark Slow Pulse",
+      "lane": "pearl-jam",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "ballad"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        4.5,
+        5.7
+      ],
+      "bpm": [
+        62,
+        78
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "pearl-jam/pj-dark-slow-pulse.json"
+    },
+    {
+      "id": "pj-two-chord-hypnosis",
+      "title": "Two-Chord Hypnosis",
+      "lane": "pearl-jam",
+      "genres": [
+        "alt-rock",
+        "grunge",
+        "psychedelic"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        2.9,
+        3.6
+      ],
+      "bpm": [
+        90,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "pearl-jam/pj-two-chord-hypnosis.json"
+    },
+    {
       "id": "nv-quiet-loud",
       "title": "Quiet-Loud Verse/Chorus",
       "lane": "nirvana",
@@ -68,6 +233,11 @@
         "grunge",
         "alt-rock",
         "punk"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.3,
+        2.9
       ],
       "bpm": [
         100,
@@ -89,6 +259,11 @@
         "grunge",
         "alt-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        1.7,
+        2.0
+      ],
       "bpm": [
         160,
         190
@@ -109,6 +284,11 @@
         "ballad",
         "acoustic"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.2,
+        4.3
+      ],
       "bpm": [
         70,
         95
@@ -121,6 +301,154 @@
       "path": "nirvana/nv-quiet-confessional.json"
     },
     {
+      "id": "nv-riff-hook",
+      "title": "Riff-First Hook Song",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.0,
+        2.5
+      ],
+      "bpm": [
+        110,
+        135
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 68,
+      "path": "nirvana/nv-riff-hook.json"
+    },
+    {
+      "id": "nv-sludge-dirge",
+      "title": "Sludge Dirge",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "heavy-rock",
+        "punk"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.6,
+        4.7
+      ],
+      "bpm": [
+        55,
+        72
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 64,
+      "path": "nirvana/nv-sludge-dirge.json"
+    },
+    {
+      "id": "nv-melodic-pop-punk",
+      "title": "Melodic Three-Chord Pop-Punk",
+      "lane": "nirvana",
+      "genres": [
+        "punk",
+        "alt-rock",
+        "grunge"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        1.6,
+        1.8
+      ],
+      "bpm": [
+        140,
+        165
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 64,
+      "path": "nirvana/nv-melodic-pop-punk.json"
+    },
+    {
+      "id": "nv-collapse-ending",
+      "title": "Collapse Ending",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "punk"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.6,
+        3.2
+      ],
+      "bpm": [
+        95,
+        115
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 76,
+      "path": "nirvana/nv-collapse-ending.json"
+    },
+    {
+      "id": "nv-bleak-drone",
+      "title": "Bleak Drone",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.0,
+        5.3
+      ],
+      "bpm": [
+        60,
+        80
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "nirvana/nv-bleak-drone.json"
+    },
+    {
+      "id": "nv-sparse-bass-led",
+      "title": "Sparse Bass-Led Verse",
+      "lane": "nirvana",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "punk"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.9,
+        3.6
+      ],
+      "bpm": [
+        90,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "nirvana/nv-sparse-bass-led.json"
+    },
+    {
       "id": "sg-heavy-riff-engine",
       "title": "Heavy Riff Engine",
       "lane": "soundgarden",
@@ -128,6 +456,11 @@
         "grunge",
         "heavy-rock",
         "hard-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.2,
+        4.3
       ],
       "bpm": [
         90,
@@ -149,6 +482,11 @@
         "heavy-rock",
         "prog"
       ],
+      "family": "odd-meter",
+      "minutes": [
+        2.6,
+        3.3
+      ],
       "bpm": [
         100,
         125
@@ -169,6 +507,11 @@
         "psychedelic",
         "alt-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.1,
+        5.7
+      ],
       "bpm": [
         62,
         85
@@ -181,6 +524,155 @@
       "path": "soundgarden/sg-psych-slow-burn.json"
     },
     {
+      "id": "sg-half-time-crawl",
+      "title": "Half-Time Crawl",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "heavy-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.3,
+        5.5
+      ],
+      "bpm": [
+        70,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "soundgarden/sg-half-time-crawl.json"
+    },
+    {
+      "id": "sg-five-four-pulse",
+      "title": "Full Five-Four Pulse",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "prog",
+        "heavy-rock"
+      ],
+      "family": "odd-meter",
+      "minutes": [
+        3.5,
+        4.4
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        5,
+        4
+      ],
+      "total_bars": 88,
+      "path": "soundgarden/sg-five-four-pulse.json"
+    },
+    {
+      "id": "sg-dark-acoustic-heavy",
+      "title": "Dark Acoustic into Heavy",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "alt-rock",
+        "heavy-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.9,
+        4.9
+      ],
+      "bpm": [
+        75,
+        95
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 92,
+      "path": "soundgarden/sg-dark-acoustic-heavy.json"
+    },
+    {
+      "id": "sg-extended-riff-jam",
+      "title": "Extended Riff Jam",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "psychedelic",
+        "heavy-rock"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        3.3,
+        4.0
+      ],
+      "bpm": [
+        95,
+        115
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "soundgarden/sg-extended-riff-jam.json"
+    },
+    {
+      "id": "sg-eerie-sparse",
+      "title": "Eerie Sparse",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "psychedelic",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.4,
+        5.5
+      ],
+      "bpm": [
+        70,
+        88
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "soundgarden/sg-eerie-sparse.json"
+    },
+    {
+      "id": "sg-drone-riff-hypnosis",
+      "title": "Drone-Riff Hypnosis",
+      "lane": "soundgarden",
+      "genres": [
+        "grunge",
+        "heavy-rock",
+        "psychedelic"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        3.8,
+        4.5
+      ],
+      "bpm": [
+        85,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "soundgarden/sg-drone-riff-hypnosis.json"
+    },
+    {
       "id": "as-groove-riff-anthem",
       "title": "Groove-Riff Anthem",
       "lane": "audioslave",
@@ -188,6 +680,11 @@
         "hard-rock",
         "alt-rock",
         "heavy-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.9,
+        3.5
       ],
       "bpm": [
         100,
@@ -209,6 +706,11 @@
         "alt-rock",
         "ballad"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.1,
+        5.4
+      ],
       "bpm": [
         68,
         90
@@ -229,6 +731,11 @@
         "funk-rock",
         "alt-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.4,
+        4.0
+      ],
       "bpm": [
         95,
         112
@@ -241,12 +748,163 @@
       "path": "audioslave/as-syncopated-funk-heavy.json"
     },
     {
+      "id": "as-slow-heavy-dirge",
+      "title": "Slow Heavy Dirge",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "heavy-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.3,
+        5.6
+      ],
+      "bpm": [
+        60,
+        78
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 84,
+      "path": "audioslave/as-slow-heavy-dirge.json"
+    },
+    {
+      "id": "as-hook-first",
+      "title": "Hook-First (chorus opens the song)",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock"
+      ],
+      "family": "chorus-first",
+      "minutes": [
+        3.2,
+        3.9
+      ],
+      "bpm": [
+        95,
+        115
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 92,
+      "path": "audioslave/as-hook-first.json"
+    },
+    {
+      "id": "as-acoustic-electric-split",
+      "title": "Acoustic Verses, Electric Choruses",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock",
+        "ballad"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.0,
+        5.0
+      ],
+      "bpm": [
+        80,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 100,
+      "path": "audioslave/as-acoustic-electric-split.json"
+    },
+    {
+      "id": "as-open-chord-anthem",
+      "title": "Open-Chord Mid-Tempo Anthem",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.5,
+        5.3
+      ],
+      "bpm": [
+        85,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 112,
+      "path": "audioslave/as-open-chord-anthem.json"
+    },
+    {
+      "id": "as-dark-minimal-groove",
+      "title": "Dark Minimal Groove",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.4,
+        4.0
+      ],
+      "bpm": [
+        85,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 84,
+      "path": "audioslave/as-dark-minimal-groove.json"
+    },
+    {
+      "id": "as-sparse-slow-build",
+      "title": "Sparse Slow Build",
+      "lane": "audioslave",
+      "genres": [
+        "hard-rock",
+        "alt-rock",
+        "ballad"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.0,
+        4.8
+      ],
+      "bpm": [
+        70,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 84,
+      "path": "audioslave/as-sparse-slow-build.json"
+    },
+    {
       "id": "rh-quiet-eruption",
       "title": "Quiet Verse, Noise Eruption",
       "lane": "radiohead",
       "genres": [
         "alt-rock",
         "art-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.4,
+        4.2
       ],
       "bpm": [
         80,
@@ -268,6 +926,11 @@
         "prog",
         "alt-rock"
       ],
+      "family": "suite",
+      "minutes": [
+        4.1,
+        5.1
+      ],
       "bpm": [
         80,
         100
@@ -288,6 +951,11 @@
         "electronic-rock",
         "alt-rock"
       ],
+      "family": "loop-build",
+      "minutes": [
+        3.5,
+        4.9
+      ],
       "bpm": [
         85,
         120
@@ -300,6 +968,155 @@
       "path": "radiohead/rh-loop-grow.json"
     },
     {
+      "id": "rh-keys-ballad-crescendo",
+      "title": "Keys Ballad Crescendo",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "alt-rock",
+        "ballad"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.8,
+        4.9
+      ],
+      "bpm": [
+        65,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "radiohead/rh-keys-ballad-crescendo.json"
+    },
+    {
+      "id": "rh-five-four-loop",
+      "title": "Five-Four Loop Groove",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "electronic-rock",
+        "prog"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        3.8,
+        4.9
+      ],
+      "bpm": [
+        90,
+        115
+      ],
+      "time_sig": [
+        5,
+        4
+      ],
+      "total_bars": 88,
+      "path": "radiohead/rh-five-four-loop.json"
+    },
+    {
+      "id": "rh-through-composed",
+      "title": "Through-Composed (A B C D)",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "prog",
+        "alt-rock"
+      ],
+      "family": "through-composed",
+      "minutes": [
+        3.4,
+        4.4
+      ],
+      "bpm": [
+        80,
+        105
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "radiohead/rh-through-composed.json"
+    },
+    {
+      "id": "rh-beat-led",
+      "title": "Beat-Led Electronic Rock",
+      "lane": "radiohead",
+      "genres": [
+        "electronic-rock",
+        "art-rock",
+        "alt-rock"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        3.0,
+        3.8
+      ],
+      "bpm": [
+        100,
+        130
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "radiohead/rh-beat-led.json"
+    },
+    {
+      "id": "rh-cold-drift",
+      "title": "Cold Drift",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "electronic-rock",
+        "ambient-rock"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        4.6,
+        5.9
+      ],
+      "bpm": [
+        70,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "radiohead/rh-cold-drift.json"
+    },
+    {
+      "id": "rh-dread-crescendo",
+      "title": "Dread Crescendo",
+      "lane": "radiohead",
+      "genres": [
+        "art-rock",
+        "alt-rock"
+      ],
+      "family": "through-composed",
+      "minutes": [
+        4.0,
+        5.3
+      ],
+      "bpm": [
+        60,
+        80
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "radiohead/rh-dread-crescendo.json"
+    },
+    {
       "id": "pf-slow-epic-solo",
       "title": "Slow Epic with Climactic Solo",
       "lane": "pink-floyd",
@@ -307,6 +1124,11 @@
         "psychedelic",
         "prog",
         "ballad"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.8,
+        6.4
       ],
       "bpm": [
         60,
@@ -328,6 +1150,11 @@
         "prog",
         "blues-rock"
       ],
+      "family": "odd-meter",
+      "minutes": [
+        2.8,
+        3.3
+      ],
       "bpm": [
         110,
         130
@@ -348,6 +1175,11 @@
         "prog",
         "ambient-rock"
       ],
+      "family": "suite",
+      "minutes": [
+        6.8,
+        9.9
+      ],
       "bpm": [
         55,
         80
@@ -360,6 +1192,155 @@
       "path": "pink-floyd/pf-atmospheric-suite.json"
     },
     {
+      "id": "pf-radio-ballad",
+      "title": "Radio-Length Ballad",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "ballad",
+        "alt-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.1,
+        4.0
+      ],
+      "bpm": [
+        68,
+        88
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 68,
+      "path": "pink-floyd/pf-radio-ballad.json"
+    },
+    {
+      "id": "pf-instrumental-journey",
+      "title": "Instrumental Journey",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "ambient-rock"
+      ],
+      "family": "instrumental",
+      "minutes": [
+        4.7,
+        6.4
+      ],
+      "bpm": [
+        70,
+        95
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 112,
+      "path": "pink-floyd/pf-instrumental-journey.json"
+    },
+    {
+      "id": "pf-acoustic-electric-finale",
+      "title": "Acoustic Opening, Electric Finale",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "ballad"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.6,
+        5.9
+      ],
+      "bpm": [
+        70,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 104,
+      "path": "pink-floyd/pf-acoustic-electric-finale.json"
+    },
+    {
+      "id": "pf-pulse-drift",
+      "title": "Pulse and Drift",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog",
+        "ambient-rock"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        4.1,
+        5.0
+      ],
+      "bpm": [
+        90,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 112,
+      "path": "pink-floyd/pf-pulse-drift.json"
+    },
+    {
+      "id": "pf-nocturne",
+      "title": "Nocturne",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "ballad",
+        "ambient-rock"
+      ],
+      "family": "through-composed",
+      "minutes": [
+        5.5,
+        7.0
+      ],
+      "bpm": [
+        55,
+        70
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "pink-floyd/pf-nocturne.json"
+    },
+    {
+      "id": "pf-slow-seven",
+      "title": "Slow Seven (whole song in 7/4)",
+      "lane": "pink-floyd",
+      "genres": [
+        "psychedelic",
+        "prog"
+      ],
+      "family": "odd-meter",
+      "minutes": [
+        4.1,
+        5.0
+      ],
+      "bpm": [
+        90,
+        108
+      ],
+      "time_sig": [
+        7,
+        4
+      ],
+      "total_bars": 64,
+      "path": "pink-floyd/pf-slow-seven.json"
+    },
+    {
       "id": "pr-rock-stomp-vamp",
       "title": "Rock Stomp with Vamp-Out",
       "lane": "patricio-rey",
@@ -367,6 +1348,11 @@
         "rock-nacional",
         "blues-rock",
         "hard-rock"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        3.2,
+        3.8
       ],
       "bpm": [
         105,
@@ -388,6 +1374,11 @@
         "ska",
         "alt-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.5,
+        3.1
+      ],
       "bpm": [
         120,
         150
@@ -408,6 +1399,11 @@
         "ballad",
         "blues-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.3,
+        4.3
+      ],
       "bpm": [
         56,
         72
@@ -420,6 +1416,154 @@
       "path": "patricio-rey/pr-ballad-12-8.json"
     },
     {
+      "id": "pr-twelve-bar-blues",
+      "title": "12-Bar Blues Rock",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "blues-rock"
+      ],
+      "family": "twelve-bar-blues",
+      "minutes": [
+        2.5,
+        3.4
+      ],
+      "bpm": [
+        80,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 68,
+      "path": "patricio-rey/pr-twelve-bar-blues.json"
+    },
+    {
+      "id": "pr-ritual-crescendo",
+      "title": "Ritual Crescendo",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "hard-rock"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        3.8,
+        4.5
+      ],
+      "bpm": [
+        85,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "patricio-rey/pr-ritual-crescendo.json"
+    },
+    {
+      "id": "pr-fast-rocker",
+      "title": "Fast Rock and Roll",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "hard-rock",
+        "blues-rock"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        1.6,
+        2.0
+      ],
+      "bpm": [
+        135,
+        165
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 68,
+      "path": "patricio-rey/pr-fast-rocker.json"
+    },
+    {
+      "id": "pr-stadium-closer",
+      "title": "Stadium Closer",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "hard-rock",
+        "ballad"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        5.0,
+        5.9
+      ],
+      "bpm": [
+        92,
+        108
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 136,
+      "path": "patricio-rey/pr-stadium-closer.json"
+    },
+    {
+      "id": "pr-slow-ritual",
+      "title": "Slow Ritual",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "blues-rock",
+        "psychedelic"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.9,
+        4.8
+      ],
+      "bpm": [
+        66,
+        82
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "patricio-rey/pr-slow-ritual.json"
+    },
+    {
+      "id": "pr-hypnotic-vamp-jam",
+      "title": "Hypnotic Vamp Jam",
+      "lane": "patricio-rey",
+      "genres": [
+        "rock-nacional",
+        "psychedelic",
+        "blues-rock"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        3.5,
+        4.2
+      ],
+      "bpm": [
+        92,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "patricio-rey/pr-hypnotic-vamp-jam.json"
+    },
+    {
       "id": "su-dub-bass-led",
       "title": "Dub Bass-Led Groove",
       "lane": "sumo",
@@ -427,6 +1571,11 @@
         "dub-reggae",
         "post-punk",
         "rock-nacional"
+      ],
+      "family": "dub-groove",
+      "minutes": [
+        3.7,
+        4.7
       ],
       "bpm": [
         75,
@@ -448,6 +1597,11 @@
         "new-wave",
         "rock-nacional"
       ],
+      "family": "loop-build",
+      "minutes": [
+        2.5,
+        3.0
+      ],
       "bpm": [
         118,
         140
@@ -468,6 +1622,11 @@
         "new-wave",
         "rock-nacional"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        1.9,
+        2.3
+      ],
       "bpm": [
         140,
         170
@@ -480,6 +1639,153 @@
       "path": "sumo/su-ska-new-wave-quick.json"
     },
     {
+      "id": "su-roots-reggae-song",
+      "title": "Roots-Reggae Song Form",
+      "lane": "sumo",
+      "genres": [
+        "dub-reggae",
+        "ska",
+        "rock-nacional"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.0,
+        4.9
+      ],
+      "bpm": [
+        68,
+        85
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 84,
+      "path": "sumo/su-roots-reggae-song.json"
+    },
+    {
+      "id": "su-one-chord-chant",
+      "title": "One-Chord Chant",
+      "lane": "sumo",
+      "genres": [
+        "post-punk",
+        "dub-reggae"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        2.8,
+        3.5
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "sumo/su-one-chord-chant.json"
+    },
+    {
+      "id": "su-new-wave-hook",
+      "title": "New-Wave Dance Hook",
+      "lane": "sumo",
+      "genres": [
+        "new-wave",
+        "post-punk",
+        "rock-nacional"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        2.5,
+        2.9
+      ],
+      "bpm": [
+        125,
+        148
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 92,
+      "path": "sumo/su-new-wave-hook.json"
+    },
+    {
+      "id": "su-slow-march",
+      "title": "Slow Dark March",
+      "lane": "sumo",
+      "genres": [
+        "post-punk",
+        "rock-nacional"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.2,
+        3.8
+      ],
+      "bpm": [
+        84,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "sumo/su-slow-march.json"
+    },
+    {
+      "id": "su-minimal-dark-dub",
+      "title": "Minimal Dark Dub",
+      "lane": "sumo",
+      "genres": [
+        "dub-reggae",
+        "post-punk"
+      ],
+      "family": "dub-groove",
+      "minutes": [
+        3.9,
+        4.7
+      ],
+      "bpm": [
+        68,
+        82
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "sumo/su-minimal-dark-dub.json"
+    },
+    {
+      "id": "su-bass-mantra",
+      "title": "Bass Mantra",
+      "lane": "sumo",
+      "genres": [
+        "post-punk",
+        "dub-reggae",
+        "rock-nacional"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        2.6,
+        3.0
+      ],
+      "bpm": [
+        105,
+        122
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 80,
+      "path": "sumo/su-bass-mantra.json"
+    },
+    {
       "id": "ss-bluesy-hard-jam",
       "title": "Bluesy Hard-Rock Jam",
       "lane": "spinetta-y-los-socios-del-desierto",
@@ -487,6 +1793,11 @@
         "blues-rock",
         "hard-rock",
         "rock-nacional"
+      ],
+      "family": "jam-vamp",
+      "minutes": [
+        4.0,
+        5.2
       ],
       "bpm": [
         80,
@@ -508,6 +1819,11 @@
         "rock-nacional",
         "jazz-rock"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.1,
+        5.4
+      ],
       "bpm": [
         65,
         85
@@ -528,6 +1844,11 @@
         "jazz-rock",
         "rock-nacional"
       ],
+      "family": "verse-chorus",
+      "minutes": [
+        3.3,
+        4.2
+      ],
       "bpm": [
         100,
         125
@@ -538,6 +1859,156 @@
       ],
       "total_bars": 104,
       "path": "spinetta-y-los-socios-del-desierto/ss-psych-jazz-groove.json"
+    },
+    {
+      "id": "ss-heavy-twelve-bar",
+      "title": "Heavy 12-Bar Blues Jam",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "blues-rock",
+        "hard-rock",
+        "rock-nacional"
+      ],
+      "family": "twelve-bar-blues",
+      "minutes": [
+        3.5,
+        4.5
+      ],
+      "bpm": [
+        85,
+        110
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "spinetta-y-los-socios-del-desierto/ss-heavy-twelve-bar.json"
+    },
+    {
+      "id": "ss-acoustic-poem-electric-release",
+      "title": "Acoustic Poem, Electric Release",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "ballad",
+        "rock-nacional",
+        "psychedelic"
+      ],
+      "family": "verse-chorus",
+      "minutes": [
+        4.3,
+        5.5
+      ],
+      "bpm": [
+        70,
+        90
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "spinetta-y-los-socios-del-desierto/ss-acoustic-poem-electric-release.json"
+    },
+    {
+      "id": "ss-seven-four-groove",
+      "title": "Seven-Four Jazz-Rock Groove",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "jazz-rock",
+        "prog",
+        "rock-nacional"
+      ],
+      "family": "odd-meter",
+      "minutes": [
+        3.8,
+        4.8
+      ],
+      "bpm": [
+        100,
+        125
+      ],
+      "time_sig": [
+        7,
+        4
+      ],
+      "total_bars": 68,
+      "path": "spinetta-y-los-socios-del-desierto/ss-seven-four-groove.json"
+    },
+    {
+      "id": "ss-through-composed-poem",
+      "title": "Through-Composed Poem",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "rock-nacional",
+        "psychedelic",
+        "jazz-rock"
+      ],
+      "family": "through-composed",
+      "minutes": [
+        3.5,
+        5.0
+      ],
+      "bpm": [
+        70,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 88,
+      "path": "spinetta-y-los-socios-del-desierto/ss-through-composed-poem.json"
+    },
+    {
+      "id": "ss-nocturnal-blues",
+      "title": "Nocturnal Slow Blues",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "blues-rock",
+        "jazz-rock",
+        "rock-nacional"
+      ],
+      "family": "twelve-bar-blues",
+      "minutes": [
+        3.1,
+        4.1
+      ],
+      "bpm": [
+        55,
+        72
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 56,
+      "path": "spinetta-y-los-socios-del-desierto/ss-nocturnal-blues.json"
+    },
+    {
+      "id": "ss-dark-psych-ostinato",
+      "title": "Dark Psychedelic Ostinato",
+      "lane": "spinetta-y-los-socios-del-desierto",
+      "genres": [
+        "psychedelic",
+        "jazz-rock",
+        "rock-nacional"
+      ],
+      "family": "loop-build",
+      "minutes": [
+        3.8,
+        4.8
+      ],
+      "bpm": [
+        80,
+        100
+      ],
+      "time_sig": [
+        4,
+        4
+      ],
+      "total_bars": 96,
+      "path": "spinetta-y-los-socios-del-desierto/ss-dark-psych-ostinato.json"
     }
   ]
 }

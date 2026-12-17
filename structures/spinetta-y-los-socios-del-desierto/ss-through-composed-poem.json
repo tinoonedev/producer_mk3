@@ -1,0 +1,100 @@
+{
+  "id": "ss-through-composed-poem",
+  "title": "Through-Composed Poem",
+  "lane": "spinetta-y-los-socios-del-desierto",
+  "reference_lane": "lane of Spinetta y los Socios del Desierto",
+  "genres": [
+    "rock-nacional",
+    "psychedelic",
+    "jazz-rock"
+  ],
+  "family": "through-composed",
+  "bpm": {
+    "min": 70,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 3.5,
+    "max": 5.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "part-a": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "A quiet opening of keys and guitar."
+    },
+    "part-b": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Bass enters; harmony shifts."
+    },
+    "part-c": {
+      "bars": 24,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The heart of the piece; drums and a full band."
+    },
+    "part-d": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A new groove, lighter."
+    },
+    "part-e": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "A last quiet part that answers the first."
+    }
+  },
+  "structure": [
+    "part-a",
+    "part-b",
+    "part-c",
+    "part-d",
+    "part-e"
+  ],
+  "use_when": "The lyric is a long poem and should not be forced into verse and chorus.",
+  "avoid": "Repeating sections; part E answers part A with similar mood but different notes.",
+  "tips": [
+    "Plan a three-note motif in part A that appears transformed in part E, so the piece closes the circle.",
+    "Each part gets its own groove; avoid copying drum patterns between parts."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

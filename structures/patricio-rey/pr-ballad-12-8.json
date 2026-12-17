@@ -8,6 +8,7 @@
     "ballad",
     "blues-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 56,
     "max": 72
@@ -114,5 +115,9 @@
   ],
   "use_when": "The song is a romantic or melancholy slow dance with a rolling triplet feel.",
   "avoid": "A straight-eighth backbeat; hurrying the tempo. Write it in 4/4 on a triplet grid: one 12/8 bar is one 4/4 bar here, and the tempo is the quarter note, as Maschine shows it.",
+  "tips": [
+    "Write on a triplet grid in 4/4; every beat has three subdivisions.",
+    "Chorus drums fill the triplet; verses use only the four beats plus a single triplet pickup."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

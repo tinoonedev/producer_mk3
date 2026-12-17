@@ -8,6 +8,7 @@
     "blues-rock",
     "hard-rock"
   ],
+  "family": "jam-vamp",
   "bpm": {
     "min": 105,
     "max": 125
@@ -117,5 +118,9 @@
   ],
   "use_when": "The song is a mid-tempo anthem built to be sung back by a crowd; the groove should be heavy and slightly loose.",
   "avoid": "Tight click-like timing; short endings. The jam is part of the song.",
+  "tips": [
+    "Drums: use a loose stomp with the kick slightly behind; the jam-out loosens further.",
+    "Call-and-response guitar in verse 2 answers the vocal's last word of each line."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

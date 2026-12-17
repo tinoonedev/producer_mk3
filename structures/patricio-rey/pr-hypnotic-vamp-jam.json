@@ -1,0 +1,111 @@
+{
+  "id": "pr-hypnotic-vamp-jam",
+  "title": "Hypnotic Vamp Jam",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "psychedelic",
+    "blues-rock"
+  ],
+  "family": "jam-vamp",
+  "bpm": {
+    "min": 92,
+    "max": 110
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 3.5,
+    "max": 4.2
+  },
+  "feel": {
+    "swing": 0.1,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "vamp": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums vamp on one chord."
+    },
+    "vamp2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar joins."
+    },
+    "vamp3": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys join; the voice enters."
+    },
+    "jam": {
+      "bars": 24,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Free playing over the vamp; energy rises each eight bars."
+    },
+    "settle": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Back down."
+    },
+    "fade": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "Bass and keys fade."
+    }
+  },
+  "structure": [
+    "vamp",
+    "vamp2",
+    "vamp3",
+    "jam",
+    "settle",
+    "fade"
+  ],
+  "use_when": "The song is a one-chord trance and the band should find a groove together.",
+  "avoid": "Changing the chord. Repetition is the point.",
+  "tips": [
+    "Jam: four-bar steps within the 24 bars, each with one more intensity cue (drums, guitar, keys, voice).",
+    "Everything stays on one chord; harmonic interest comes from the guitar and keys lines."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

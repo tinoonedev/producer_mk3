@@ -8,6 +8,7 @@
     "heavy-rock",
     "hard-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 90,
     "max": 120
@@ -124,5 +125,9 @@
   ],
   "use_when": "The song is built on a heavy riff in a low tuning feel and a big sung chorus.",
   "avoid": "Upbeat syncopation; thin guitar sounds in the chorus.",
+  "tips": [
+    "Bass: double the guitar's lowest notes in the riff, then leave it alone in the solo.",
+    "Drums: crash on the one of each chorus phrase; no fills inside the riff."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

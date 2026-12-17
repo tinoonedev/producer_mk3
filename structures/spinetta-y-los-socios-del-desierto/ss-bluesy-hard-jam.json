@@ -8,6 +8,7 @@
     "hard-rock",
     "rock-nacional"
   ],
+  "family": "jam-vamp",
   "bpm": {
     "min": 80,
     "max": 105
@@ -116,5 +117,9 @@
   ],
   "use_when": "The song is heavy and bluesy and the players should get room to stretch out.",
   "avoid": "A jam at a constant level; locking to rigid timing.",
+  "tips": [
+    "Jam: write it as four 8-bar blocks with energy 3, 4, 4, 5; guitar and keys alternate leading.",
+    "Return: the theme comes back shorter, as if the band is arriving home."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

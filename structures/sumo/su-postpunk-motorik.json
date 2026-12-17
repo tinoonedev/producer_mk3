@@ -8,6 +8,7 @@
     "new-wave",
     "rock-nacional"
   ],
+  "family": "loop-build",
   "bpm": {
     "min": 118,
     "max": 140
@@ -113,5 +114,9 @@
   ],
   "use_when": "The song is hypnotic and repetitive; the singer delivers lyrics in a flat or half-spoken style.",
   "avoid": "A chorus change in harmony; a big guitar solo.",
+  "tips": [
+    "Drums: steady kick on every beat or on 1 and 3; hats in eighths; snare on 2 and 4.",
+    "Keys' drone note is the root; do not change it."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

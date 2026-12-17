@@ -1,0 +1,123 @@
+{
+  "id": "pr-ritual-crescendo",
+  "title": "Ritual Crescendo",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "hard-rock"
+  ],
+  "family": "jam-vamp",
+  "bpm": {
+    "min": 85,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 3.8,
+    "max": 4.5
+  },
+  "feel": {
+    "swing": 0.08,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 3,
+      "keys": 2,
+      "guitar": 0
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums march."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar joins with a heavy riff."
+    },
+    "refrain": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Shouted refrain."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Call-and-response guitar."
+    },
+    "refrain2": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Refrain again."
+    },
+    "chant": {
+      "bars": 32,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The refrain repeats and repeats, a little louder every eight bars, until it is a chant."
+    },
+    "coda": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Collapse back to the riff."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "refrain",
+    "verse2",
+    "refrain2",
+    "chant",
+    "coda"
+  ],
+  "use_when": "The song is meant to be sung back by a crowd; the repetition is the point.",
+  "avoid": "Changing the refrain's chords inside the chant.",
+  "tips": [
+    "Chant: write the 32 bars as four 8-bar blocks, each with one more layer or a louder accent.",
+    "The coda shrinks back to the riff so the listener hears how far it travelled."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

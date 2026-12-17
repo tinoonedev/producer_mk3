@@ -1,0 +1,123 @@
+{
+  "id": "su-roots-reggae-song",
+  "title": "Roots-Reggae Song Form",
+  "lane": "sumo",
+  "reference_lane": "lane of Sumo",
+  "genres": [
+    "dub-reggae",
+    "ska",
+    "rock-nacional"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 68,
+    "max": 85
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 84,
+  "approx_minutes": {
+    "min": 4.0,
+    "max": 4.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 4,
+      "bass": 2,
+      "keys": 6,
+      "guitar": 6
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "One-drop drums and bass."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Offbeat guitar chop."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys play the offbeat bubble."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Add a lead guitar line."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Drums and bass alone."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Fuller chorus."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Groove thins."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is a straightforward reggae-influenced tune with verse and chorus.",
+  "avoid": "Rock backbeats; the snare or rim sits on beat 3.",
+  "tips": [
+    "One-drop: kick and rim together on beat 3; hat on every eighth.",
+    "Bass lines are melodic and repeat each four bars."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

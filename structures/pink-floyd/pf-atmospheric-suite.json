@@ -8,6 +8,7 @@
     "prog",
     "ambient-rock"
   ],
+  "family": "suite",
   "bpm": {
     "min": 55,
     "max": 80
@@ -124,5 +125,9 @@
   ],
   "use_when": "The song is a long, immersive piece with room for atmosphere; seven minutes or more is acceptable.",
   "avoid": "A short radio format; sudden changes.",
+  "tips": [
+    "Drums arrive in the verse; do not allow a pattern earlier than that.",
+    "Keep a list of 'entrance events' (bass, guitar, drums, voice, solo) and space them evenly through the first half."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

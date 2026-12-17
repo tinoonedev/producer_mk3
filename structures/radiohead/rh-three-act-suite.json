@@ -8,6 +8,7 @@
     "prog",
     "alt-rock"
   ],
+  "family": "suite",
   "bpm": {
     "min": 80,
     "max": 100
@@ -135,5 +136,9 @@
   ],
   "use_when": "The singer has several moods to cover in one song and does not mind a long track.",
   "avoid": "Fitting it into three minutes; unmotivated meter changes.",
+  "tips": [
+    "Mark each act with a different groove family and a different density. Acts should not share drum patterns.",
+    "Act 2 is 3/4 in the structure; if the engine cannot mix meters, write it as 4/4 with a half-time feel and tell the user."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

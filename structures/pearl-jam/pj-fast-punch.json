@@ -8,6 +8,7 @@
     "punk",
     "hard-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 150,
     "max": 180
@@ -113,5 +114,9 @@
   ],
   "use_when": "The song is short, urgent and shouted; the singer wants aggression.",
   "avoid": "Slowing down for a bridge ballad; long solos.",
+  "tips": [
+    "Drums: steady backbeat, crashes at phrase starts, one fill at bar 8 of the second verse.",
+    "Bass: straight eighths all song; the chorus changes only the guitar and drums."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

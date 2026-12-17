@@ -1,0 +1,111 @@
+{
+  "id": "pf-instrumental-journey",
+  "title": "Instrumental Journey",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "prog",
+    "ambient-rock"
+  ],
+  "family": "instrumental",
+  "bpm": {
+    "min": 70,
+    "max": 95
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 112,
+  "approx_minutes": {
+    "min": 4.7,
+    "max": 6.4
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 6,
+      "keys": 5,
+      "guitar": 4
+    }
+  },
+  "sections": {
+    "opening": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Ambient keys."
+    },
+    "theme": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A melodic theme on guitar over bass and keys."
+    },
+    "development": {
+      "bars": 24,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The theme grows; drums enter; harmony shifts."
+    },
+    "climax": {
+      "bars": 24,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full band; a guitar peak."
+    },
+    "recap": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The theme returns."
+    },
+    "dissolve": {
+      "bars": 16,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Fade to silence."
+    }
+  },
+  "structure": [
+    "opening",
+    "theme",
+    "development",
+    "climax",
+    "recap",
+    "dissolve"
+  ],
+  "use_when": "There is no lyric; the music tells the story.",
+  "avoid": "Aimless wandering. Every section must change something audible.",
+  "tips": [
+    "Define the theme as a four-bar guitar melody; every later section transforms it (slower, harmonised, inverted).",
+    "Without a vocal, use dynamics changes at least every eight bars."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

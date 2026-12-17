@@ -1,0 +1,135 @@
+{
+  "id": "pr-fast-rocker",
+  "title": "Fast Rock and Roll",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "hard-rock",
+    "blues-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 135,
+    "max": 165
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 68,
+  "approx_minutes": {
+    "min": 1.6,
+    "max": 2.0
+  },
+  "feel": {
+    "swing": 0.12,
+    "push_pull_ms": {
+      "drums": -2,
+      "bass": -2,
+      "guitar": -2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Riff straight into bar 1."
+    },
+    "verse": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Bass walks, drums drive; the refrain still has to feel like a step up."
+    },
+    "refrain": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Shout refrain; keys pound the chords."
+    },
+    "verse2": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same with a guitar answer and a busier hi-hat."
+    },
+    "refrain2": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Refrain again."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Fast blues solo."
+    },
+    "refrain-final": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Last refrain."
+    },
+    "tag": {
+      "bars": 4,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Ending riff."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "refrain",
+    "verse2",
+    "refrain2",
+    "solo",
+    "refrain-final",
+    "tag"
+  ],
+  "use_when": "The song is a short, loud, dance-floor rocker.",
+  "avoid": "Slow bridges. Keep the pressure on.",
+  "tips": [
+    "Bass walks in the verses and plays roots in the refrain.",
+    "Keys on the upbeat chords in the refrains only."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

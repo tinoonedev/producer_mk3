@@ -1,0 +1,137 @@
+{
+  "id": "su-new-wave-hook",
+  "title": "New-Wave Dance Hook",
+  "lane": "sumo",
+  "reference_lane": "lane of Sumo",
+  "genres": [
+    "new-wave",
+    "post-punk",
+    "rock-nacional"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 125,
+    "max": 148
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 92,
+  "approx_minutes": {
+    "min": 2.5,
+    "max": 2.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 0,
+      "bass": -2,
+      "keys": 0,
+      "guitar": -1
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Keys hook and a four-on-the-floor kick."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar chops, bass pumps."
+    },
+    "prechorus": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Lift with snare and keys."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The hook with keys and guitar together."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same, with a variation."
+    },
+    "bridge": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Drums and bass break."
+    },
+    "chorus-final": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Double chorus."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Keys hook returns."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "verse2",
+    "prechorus",
+    "chorus",
+    "bridge",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is meant for dancing and has a catchy keys hook.",
+  "avoid": "Heavy guitars; slow tempos.",
+  "tips": [
+    "Write the keys hook first (two bars) and repeat it in every section's pattern.",
+    "Kick on every beat in the intro and chorus; drop to beats 1 and 3 in verses."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

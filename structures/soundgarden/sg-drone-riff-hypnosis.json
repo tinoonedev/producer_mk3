@@ -1,0 +1,122 @@
+{
+  "id": "sg-drone-riff-hypnosis",
+  "title": "Drone-Riff Hypnosis",
+  "lane": "soundgarden",
+  "reference_lane": "lane of Soundgarden",
+  "genres": [
+    "grunge",
+    "heavy-rock",
+    "psychedelic"
+  ],
+  "family": "loop-build",
+  "bpm": {
+    "min": 85,
+    "max": 100
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 96,
+  "approx_minutes": {
+    "min": 3.8,
+    "max": 4.5
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 6,
+      "bass": 4,
+      "keys": 3,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "riff": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "One heavy riff, repeated; drums enter on bar 5."
+    },
+    "riff2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Same riff, keys add a drone and the vocal enters."
+    },
+    "build": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Drums intensify; guitar adds a second layer."
+    },
+    "peak": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full weight on the same riff."
+    },
+    "hush": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Drone alone."
+    },
+    "riff3": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "The riff returns, tired and heavy."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums end it."
+    }
+  },
+  "structure": [
+    "riff",
+    "riff2",
+    "build",
+    "peak",
+    "hush",
+    "riff3",
+    "outro"
+  ],
+  "use_when": "One riff is the whole song and repetition is the effect.",
+  "avoid": "A second riff.",
+  "tips": [
+    "Write the riff once; every section uses it, and the arrangement does the rest.",
+    "The hush before riff3 must be audibly empty; mute drums, bass and guitar."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "ss-nocturnal-blues",
+  "title": "Nocturnal Slow Blues",
+  "lane": "spinetta-y-los-socios-del-desierto",
+  "reference_lane": "lane of Spinetta y los Socios del Desierto",
+  "genres": [
+    "blues-rock",
+    "jazz-rock",
+    "rock-nacional"
+  ],
+  "family": "twelve-bar-blues",
+  "bpm": {
+    "min": 55,
+    "max": 72
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 56,
+  "approx_minutes": {
+    "min": 3.1,
+    "max": 4.1
+  },
+  "feel": {
+    "swing": 0.22,
+    "push_pull_ms": {
+      "drums": 10,
+      "bass": 6,
+      "keys": 4,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys and guitar state the turnaround."
+    },
+    "head": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "A slow 12-bar verse."
+    },
+    "head2": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Keys add a pad."
+    },
+    "solo": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "A slow guitar chorus."
+    },
+    "head3": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Last verse."
+    },
+    "outro": {
+      "bars": 4,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Turnaround and fade."
+    }
+  },
+  "structure": [
+    "intro",
+    "head",
+    "head2",
+    "solo",
+    "head3",
+    "outro"
+  ],
+  "use_when": "The song is a slow late-night blues with rich chords.",
+  "avoid": "Speeding up; a loud ending.",
+  "tips": [
+    "Swing is high (0.22): keep the hi-hat triplet feel steady in every section.",
+    "Write the turnaround as a single chord movement that repeats in the intro and outro."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

@@ -1,0 +1,123 @@
+{
+  "id": "pr-slow-ritual",
+  "title": "Slow Ritual",
+  "lane": "patricio-rey",
+  "reference_lane": "lane of Patricio Rey y sus Redonditos de Ricota",
+  "genres": [
+    "rock-nacional",
+    "blues-rock",
+    "psychedelic"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 66,
+    "max": 82
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 80,
+  "approx_minutes": {
+    "min": 3.9,
+    "max": 4.8
+  },
+  "feel": {
+    "swing": 0.08,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Slow march of bass and drums."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Guitar plays a repeating low riff."
+    },
+    "refrain": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Slow shouted refrain."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Call-and-response guitar."
+    },
+    "refrain2": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Bigger refrain."
+    },
+    "chant": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "The refrain repeats while the band swells."
+    },
+    "coda": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums march away."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "refrain",
+    "verse2",
+    "refrain2",
+    "chant",
+    "coda"
+  ],
+  "use_when": "The song is a dark, slow communal chant.",
+  "avoid": "Hurrying; tight timing.",
+  "tips": [
+    "Drums: kick on beats one and three, rim on two and four, very loose.",
+    "Chant: add one layer every four bars rather than getting louder."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

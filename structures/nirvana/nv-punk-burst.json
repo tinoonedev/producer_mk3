@@ -8,6 +8,7 @@
     "grunge",
     "alt-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 160,
     "max": 190
@@ -113,5 +114,9 @@
   ],
   "use_when": "The song should be under three minutes and the singer wants raw energy.",
   "avoid": "Keys; polish. Slight roughness in the feel is the style.",
+  "tips": [
+    "Drums: no ghost notes; a backbeat and crashes only.",
+    "Bass: do not leave the root. Speed is the arrangement."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

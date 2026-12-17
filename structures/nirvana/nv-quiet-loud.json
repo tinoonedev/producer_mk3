@@ -8,6 +8,7 @@
     "alt-rock",
     "punk"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 100,
     "max": 125
@@ -124,5 +125,9 @@
   ],
   "use_when": "The song has a simple loop of three or four chords and the singer can go from a murmur to a shout.",
   "avoid": "A solo that does not follow the melody; more than four chords in a loop.",
+  "tips": [
+    "Drums: the verse-to-chorus jump should be audible from the first beat; use a fill in the last half bar before the chorus.",
+    "Guitar: switch from clean to distorted on the chorus downbeat, not before."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

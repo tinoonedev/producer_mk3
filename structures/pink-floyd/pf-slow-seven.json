@@ -1,0 +1,109 @@
+{
+  "id": "pf-slow-seven",
+  "title": "Slow Seven (whole song in 7/4)",
+  "lane": "pink-floyd",
+  "reference_lane": "lane of Pink Floyd",
+  "genres": [
+    "psychedelic",
+    "prog"
+  ],
+  "family": "odd-meter",
+  "bpm": {
+    "min": 90,
+    "max": 108
+  },
+  "time_sig": [
+    7,
+    4
+  ],
+  "total_bars": 64,
+  "approx_minutes": {
+    "min": 4.1,
+    "max": 5.0
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 5,
+      "bass": 3,
+      "keys": 3,
+      "guitar": 3
+    }
+  },
+  "sections": {
+    "pulse": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "bass"
+      ],
+      "role": "The 7/4 bass riff alone."
+    },
+    "groove": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Drums and keys join; choose one accent grouping and keep it."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Voice enters; the guitar plays sparse notes."
+    },
+    "solo": {
+      "bars": 16,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar solo over the verse changes."
+    },
+    "comeback": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Back to the groove."
+    },
+    "fade": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "bass",
+        "keys"
+      ],
+      "role": "Bass and keys fade."
+    }
+  },
+  "structure": [
+    "pulse",
+    "groove",
+    "verse",
+    "solo",
+    "comeback",
+    "fade"
+  ],
+  "use_when": "The 7/4 bass riff is the identity of a dark, slow song.",
+  "avoid": "Switching to 4/4; filling every bar.",
+  "tips": [
+    "The whole song is 7/4; the bar count is unchanged, but each bar is seven beats.",
+    "Choose 4+3 or 3+4 for the accent grouping and write every instrument to it."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

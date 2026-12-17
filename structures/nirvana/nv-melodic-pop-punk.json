@@ -1,0 +1,134 @@
+{
+  "id": "nv-melodic-pop-punk",
+  "title": "Melodic Three-Chord Pop-Punk",
+  "lane": "nirvana",
+  "reference_lane": "lane of Nirvana",
+  "genres": [
+    "punk",
+    "alt-rock",
+    "grunge"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 140,
+    "max": 165
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 64,
+  "approx_minutes": {
+    "min": 1.6,
+    "max": 1.8
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": -2,
+      "bass": -2,
+      "guitar": -2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Short hook on guitar."
+    },
+    "verse": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Eighth-note bass, muted guitar."
+    },
+    "prechorus": {
+      "bars": 4,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open guitar, snare roll."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Open chords, crash on every bar's beat 1."
+    },
+    "verse2": {
+      "bars": 8,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Same as verse with an added guitar harmony."
+    },
+    "solo": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Plays the vocal melody."
+    },
+    "chorus-final": {
+      "bars": 8,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Last chorus."
+    },
+    "tag": {
+      "bars": 4,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Ending hits."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "verse2",
+    "prechorus",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "tag"
+  ],
+  "use_when": "The melody is sweet and sing-along; the production can be bright and fast.",
+  "avoid": "Long intros; dark chords. Keep it three chords.",
+  "tips": [
+    "Bass and guitar can double in the chorus for power; split them in the verse.",
+    "Guitar solo: copy the vocal melody then end on a held note."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

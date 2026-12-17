@@ -8,6 +8,7 @@
     "post-punk",
     "rock-nacional"
   ],
+  "family": "dub-groove",
   "bpm": {
     "min": 75,
     "max": 95
@@ -102,5 +103,9 @@
   ],
   "use_when": "The song is sparse, hypnotic and bass-centred; the singer talks or chants rather than belts.",
   "avoid": "Busy guitars; fills in every bar. Space is the style.",
+  "tips": [
+    "Write the bass first, then drums to match. Everything else is mute/unmute decisions on that groove.",
+    "Dub break: choose which part drops in at each four-bar boundary and write it down."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

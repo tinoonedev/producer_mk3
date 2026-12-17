@@ -8,6 +8,7 @@
     "ska",
     "alt-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 120,
     "max": 150
@@ -126,5 +127,9 @@
   ],
   "use_when": "The song is dancy, playful or ironic and the singer wants a skanking feel.",
   "avoid": "Heavy distorted guitars; heavy kick patterns that fight the offbeats.",
+  "tips": [
+    "Guitar and keys do the offbeats; do not let them both do all of them. Split the chops between them.",
+    "Dub break: use drums and bass only; leave a bar of silence before the solo."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

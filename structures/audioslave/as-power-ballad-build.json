@@ -8,6 +8,7 @@
     "alt-rock",
     "ballad"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 68,
     "max": 90
@@ -126,5 +127,9 @@
   ],
   "use_when": "The song is a slow emotional build and the singer has a big voice.",
   "avoid": "Rushing the build; adding a solo before the second chorus.",
+  "tips": [
+    "Drums: chorus 1 uses a simpler pattern than chorus 2 so the second can add the missing weight.",
+    "Keys enter at the pre-chorus and stay through the chorus; never in the verse."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

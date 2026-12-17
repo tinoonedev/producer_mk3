@@ -8,6 +8,7 @@
     "funk-rock",
     "alt-rock"
   ],
+  "family": "verse-chorus",
   "bpm": {
     "min": 95,
     "max": 112
@@ -134,5 +135,9 @@
   ],
   "use_when": "The groove is the hook and the singer wants a tight, rhythmic verse against an open chorus.",
   "avoid": "Straight eighth-note bass in the verse; the guitar playing the same pattern as the bass.",
+  "tips": [
+    "Draw the 16th grid: kick and bass share three onsets per bar and differ in one.",
+    "Guitar chorus voicings should ring, so the contrast with the choppy verse is obvious."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }

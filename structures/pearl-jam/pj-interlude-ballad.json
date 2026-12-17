@@ -1,0 +1,148 @@
+{
+  "id": "pj-interlude-ballad",
+  "title": "Interlude Ballad",
+  "lane": "pearl-jam",
+  "reference_lane": "lane of Pearl Jam",
+  "genres": [
+    "grunge",
+    "ballad",
+    "alt-rock"
+  ],
+  "family": "verse-chorus",
+  "bpm": {
+    "min": 70,
+    "max": 85
+  },
+  "time_sig": [
+    4,
+    4
+  ],
+  "total_bars": 104,
+  "approx_minutes": {
+    "min": 4.9,
+    "max": 5.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 8,
+      "bass": 5,
+      "keys": 3,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "intro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Clean guitar and keys; no drums."
+    },
+    "verse": {
+      "bars": 12,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass",
+        "guitar"
+      ],
+      "role": "Sparse drums, arpeggiated guitar."
+    },
+    "prechorus": {
+      "bars": 4,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Snare builds; keys lift."
+    },
+    "chorus": {
+      "bars": 12,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full band, open chords."
+    },
+    "interlude": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "A breather: guitar plays an instrumental melody over keys, drums and bass drop out."
+    },
+    "verse2": {
+      "bars": 12,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Fuller than verse 1."
+    },
+    "solo": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Climbing guitar solo over the chorus changes."
+    },
+    "chorus-final": {
+      "bars": 12,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Final chorus at full weight."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys",
+        "guitar"
+      ],
+      "role": "Back to guitar and keys."
+    }
+  },
+  "structure": [
+    "intro",
+    "verse",
+    "prechorus",
+    "chorus",
+    "interlude",
+    "verse2",
+    "prechorus",
+    "chorus",
+    "solo",
+    "chorus-final",
+    "outro"
+  ],
+  "use_when": "The song is a long emotional ballad where the listener needs a moment to breathe halfway through.",
+  "avoid": "Letting the interlude feel like the end; it must set up verse 2, not resolve.",
+  "tips": [
+    "Interlude: write a short melodic line for the guitar over a keys pad; it should be hummable and different from the verse.",
+    "Drums: give verse 2 a new feel (rim to snare) so the return of the band feels like progress."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

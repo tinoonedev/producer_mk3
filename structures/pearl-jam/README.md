@@ -23,15 +23,22 @@
 
 ## 3. Structures in this lane
 
-| Id | Title | BPM | Meter | Bars | ≈ Minutes | Energy curve |
-| --- | --- | --- | --- | --- | --- | --- |
-| `pj-slowburn-solo-climb` | Slow-Burn Anthem with Climbing Solo | 70–90 | 4/4 | 68 | 3.0–3.9 | ▁▃▆▅▆██▁ |
-| `pj-midtempo-driver` | Mid-Tempo Driver | 110–135 | 4/4 | 96 | 2.8–3.5 | ▅▅▆█▅▆█▃▆█▅ |
-| `pj-fast-punch` | Fast Punch | 150–180 | 4/4 | 80 | 1.8–2.1 | ▆▆█▆█▅██ |
+| Id | Title | Form | BPM | Meter | Bars | ≈ Minutes | Energy curve |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `pj-slowburn-solo-climb` | Slow-Burn Anthem with Climbing Solo | verse-chorus | 70–90 | 4/4 | 68 | 3.0–3.9 | ▁▃▆▅▆██▁ |
+| `pj-midtempo-driver` | Mid-Tempo Driver | verse-chorus | 110–135 | 4/4 | 96 | 2.8–3.5 | ▅▅▆█▅▆█▃▆█▅ |
+| `pj-fast-punch` | Fast Punch | verse-chorus | 150–180 | 4/4 | 80 | 1.8–2.1 | ▆▆█▆█▅██ |
+| `pj-acoustic-build` | Acoustic Build to Full Band | verse-chorus | 88–108 | 4/4 | 80 | 3.0–3.6 | ▁▃▅▅▅▆█▃ |
+| `pj-verse-escalation` | Verse Escalation (no chorus) | verse-escalation | 80–100 | 4/4 | 76 | 3.0–3.8 | ▁▃▅▆█▃ |
+| `pj-interlude-ballad` | Interlude Ballad | verse-chorus | 70–85 | 4/4 | 104 | 4.9–5.9 | ▁▃▅▆▃▅▅▆██▁ |
+| `pj-epic-wall` | Epic Wall (five to six minutes) | verse-chorus | 75–95 | 4/4 | 120 | 5.1–6.4 | ▁▃▅▅▅▅██▅ |
+| `pj-dark-slow-pulse` | Dark Slow Pulse | loop-build | 62–78 | 4/4 | 88 | 4.5–5.7 | ▁▃▅▃▅▆▁ |
+| `pj-two-chord-hypnosis` | Two-Chord Hypnosis | loop-build | 90–110 | 4/4 | 80 | 2.9–3.6 | ▃▃▅▆▅▁ |
 
 ### `pj-slowburn-solo-climb`: Slow-Burn Anthem with Climbing Solo
 
 - **Genres:** grunge, alt-rock, ballad
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
 - **Order:** intro → verse → chorus → verse2 → chorus → solo → chorus-final → outro
 - **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +8, bass +5, keys +3, guitar +2
 - **Use when:** The song is an emotional ballad that needs a big payoff and a guitar moment; the singer is strongest on a long sustained chorus.
@@ -47,9 +54,16 @@
 | chorus-final | 12 | 5 | drums, bass, keys, guitar | Chorus repeated and extended by four bars; everything at full weight. |
 | outro | 8 | 1 | keys, guitar | Everything falls away except keys and one guitar line. |
 
+**Notes for this structure**
+
+- Drums: keep verse and chorus kits distinct; the jump to crash/ride in the solo is the biggest drum event.
+- Bass: in the solo, hold a pedal on the root for the first four bars, then climb in octaves.
+- Guitar: plan the solo as three four-bar stages: restate the melody, reach higher, hold the peak note.
+
 ### `pj-midtempo-driver`: Mid-Tempo Driver
 
 - **Genres:** alt-rock, grunge, hard-rock
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
 - **Order:** intro → verse → prechorus → chorus → verse2 → prechorus → chorus → bridge → solo → chorus-final → outro
 - **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +0, bass -3, guitar -2
 - **Use when:** The song is a classic rock-radio style driver: riff, big chorus, one solo.
@@ -67,9 +81,16 @@
 | chorus-final | 16 | 5 | drums, bass, guitar | Double chorus, second pass with a crash on every downbeat. |
 | outro | 4 | 3 | drums, bass, guitar | Riff returns and stops on a hit. |
 
+**Notes for this structure**
+
+- Drums: ghost notes on the snare in verse 2 only; they are the verse 2 'one change'.
+- Bass: lock the first beat of each bar to the kick; add eighths in the pre-chorus only.
+- Guitar: the bridge uses one guitar line, not chords; return to chords on the snare roll.
+
 ### `pj-fast-punch`: Fast Punch
 
 - **Genres:** grunge, punk, hard-rock
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
 - **Order:** intro → verse → chorus → verse2 → chorus → bridge → chorus-final → tag
 - **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums -2, bass -4, guitar -3
 - **Use when:** The song is short, urgent and shouted; the singer wants aggression.
@@ -84,6 +105,155 @@
 | bridge | 8 | 3 | drums, bass, guitar | Half-time or breakdown for the contrast; build back with a floor-tom roll. |
 | chorus-final | 16 | 5 | drums, bass, guitar | Double chorus, no letting go. |
 | tag | 4 | 5 | drums, bass, guitar | Repeat the last phrase and end on a unison hit. |
+
+**Notes for this structure**
+
+- Drums: steady backbeat, crashes at phrase starts, one fill at bar 8 of the second verse.
+- Bass: straight eighths all song; the chorus changes only the guitar and drums.
+
+### `pj-acoustic-build`: Acoustic Build to Full Band
+
+- **Genres:** alt-rock, ballad, acoustic
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → verse → chorus → verse2 → chorus → bridge → chorus-final → outro
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +4, bass +3, keys +2, guitar +2
+- **Use when:** The song starts as a campfire tune and the singer wants it to grow into a full-band anthem.
+- **Avoid:** Bringing the electric guitar in before the bridge; it is the one big surprise.
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 4 | 1 | guitar | Strummed acoustic alone states the pattern. |
+| verse | 16 | 2 | drums, bass, guitar | Acoustic strum, drums only kick and soft hat, bass sparse. |
+| chorus | 8 | 3 | drums, bass, keys, guitar | Keys added; a second acoustic layer doubles the strum. |
+| verse2 | 16 | 3 | drums, bass, guitar | Drums fuller, bass starts to move between chords. |
+| bridge | 8 | 4 | drums, bass, guitar | Electric guitar enters: the first distortion of the song. |
+| chorus-final | 16 | 5 | drums, bass, keys, guitar | Full band, electric and acoustic together. |
+| outro | 4 | 2 | guitar | Back to the acoustic alone. |
+
+**Notes for this structure**
+
+- Guitar: write the acoustic strum first; the electric part in the bridge must not repeat any acoustic rhythm.
+- Drums: use a kick-and-hat pattern in the verse and the full kit only from the bridge.
+
+### `pj-verse-escalation`: Verse Escalation (no chorus)
+
+- **Genres:** alt-rock, grunge, ballad
+- **Form:** verse-escalation (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → verse-a → verse-b → verse-c → climax → outro
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +6, bass +4, keys +3, guitar +2
+- **Use when:** The lyric is one long story with no repeated hook; the music should tell it by growing.
+- **Avoid:** A chorus-like change of chords. The progression never changes; only the arrangement does.
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 4 | 1 | guitar | One guitar states the figure that repeats all song. |
+| verse-a | 16 | 2 | drums, bass, guitar | Restrained: sparse drums, root bass. |
+| verse-b | 16 | 3 | drums, bass, guitar | Same chords; drums add hat and snare, bass adds movement. |
+| verse-c | 16 | 4 | drums, bass, keys, guitar | Keys enter; guitar opens to full chords; the vocal rises. |
+| climax | 16 | 5 | drums, bass, keys, guitar | Same chords one last time at full weight; the lyric's last line lands here. |
+| outro | 8 | 2 | keys, guitar | Everything drops except keys and one guitar. |
+
+**Notes for this structure**
+
+- All four verse-type sections share one chord loop. Plan the energy staircase on paper first: 2, 3, 4, 5.
+- Each step adds exactly one thing: hat and snare (b), keys and open chords (c), full weight (climax).
+
+### `pj-interlude-ballad`: Interlude Ballad
+
+- **Genres:** grunge, ballad, alt-rock
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → verse → prechorus → chorus → interlude → verse2 → prechorus → chorus → solo → chorus-final → outro
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +8, bass +5, keys +3, guitar +2
+- **Use when:** The song is a long emotional ballad where the listener needs a moment to breathe halfway through.
+- **Avoid:** Letting the interlude feel like the end; it must set up verse 2, not resolve.
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 8 | 1 | keys, guitar | Clean guitar and keys; no drums. |
+| verse | 12 | 2 | drums, bass, guitar | Sparse drums, arpeggiated guitar. |
+| prechorus | 4 | 3 | drums, bass, keys, guitar | Snare builds; keys lift. |
+| chorus | 12 | 4 | drums, bass, keys, guitar | Full band, open chords. |
+| interlude | 8 | 2 | keys, guitar | A breather: guitar plays an instrumental melody over keys, drums and bass drop out. |
+| verse2 | 12 | 3 | drums, bass, keys, guitar | Fuller than verse 1. |
+| solo | 12 | 5 | drums, bass, keys, guitar | Climbing guitar solo over the chorus changes. |
+| chorus-final | 12 | 5 | drums, bass, keys, guitar | Final chorus at full weight. |
+| outro | 8 | 1 | keys, guitar | Back to guitar and keys. |
+
+**Notes for this structure**
+
+- Interlude: write a short melodic line for the guitar over a keys pad; it should be hummable and different from the verse.
+- Drums: give verse 2 a new feel (rim to snare) so the return of the band feels like progress.
+
+### `pj-epic-wall`: Epic Wall (five to six minutes)
+
+- **Genres:** grunge, alt-rock, hard-rock
+- **Form:** verse-chorus (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → verse → chorus → verse2 → chorus → bridge → solo → chorus-final → outro
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +6, bass +4, keys +3, guitar +2
+- **Use when:** The song deserves to be a centrepiece with a long emotional payoff.
+- **Avoid:** A first chorus at full intensity; keep two distinct levels (energy 3 first, 5 last).
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 8 | 1 | keys | Keys alone. |
+| verse | 16 | 2 | drums, bass, guitar | Spacious, sparse drums, clean guitar. |
+| chorus | 8 | 3 | drums, bass, keys, guitar | Opens up, but not yet the peak. |
+| verse2 | 16 | 3 | drums, bass, keys, guitar | More weight. |
+| bridge | 16 | 3 | drums, bass, keys, guitar | Changes harmony; the band stays steady while the guitar searches. |
+| solo | 16 | 5 | drums, bass, keys, guitar | Long, climbing guitar solo. |
+| chorus-final | 16 | 5 | drums, bass, keys, guitar | The big one, repeated; wall of sound. |
+| outro | 16 | 3 | drums, bass, keys, guitar | A vamp that fades while the guitar continues. |
+
+**Notes for this structure**
+
+- Keep the first chorus at energy 3 so that the final chorus has somewhere to go.
+- Outro: fade the vamp over four-bar steps, removing one instrument at a time, drums last.
+
+### `pj-dark-slow-pulse`: Dark Slow Pulse
+
+- **Genres:** grunge, alt-rock, ballad
+- **Form:** loop-build (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → verse → refrain → verse2 → refrain → swell → fade
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +9, bass +6, keys +4, guitar +3
+- **Use when:** The song is brooding and slow and should pull the listener in rather than hit them.
+- **Avoid:** Fills; any change of tempo. The pulse is the song.
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 8 | 1 | bass | A single bass pulse alone sets the dark mood. |
+| verse | 16 | 2 | drums, bass, guitar | Sparse drums, muted guitar, the bass pulse continues. |
+| refrain | 8 | 3 | drums, bass, keys, guitar | Guitar opens to long chords; keys hold a low pad. |
+| verse2 | 16 | 2 | drums, bass, guitar | Same as verse with a guitar counter-line. |
+| swell | 16 | 4 | drums, bass, keys, guitar | Slow crescendo over the refrain chords; the band grows without speeding up. |
+| fade | 16 | 1 | bass, guitar | Everything leaves except bass and one guitar. |
+
+**Notes for this structure**
+
+- Write the bass pulse first and never change it; the swell is only added layers.
+- Drums: kick and one soft hat pattern until the swell; save the full kit for there.
+
+### `pj-two-chord-hypnosis`: Two-Chord Hypnosis
+
+- **Genres:** alt-rock, grunge, psychedelic
+- **Form:** loop-build (see [forms-primer](../_shared/forms-primer.md))
+- **Order:** intro → groove → groove2 → lift → groove3 → fade
+- **Feel:** swing 0.0; push/pull in ms (positive = behind the beat): drums +4, bass +3, keys +3, guitar +2
+- **Use when:** The song is one or two chords and a mood, with the voice carrying the change.
+- **Avoid:** Adding chords. All the movement is arrangement.
+
+| Section | Bars | Energy | Plays | Role |
+| --- | --- | --- | --- | --- |
+| intro | 8 | 2 | drums, bass | Bass and drums lock into the groove. |
+| groove | 16 | 2 | drums, bass, guitar | Guitar adds a two-note figure. |
+| groove2 | 16 | 3 | drums, bass, guitar | Drums add open hat; the vocal enters here. |
+| lift | 16 | 4 | drums, bass, keys, guitar | Keys and wider guitar; the same two chords sound bigger. |
+| groove3 | 16 | 3 | drums, bass, guitar | Pull back to the groove. |
+| fade | 8 | 1 | bass, keys | Bass and keys remain. |
+
+**Notes for this structure**
+
+- List the layers per section on paper; each section adds exactly one.
+- Guitar plays a two-note figure that lasts the whole song; the lift widens it into chords.
 
 ## 4. Instructions for the producer agent
 

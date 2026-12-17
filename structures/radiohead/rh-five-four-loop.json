@@ -1,0 +1,122 @@
+{
+  "id": "rh-five-four-loop",
+  "title": "Five-Four Loop Groove",
+  "lane": "radiohead",
+  "reference_lane": "lane of Radiohead",
+  "genres": [
+    "art-rock",
+    "electronic-rock",
+    "prog"
+  ],
+  "family": "loop-build",
+  "bpm": {
+    "min": 90,
+    "max": 115
+  },
+  "time_sig": [
+    5,
+    4
+  ],
+  "total_bars": 88,
+  "approx_minutes": {
+    "min": 3.8,
+    "max": 4.9
+  },
+  "feel": {
+    "swing": 0.0,
+    "push_pull_ms": {
+      "drums": 0,
+      "bass": 0,
+      "keys": 0,
+      "guitar": 2
+    }
+  },
+  "sections": {
+    "loop": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Bass and drums set the 5/4 pulse."
+    },
+    "verse": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys"
+      ],
+      "role": "Keys state the harmony."
+    },
+    "chorus": {
+      "bars": 8,
+      "energy": 4,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Guitar adds a lead line."
+    },
+    "verse2": {
+      "bars": 16,
+      "energy": 3,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "More texture."
+    },
+    "pullback": {
+      "bars": 8,
+      "energy": 1,
+      "instruments": [
+        "keys"
+      ],
+      "role": "Keys alone."
+    },
+    "peak": {
+      "bars": 16,
+      "energy": 5,
+      "instruments": [
+        "drums",
+        "bass",
+        "keys",
+        "guitar"
+      ],
+      "role": "Full band; the 5/4 groove is at its most insistent."
+    },
+    "outro": {
+      "bars": 8,
+      "energy": 2,
+      "instruments": [
+        "drums",
+        "bass"
+      ],
+      "role": "Back to bass and drums."
+    }
+  },
+  "structure": [
+    "loop",
+    "verse",
+    "chorus",
+    "verse2",
+    "chorus",
+    "pullback",
+    "peak",
+    "outro"
+  ],
+  "use_when": "The groove is an unusual count that should still feel danceable.",
+  "avoid": "Treating 5/4 as 4/4 with a bar missing. Keep the accent grouping steady.",
+  "tips": [
+    "Count in 5/4 throughout. Mark where the kick lands in each bar of the loop and keep it.",
+    "Guitar enters on a bar one, never mid-bar."
+  ],
+  "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
+}

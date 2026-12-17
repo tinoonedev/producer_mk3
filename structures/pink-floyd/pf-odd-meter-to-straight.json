@@ -8,6 +8,7 @@
     "prog",
     "blues-rock"
   ],
+  "family": "odd-meter",
   "bpm": {
     "min": 110,
     "max": 130
@@ -100,5 +101,9 @@
   ],
   "use_when": "The bass riff is the hook; the singer likes a dry, ironic or sardonic delivery.",
   "avoid": "Changing the meter more than once; a solo in 7/4.",
+  "tips": [
+    "Write the 7/4 bass riff before anything else; the drums are built around its accent pattern.",
+    "If the engine cannot mix meters, write the whole song in 7/4 or 4/4 and tell the user what changed."
+  ],
   "note": "Form analysis of a lane, not a transcription. No chords, melodies or riffs are included."
 }
