@@ -15,6 +15,8 @@ from dataclasses import replace
 from pathlib import Path
 
 from producer.authoring import Note, read_pattern, tidy, write_pattern
+from producer.patterns import DEFAULT_DIR as DEFAULT_PATTERNS
+from producer.patterns import guitar_notes
 from producer.schema import load_song
 from producer.theory import chord_bass_pc, chord_root_pc, fold, third_interval
 from producer.validate import NOTE_RANGES
@@ -171,8 +173,17 @@ def write_instrument(
     library_dir: Path,
     *,
     redo: bool = False,
+    guitar_patterns: dict[str, str] | None = None,
+    patterns_dir: Path | None = None,
 ) -> tuple[list[Path], list[str]]:
-    """Write one instrument for every section of the song; returns (files, warnings)."""
+    """Write one instrument for every section of the song; returns (files, warnings).
+
+    For guitar, `guitar_patterns` maps a section key (or "*" for every section) to a
+    pattern id from the phrase library in `patterns_dir`. Sections without a choice
+    still come from the reference song.
+    """
+    if guitar_patterns and instrument != "guitar":
+        raise ValueError("pattern choices are only for guitar")
     song_dir = Path(song_dir)
     data = json.loads((song_dir / "song.json").read_text())
     sheet = data.get("sheet")
@@ -194,11 +205,25 @@ def write_instrument(
         raise OrderError(f"write {needed} before {instrument}")
 
     song = load_song(song_dir / "song.json")
+    choices = dict(guitar_patterns or {})
+    for key in choices:
+        if key != "*" and key not in song.sections:
+            raise ValueError(f"no section {key!r} in the song (has {', '.join(song.sections)})")
     take = sheet["takes"].get(instrument, 0) + (1 if again else 0)
     plan: list[tuple[str, Path, list[Note]]] = []
+    chosen: dict[str, str] = {}
     for key, section in song.sections.items():
         ref_section = reference.sections[sheet["sections"][key]]
-        if instrument not in ref_section.instruments:
+        pattern_id = choices.get(key, choices.get("*"))
+        if instrument not in ref_section.instruments and key not in choices:
+            continue  # a section named on its own is written even where the reference is silent
+        if pattern_id:
+            notes = guitar_notes(
+                patterns_dir or DEFAULT_PATTERNS, pattern_id, list(section.chords),
+                song.beats_per_bar, section.bars,
+            )
+            chosen[key] = pattern_id
+            plan.append((key, song_dir / key / f"{instrument}.mid", notes))
             continue
         source = Path(library_dir) / reference.id / ref_section.name / f"{instrument}.mid"
         moved = retarget(
@@ -225,6 +250,12 @@ def write_instrument(
             listed.append(instrument)
             listed.sort(key=ORDER.index)
         files.append(path)
+
+    if instrument == "guitar":
+        if chosen:
+            sheet["guitar_patterns"] = chosen
+        else:
+            sheet.pop("guitar_patterns", None)
 
     warnings = []
     if again:

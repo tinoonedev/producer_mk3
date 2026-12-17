@@ -150,9 +150,19 @@ def _cmd_feel_build(args: argparse.Namespace) -> int:
 
 def _cmd_write(args: argparse.Namespace) -> int:
     song_dir = Path(args.song_dir)
+    choices: dict[str, str] = {}
+    if args.pattern:
+        choices["*"] = args.pattern
+    for item in args.section or []:
+        key, sep, pattern_id = item.partition("=")
+        if not sep or not key or not pattern_id:
+            print(f"error: --section needs KEY=ID, got {item!r}", file=sys.stderr)
+            return 1
+        choices[key] = pattern_id
     try:
         files, warnings = write_instrument(
-            song_dir, args.instrument, Path(args.library), redo=args.redo
+            song_dir, args.instrument, Path(args.library), redo=args.redo,
+            guitar_patterns=choices or None, patterns_dir=Path(args.patterns_dir),
         )
     except (OrderError, ValueError, FileExistsError, FileNotFoundError) as exc:
         print(f"error: {exc}", file=sys.stderr)
@@ -222,6 +232,12 @@ def main(argv: list[str] | None = None) -> int:
     p_write.add_argument("song_dir")
     p_write.add_argument("--library", default="library")
     p_write.add_argument("--redo", action="store_true", help="write a new take of this instrument")
+    p_write.add_argument("--pattern", help="guitar only: a pattern id for every section")
+    p_write.add_argument(
+        "--section", action="append", metavar="KEY=ID",
+        help="guitar only: a pattern id for one section (repeatable; beats --pattern)",
+    )
+    p_write.add_argument("--patterns-dir", default="patterns/guitar")
     p_write.set_defaults(func=_cmd_write)
 
     p_final = sub.add_parser("finalize", help="humanize a song and write named files plus a setup sheet")

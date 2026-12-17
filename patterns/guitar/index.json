@@ -1,0 +1,662 @@
+{
+  "bpm": 120,
+  "ticks_per_beat": 480,
+  "key": "A minor",
+  "phrases": {
+    "4": [
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "8": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am"
+    ]
+  },
+  "chord_voicings": {
+    "Am": [
+      45,
+      52,
+      57,
+      60,
+      64
+    ],
+    "F": [
+      41,
+      48,
+      53,
+      57,
+      60
+    ],
+    "C": [
+      48,
+      55,
+      60,
+      64,
+      67
+    ],
+    "G": [
+      43,
+      50,
+      55,
+      59,
+      62
+    ]
+  },
+  "riff_root_shift": {
+    "Am": 0,
+    "F": -4,
+    "C": 3,
+    "G": -2
+  },
+  "velocity": {
+    "lift_bars_5_to_8": 8,
+    "release_gap_ticks": 10
+  },
+  "arpeggios": [
+    {
+      "id": "forward-roll",
+      "name": "Forward roll (p-i-m-a, twice a bar)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "folk",
+        "ballad",
+        "pop"
+      ],
+      "note": "The plainest arpeggio. Even, rising, restarts each half bar.",
+      "files": {
+        "4": "arpeggios/4-bar/forward-roll.mid",
+        "8": "arpeggios/8-bar/forward-roll.mid"
+      },
+      "steps": [
+        0,
+        2,
+        3,
+        4,
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "reverse-roll",
+      "name": "Rolling six (p-i-m-a-m-i), 3/4",
+      "beats": 3,
+      "grid_ticks": 240,
+      "tags": [
+        "folk",
+        "ballad",
+        "waltz"
+      ],
+      "note": "Six eighths per bar, up and back. Needs a 3/4 song.",
+      "files": {
+        "4": "arpeggios/4-bar/reverse-roll.mid",
+        "8": "arpeggios/8-bar/reverse-roll.mid"
+      },
+      "steps": [
+        0,
+        2,
+        3,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "alternating-bass",
+      "name": "Alternating bass (two bass strings)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "folk",
+        "country",
+        "pop-rock"
+      ],
+      "note": "Thumb swaps between root and fifth. More lift than the forward roll.",
+      "files": {
+        "4": "arpeggios/4-bar/alternating-bass.mid",
+        "8": "arpeggios/8-bar/alternating-bass.mid"
+      },
+      "steps": [
+        0,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "travis",
+      "name": "Travis pattern",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "country",
+        "folk",
+        "blues"
+      ],
+      "note": "Bass on every beat, melody strings on the offbeats.",
+      "files": {
+        "4": "arpeggios/4-bar/travis.mid",
+        "8": "arpeggios/8-bar/travis.mid"
+      },
+      "steps": [
+        0,
+        3,
+        1,
+        4,
+        0,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "old-faithful",
+      "name": "p-i-m-i-a-i-m-i",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "ballad",
+        "pop"
+      ],
+      "note": "Index returns between every note: a gentle, rocking shimmer.",
+      "files": {
+        "4": "arpeggios/4-bar/old-faithful.mid",
+        "8": "arpeggios/8-bar/old-faithful.mid"
+      },
+      "steps": [
+        0,
+        2,
+        3,
+        2,
+        4,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "up-and-back",
+      "name": "Up and back (low to high to low)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "ballad",
+        "ambient"
+      ],
+      "note": "Wide sweep across all five strings, one bar.",
+      "files": {
+        "4": "arpeggios/4-bar/up-and-back.mid",
+        "8": "arpeggios/8-bar/up-and-back.mid"
+      },
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "pinch",
+      "name": "Pinch pattern (bass and top together)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "fingerstyle",
+        "ballad"
+      ],
+      "note": "Pinches on beats 1 and 3 give a pulse; the middle strings fill.",
+      "files": {
+        "4": "arpeggios/4-bar/pinch.mid",
+        "8": "arpeggios/8-bar/pinch.mid"
+      },
+      "steps": [
+        [
+          0,
+          4
+        ],
+        2,
+        3,
+        2,
+        [
+          1,
+          4
+        ],
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "sixteenth-ostinato",
+      "name": "Sixteenth-note ostinato",
+      "beats": 4,
+      "grid_ticks": 120,
+      "tags": [
+        "post-rock",
+        "indie",
+        "driving"
+      ],
+      "note": "Fast, even, hypnotic. Works with delay; keep dynamics flat.",
+      "files": {
+        "4": "arpeggios/4-bar/sixteenth-ostinato.mid",
+        "8": "arpeggios/8-bar/sixteenth-ostinato.mid"
+      },
+      "steps": [
+        0,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        3,
+        0,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        3
+      ]
+    },
+    {
+      "id": "triplet-ballad",
+      "name": "Triplet arpeggio (12/8 feel in 4/4)",
+      "beats": 4,
+      "grid_ticks": 160,
+      "tags": [
+        "slow-ballad",
+        "blues",
+        "soul"
+      ],
+      "note": "Three per beat on a triplet grid; the way the engine writes 12/8.",
+      "files": {
+        "4": "arpeggios/4-bar/triplet-ballad.mid",
+        "8": "arpeggios/8-bar/triplet-ballad.mid"
+      },
+      "steps": [
+        0,
+        3,
+        4,
+        2,
+        3,
+        4,
+        1,
+        3,
+        4,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "strums": [
+    {
+      "id": "quarters-down",
+      "name": "Quarter-note downs",
+      "beats": 4,
+      "grid_ticks": 480,
+      "tags": [
+        "ballad",
+        "slow-rock"
+      ],
+      "note": "One stroke per beat. The calmest rhythm; leave space for bass.",
+      "files": {
+        "4": "strums/4-bar/quarters-down.mid",
+        "8": "strums/8-bar/quarters-down.mid"
+      },
+      "strokes": "D d d d",
+      "fill_strokes": "D . d . D . D u"
+    },
+    {
+      "id": "eighths-all-down",
+      "name": "Steady eighths, all downstrokes",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "hard-rock",
+        "punk",
+        "driving"
+      ],
+      "note": "Every eighth a downstroke: tight and relentless.",
+      "files": {
+        "4": "strums/4-bar/eighths-all-down.mid",
+        "8": "strums/8-bar/eighths-all-down.mid"
+      },
+      "strokes": "D d d d d d d d",
+      "fill_strokes": "D d d d D d D D"
+    },
+    {
+      "id": "eighths-down-up",
+      "name": "Steady eighths, down-up",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "pop-rock",
+        "folk-rock"
+      ],
+      "note": "The pendulum. Relaxed; downs on beats, ups on the ands.",
+      "files": {
+        "4": "strums/4-bar/eighths-down-up.mid",
+        "8": "strums/8-bar/eighths-down-up.mid"
+      },
+      "strokes": "D u d u d u d u",
+      "fill_strokes": "D u d u D u D D"
+    },
+    {
+      "id": "pop-rock",
+      "name": "Pop-rock (d, du, udu)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "pop-rock",
+        "folk-rock",
+        "indie"
+      ],
+      "note": "The most common rock strum: beat 2 held, beat 3 only its up.",
+      "files": {
+        "4": "strums/4-bar/pop-rock.mid",
+        "8": "strums/8-bar/pop-rock.mid"
+      },
+      "strokes": "D . d u . u d u",
+      "fill_strokes": "D . d u . u D D"
+    },
+    {
+      "id": "down-down-up",
+      "name": "Down, down-up, down, down-up",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "rock",
+        "country-rock"
+      ],
+      "note": "Beats 1 and 3 held through, the up-strokes lift into 2 and 4.",
+      "files": {
+        "4": "strums/4-bar/down-down-up.mid",
+        "8": "strums/8-bar/down-down-up.mid"
+      },
+      "strokes": "D . d u d . d u",
+      "fill_strokes": "D . d u d . D D"
+    },
+    {
+      "id": "driving-sixteenth-end",
+      "name": "Downs with a sixteenth fill on beat 4",
+      "beats": 4,
+      "grid_ticks": 120,
+      "tags": [
+        "indie",
+        "build"
+      ],
+      "note": "Three clean downs, then a quick down-up-down-up into the next bar.",
+      "files": {
+        "4": "strums/4-bar/driving-sixteenth-end.mid",
+        "8": "strums/8-bar/driving-sixteenth-end.mid"
+      },
+      "strokes": "D . . . d . . . d . . . D u D u",
+      "fill_strokes": "D . . . d . . . D . D . D u D D"
+    },
+    {
+      "id": "offbeat-chop",
+      "name": "Offbeat chops",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "ska",
+        "reggae",
+        "rock-steady"
+      ],
+      "note": "Short upstroke chops on every and. Leave beats to bass and drums.",
+      "files": {
+        "4": "strums/4-bar/offbeat-chop.mid",
+        "8": "strums/8-bar/offbeat-chop.mid"
+      },
+      "strokes": ". C . C . C . C",
+      "fill_strokes": ". C . C . C D D"
+    },
+    {
+      "id": "waltz",
+      "name": "Waltz strum, 3/4",
+      "beats": 3,
+      "grid_ticks": 240,
+      "tags": [
+        "waltz",
+        "ballad"
+      ],
+      "note": "Down on 1, then a lighter down-up pair on 2 and 3. Needs a 3/4 song.",
+      "files": {
+        "4": "strums/4-bar/waltz.mid",
+        "8": "strums/8-bar/waltz.mid"
+      },
+      "strokes": "D . d u d u",
+      "fill_strokes": "D . d u D D"
+    },
+    {
+      "id": "shuffle",
+      "name": "Triplet shuffle strum",
+      "beats": 4,
+      "grid_ticks": 160,
+      "tags": [
+        "blues",
+        "shuffle",
+        "boogie"
+      ],
+      "note": "Down on the beat, up on the last triplet: the long-short swing.",
+      "files": {
+        "4": "strums/4-bar/shuffle.mid",
+        "8": "strums/8-bar/shuffle.mid"
+      },
+      "strokes": "D . u D . u D . u D . u",
+      "fill_strokes": "D . u D . u D . u D u D"
+    }
+  ],
+  "riffs": [
+    {
+      "id": "palm-mute-eighths",
+      "name": "Palm-muted root eighths",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "hard-rock",
+        "driving",
+        "punk"
+      ],
+      "note": "The engine of rock rhythm guitar. Accent beats 1 and 3.",
+      "files": {
+        "4": "riffs/4-bar/palm-mute-eighths.mid",
+        "8": "riffs/8-bar/palm-mute-eighths.mid"
+      },
+      "articulation": "palm-mute",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "gallop",
+      "name": "Gallop (eighth, two sixteenths)",
+      "beats": 4,
+      "grid_ticks": 120,
+      "tags": [
+        "metal",
+        "hard-rock",
+        "build"
+      ],
+      "note": "Eighth then two sixteenths on every beat. Use for a push into a chorus.",
+      "files": {
+        "4": "riffs/4-bar/gallop.mid",
+        "8": "riffs/8-bar/gallop.mid"
+      },
+      "articulation": "palm-mute",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "three-three-two",
+      "name": "3-3-2 power chords climbing",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "rock",
+        "anthem"
+      ],
+      "note": "Eight eighths split 3+3+2. Three chords, each held to the next.",
+      "files": {
+        "4": "riffs/4-bar/three-three-two.mid",
+        "8": "riffs/8-bar/three-three-two.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "push-offbeats",
+      "name": "Root on 1, stabs on the ands",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "pop-rock",
+        "indie",
+        "new-wave"
+      ],
+      "note": "Leaves the beats to the drums. Good under a busy vocal.",
+      "files": {
+        "4": "riffs/4-bar/push-offbeats.mid",
+        "8": "riffs/8-bar/push-offbeats.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "octave-line",
+      "name": "Octave line (A A . C D . C A)",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "hard-rock",
+        "grunge",
+        "alt-rock"
+      ],
+      "note": "Two-note octave shapes with the middle strings muted. Wide and clear.",
+      "files": {
+        "4": "riffs/4-bar/octave-line.mid",
+        "8": "riffs/8-bar/octave-line.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "pentatonic-descent",
+      "name": "Pentatonic descent, two bars",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "blues-rock",
+        "lead",
+        "classic-rock"
+      ],
+      "note": "A minor pentatonic, falling in a step-and-turn shape, landing on the low A.",
+      "files": {
+        "4": "riffs/4-bar/pentatonic-descent.mid",
+        "8": "riffs/8-bar/pentatonic-descent.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 2,
+      "fill": "scale"
+    },
+    {
+      "id": "pedal-descent",
+      "name": "Low pedal under a falling line",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "alt-rock",
+        "driving",
+        "post-punk"
+      ],
+      "note": "Open low A rings between each note of a four-note descent.",
+      "files": {
+        "4": "riffs/4-bar/pedal-descent.mid",
+        "8": "riffs/8-bar/pedal-descent.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 1,
+      "fill": "scale"
+    },
+    {
+      "id": "anthem-held",
+      "name": "Held power chords A5, G5, E5",
+      "beats": 4,
+      "grid_ticks": 240,
+      "tags": [
+        "ballad",
+        "anthem",
+        "build"
+      ],
+      "note": "Whole-bar chords for sections where the drums and vocal carry the energy.",
+      "files": {
+        "4": "riffs/4-bar/anthem-held.mid",
+        "8": "riffs/8-bar/anthem-held.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 2,
+      "fill": null
+    },
+    {
+      "id": "sixteenth-chug-332",
+      "name": "Sixteenth chug in 3-3-2-3-3-2",
+      "beats": 4,
+      "grid_ticks": 120,
+      "tags": [
+        "metal",
+        "hard-rock",
+        "heavy"
+      ],
+      "note": "Hits fall on 16th slots 0, 3, 6, 8, 11, 14. Rests between keep it punchy.",
+      "files": {
+        "4": "riffs/4-bar/sixteenth-chug-332.mid",
+        "8": "riffs/8-bar/sixteenth-chug-332.mid"
+      },
+      "articulation": "palm-mute",
+      "riff_bars": 1,
+      "fill": "chug"
+    },
+    {
+      "id": "power-quarters-climb",
+      "name": "Power chords climbing in quarters",
+      "beats": 4,
+      "grid_ticks": 480,
+      "tags": [
+        "rock",
+        "intro",
+        "build"
+      ],
+      "note": "A, C, D, E in power chords, one per beat. A simple intro or turnaround.",
+      "files": {
+        "4": "riffs/4-bar/power-quarters-climb.mid",
+        "8": "riffs/8-bar/power-quarters-climb.mid"
+      },
+      "articulation": "open",
+      "riff_bars": 1,
+      "fill": "chug"
+    }
+  ]
+}
