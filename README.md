@@ -50,6 +50,7 @@ producer finalize songs/my-song --out ~/Music/Producer/My-Song
 - **Retarget and vary, not compose.** Each pattern starts from the reference song's pattern for that section, is moved onto your key and chords, then changed by seeded rules (ghost notes, pickups, dropped hits, an octave jump). Same mode as the reference only: major stays major. Repeats of a section (`verse-a`, `verse-b`) differ from each other, the same seed gives the same notes, and another `--seed` gives another take.
 - **Finalize** moves the grid-perfect patterns off the grid with feel measured from human drum performances (`src/producer/data/feel-drums.json`, built by `producer feel-build GROOVES_DIR --out FILE`), applies the song's push/pull, and makes the bass follow the kick's timing. Keys, guitar and bass use the drum statistics scaled down, which is an assumption. `--looseness 0` gives grid plus push only; the default is 0.6.
 - **Output** in the `--out` folder: `<song>-<section>-<instrument>.mid` (the pattern names), `<song>-song-sheet.json` and `<song>-setup.md` (sounds, a scenes table in song order, import hints). Finalize never overwrites.
+- **Import plan** for Maschine: `producer import-plan songs/my-song --finalized ~/Music/Producer/My-Song` writes `<song>-import-plan.json`, the ordered scene/group/file/pattern-name steps a supervised import follows. Driving Maschine itself is not built yet; see `docs/maschine/spike.md` once it exists.
 - `songs/` is git-ignored: your songs stay yours.
 
 ## The pilot songs

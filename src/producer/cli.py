@@ -11,6 +11,7 @@ from producer.export import export_song
 from producer.feel import build_profile, load_profile, save_profile
 from producer.finalize import FinalizeError, finalize_song
 from producer.generate import ORDER, OrderError, write_instrument
+from producer.importplan import ImportPlanError, build_plan, write_plan
 from producer.sanity import check_song
 from producer.schema import SongError, load_song
 from producer.sheet import new_song
@@ -174,6 +175,19 @@ def _cmd_finalize(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_import_plan(args: argparse.Namespace) -> int:
+    finalized = Path(args.finalized)
+    try:
+        plan = build_plan(Path(args.song_dir), finalized)
+        path = finalized / f"{plan['slug']}-import-plan.json"
+        write_plan(plan, path)
+    except (ImportPlanError, ValueError, FileExistsError, FileNotFoundError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    print(f"wrote {len(plan['steps'])} steps to {path}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="producer")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -215,6 +229,11 @@ def main(argv: list[str] | None = None) -> int:
     p_final.add_argument("--out", required=True)
     p_final.add_argument("--looseness", type=float, default=0.6)
     p_final.set_defaults(func=_cmd_finalize)
+
+    p_plan = sub.add_parser("import-plan", help="write the ordered Maschine import steps for a finalized song")
+    p_plan.add_argument("song_dir")
+    p_plan.add_argument("--finalized", required=True, help="the folder `finalize` wrote")
+    p_plan.set_defaults(func=_cmd_import_plan)
 
     p_check = sub.add_parser("check", help="validate and musically check one song folder")
     p_check.add_argument("song_dir")
