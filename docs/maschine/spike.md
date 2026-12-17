@@ -25,7 +25,7 @@ Use the Demo-Ballad output (`~/Music/Producer/Demo-Ballad`, or a fresh `producer
 
 | Check | Status | Evidence | Verdict |
 | --- | --- | --- | --- |
-| 1. Screen control | not run | | |
+| 1. Screen control | **failed** | Tool search for computer-use tools returned none in this session; an earlier System Events probe via osascript hung on what looked like a permission prompt and was killed. No screenshot or pointer control obtained. | Cannot drive Maschine from this session. Checks 2 to 4 not attempted (stop rule). |
 | 2. Drum file on Abbey Road | not run | | |
 | 3. Bass file on Prime Bass | not run | | |
 | 4. Pattern and Scene names survive Save | not run | | |
